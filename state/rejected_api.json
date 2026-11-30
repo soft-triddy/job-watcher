@@ -119,6 +119,13 @@
   "url": "https://jobs.ashbyhq.com/manychat/2e3cfe30-ddbd-473e-8c82-b118bf82a8f2"
  },
  {
+  "company": "Mirantis",
+  "title": "Technical Product Marketer, k0rdent AI - remote in the US",
+  "location": "Remote",
+  "why": "гео: us",
+  "url": "https://jobs.smartrecruiters.com/Mirantis/744000138412764"
+ },
+ {
   "company": "Wrike",
   "title": "Senior Demand Generation Marketing Manager",
   "location": "US - Remote",
@@ -198,6 +205,13 @@
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
+  "location": "North Bethesda, MD",
+  "why": "роль: account executive",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5075045007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Account Executive III, Marketplace Sales",
   "location": "Waltham, MA",
   "why": "роль: account executive",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5290693007"
@@ -205,16 +219,9 @@
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
-  "location": "Lexington, KY",
+  "location": "Huntsville, AL",
   "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5166073007"
- },
- {
-  "company": "Xometry",
-  "title": "Account Executive III, Marketplace Sales",
-  "location": "North Bethesda, MD",
-  "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5075045007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290692007"
  },
  {
   "company": "Xometry",
@@ -226,9 +233,9 @@
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
-  "location": "Huntsville, AL",
+  "location": "Lexington, KY",
   "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290692007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5166073007"
  },
  {
   "company": "Xometry",
@@ -257,13 +264,6 @@
   "location": "Berlin",
   "why": "роль: business development",
   "url": "https://jobs.lever.co/ajax/3cfc9632-9571-4194-87c9-cfd8357a61c8"
- },
- {
-  "company": "Ajax Systems",
-  "title": "Business Development Manager in Spain (electricity wholesale market)",
-  "location": "Madrid",
-  "why": "роль: business development",
-  "url": "https://jobs.lever.co/ajax/d8cd234d-ebe6-46f2-83ab-307756c164ad"
  },
  {
   "company": "Ajax Systems",
@@ -299,6 +299,55 @@
   "location": "Warszawa",
   "why": "роль: customer success",
   "url": "https://jobs.lever.co/viseven/143b209b-1a0a-456f-b2c2-565a5a9bae81"
+ },
+ {
+  "company": "Viseven",
+  "title": "Portfolio Customer Success Manager (with Pharma/MarTech experience)",
+  "location": "Bucharest",
+  "why": "роль: customer success",
+  "url": "https://jobs.lever.co/viseven/9a543e41-c825-43ed-91da-f78b080e954d"
+ },
+ {
+  "company": "Viseven",
+  "title": "Portfolio Customer Success Manager (with Pharma/MarTech experience)",
+  "location": "Madrid",
+  "why": "роль: customer success",
+  "url": "https://jobs.lever.co/viseven/cb810f0b-b68c-4e10-9e9b-fa3cf399813c"
+ },
+ {
+  "company": "Viseven",
+  "title": "Portfolio Customer Success Manager (with Pharma/MarTech experience) (Talent Pool)",
+  "location": "Copenhagen",
+  "why": "роль: customer success",
+  "url": "https://jobs.lever.co/viseven/0e917e2e-611d-40ea-8b14-9ae9566fe831"
+ },
+ {
+  "company": "Viseven",
+  "title": "Portfolio Customer Success Manager (with Pharma/MarTech experience) (Talent Pool)",
+  "location": "Helsinki",
+  "why": "роль: customer success",
+  "url": "https://jobs.lever.co/viseven/1000a59d-fea9-42e9-b734-7825e8fe63fa"
+ },
+ {
+  "company": "Viseven",
+  "title": "Portfolio Customer Success Manager (with Pharma/MarTech experience) (Talent Pool)",
+  "location": "Rome",
+  "why": "роль: customer success",
+  "url": "https://jobs.lever.co/viseven/c55e3eca-b85c-4aa5-a0ae-80028d9142d8"
+ },
+ {
+  "company": "Viseven",
+  "title": "Portfolio Customer Success Manager (with Pharma/MarTech experience) (Talent Pool)",
+  "location": "Stockholm",
+  "why": "роль: customer success",
+  "url": "https://jobs.lever.co/viseven/e0da6eaf-e0b8-4e8d-b97b-c2684974faf0"
+ },
+ {
+  "company": "Viseven",
+  "title": "Portfolio Customer Success Manager (with Pharma/MarTech experience) (Talent Pool)",
+  "location": "Oslo",
+  "why": "роль: customer success",
+  "url": "https://jobs.lever.co/viseven/fdc2387a-945f-4ffe-9b83-834018fd48a7"
  },
  {
   "company": "Ahrefs",
@@ -504,13 +553,6 @@
   "url": "https://jobs.ashbyhq.com/clickhouse/62e56a74-e1a8-4cbd-8314-a6f9788a4dd2"
  },
  {
-  "company": "ClickHouse",
-  "title": "Sr. Frontend Software Engineer - Growth",
-  "location": "Europe or US",
-  "why": "роль: engineer",
-  "url": "https://jobs.ashbyhq.com/clickhouse/da6f6da1-eabf-4647-ab1c-6e138b14a6fe"
- },
- {
   "company": "Coherent Solutions",
   "title": "DevOps Engineer (Digital Marketing sphere)",
   "location": "Moldova",
@@ -691,13 +733,6 @@
   "location": "Kazakhstan",
   "why": "роль: engineer",
   "url": "https://indrive.pinpointhq.com/en/postings/c2de96f0-b778-4996-8814-ae541cd6a669"
- },
- {
-  "company": "BetterMe",
-  "title": "Junior Growth Product Manager (Well-Being Coach)",
-  "location": "Kyiv, UA",
-  "why": "роль: product manager",
-  "url": "https://betterme.breezy.hr/p/9b22b9bbc5a2-junior-growth-product-manager-well-being-coach"
  },
  {
   "company": "ClickHouse",
@@ -931,41 +966,6 @@
   "url": "https://careers.mgid.com/o/client-acquisitionsales-manager-adtech-media-option"
  },
  {
-  "company": "SKELAR",
-  "title": "Inbound Sales Specialist (LatAm/B2C)",
-  "location": "Colombia",
-  "why": "роль: sales",
-  "url": "https://jobs.ashbyhq.com/SKELAR/fdde6e8d-9e3d-47ca-b9db-6180b7d22dd3"
- },
- {
-  "company": "SKELAR",
-  "title": "Inbound Sales Specialist (LatAm/B2C)",
-  "location": "Chile",
-  "why": "роль: sales",
-  "url": "https://jobs.ashbyhq.com/SKELAR/f0eb789f-05ff-460f-93d8-9d7bdeb6b391"
- },
- {
-  "company": "SKELAR",
-  "title": "Inbound Sales Specialist (B2C)",
-  "location": "Venezuela",
-  "why": "роль: sales",
-  "url": "https://jobs.ashbyhq.com/SKELAR/e205f911-4dfa-415a-adff-c82af4bcdd42"
- },
- {
-  "company": "SKELAR",
-  "title": "Inbound Sales Specialist (LatAm/B2C)",
-  "location": "Argentina",
-  "why": "роль: sales",
-  "url": "https://jobs.ashbyhq.com/SKELAR/69c21441-7f94-48d6-820d-abefaf956671"
- },
- {
-  "company": "SKELAR",
-  "title": "Inbound Sales Specialist (B2C)",
-  "location": "Mexico",
-  "why": "роль: sales",
-  "url": "https://jobs.ashbyhq.com/SKELAR/d063ba5d-7dde-40af-baeb-7488c4bdf49f"
- },
- {
   "company": "Solidgate",
   "title": "Enterprise Sales Executive (French market)",
   "location": "Paris",
@@ -1129,16 +1129,16 @@
  {
   "company": "Xometry",
   "title": "Senior Manager, Brand Marketing",
-  "location": "North Bethesda, MD",
+  "location": "Waltham, MA",
   "why": "шум: brand",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5227514007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5227591007"
  },
  {
   "company": "Xometry",
   "title": "Senior Manager, Brand Marketing",
-  "location": "Waltham, MA",
+  "location": "North Bethesda, MD",
   "why": "шум: brand",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5227591007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5227514007"
  },
  {
   "company": "inDrive",
@@ -1206,16 +1206,16 @@
  {
   "company": "Xometry",
   "title": "Technical Executive Communications Manager",
-  "location": "Waltham, MA",
+  "location": "North Bethesda, MD",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5265567007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5257253007"
  },
  {
   "company": "Xometry",
   "title": "Technical Executive Communications Manager",
-  "location": "North Bethesda, MD",
+  "location": "Waltham, MA",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5257253007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5265567007"
  },
  {
   "company": "Xometry",
@@ -1661,16 +1661,16 @@
  {
   "company": "Xometry",
   "title": "Senior Lifecycle Marketing Manager",
-  "location": "Lexington, KY",
+  "location": "Waltham, MA",
   "why": "шум: lifecycle",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5273974007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5273973007"
  },
  {
   "company": "Xometry",
   "title": "Senior Lifecycle Marketing Manager",
-  "location": "Waltham, MA",
+  "location": "Lexington, KY",
   "why": "шум: lifecycle",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5273973007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5273974007"
  },
  {
   "company": "AI Digital",
@@ -1904,13 +1904,6 @@
   "url": "https://jobs.smartrecruiters.com/Mirantis/744000148988689"
  },
  {
-  "company": "Mirantis",
-  "title": "Senior Product Marketing Manager, k0rdent AI - Remote",
-  "location": "Austin",
-  "why": "шум: product marketing",
-  "url": "https://jobs.smartrecruiters.com/Mirantis/744000148987649"
- },
- {
   "company": "PandaDoc",
   "title": "Director of Product Marketing",
   "location": "Remote (USA)",
@@ -1972,13 +1965,6 @@
   "location": "Kyiv",
   "why": "шум: product marketing",
   "url": "https://jobs.ashbyhq.com/SKELAR/74cb17d7-283f-423a-9b7f-7b33110bf879"
- },
- {
-  "company": "Semrush",
-  "title": "Global Head of Product Marketing PLG (Marketing Team)",
-  "location": "Berlin",
-  "why": "шум: product marketing",
-  "url": "https://semrush.wd5.myworkdayjobs.com/semrushcareers/job/Berlin/Global-Head-of-Product-Marketing-PLG--Marketing-Team-_JR100969"
  },
  {
   "company": "Social Discovery Group",
@@ -2093,13 +2079,6 @@
   "url": "https://jobs.ashbyhq.com/hercules/c883b31d-78a2-41b5-bbf5-95a364967ae4"
  },
  {
-  "company": "Hostinger",
-  "title": "Social Media Manager",
-  "location": "Vilnius",
-  "why": "шум: social media",
-  "url": "https://jobs.ashbyhq.com/hostinger/14b838ac-5187-4c43-aa02-ef67832a0bed"
- },
- {
   "company": "SKELAR",
   "title": "Social Media Manager (Employer Brand) - Self-Improvement",
   "location": "Warsaw",
@@ -2115,7 +2094,7 @@
  },
  {
   "company": "AppQuantum",
-  "title": "User Acquisition Manager (SRN)",
+  "title": "User Acquisition Expert (SRN)",
   "location": "Remote",
   "why": "шум: user acquisition",
   "url": "https://appquantum.pinpointhq.com/en/postings/b9e9d6ca-6e53-4141-8652-eeed9fb2e18e"
@@ -2301,6 +2280,13 @@
   "location": "Lviv",
   "why": "шум: user acquisition",
   "url": "https://jobs.ashbyhq.com/SKELAR/f8adb9dd-f2fb-439c-9a70-f206e0a91d08"
+ },
+ {
+  "company": "SKELAR",
+  "title": "User Acquisition Manager (Meta) - Business Tools App",
+  "location": "Global, Remote",
+  "why": "шум: user acquisition",
+  "url": "https://jobs.ashbyhq.com/SKELAR/7e352dff-cdb0-43ef-8a4a-07ff783bb32c"
  },
  {
   "company": "SKELAR",
