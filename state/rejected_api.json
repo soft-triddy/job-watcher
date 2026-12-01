@@ -205,23 +205,23 @@
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
-  "location": "North Bethesda, MD",
-  "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5075045007"
- },
- {
-  "company": "Xometry",
-  "title": "Account Executive III, Marketplace Sales",
-  "location": "Waltham, MA",
-  "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290693007"
- },
- {
-  "company": "Xometry",
-  "title": "Account Executive III, Marketplace Sales",
   "location": "Huntsville, AL",
   "why": "роль: account executive",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5290692007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Account Executive III, Marketplace Sales",
+  "location": "Lexington, KY",
+  "why": "роль: account executive",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5166073007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Account Executive III, Marketplace Sales",
+  "location": "North Bethesda, MD",
+  "why": "роль: account executive",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5075045007"
  },
  {
   "company": "Xometry",
@@ -233,9 +233,9 @@
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
-  "location": "Lexington, KY",
+  "location": "Waltham, MA",
   "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5166073007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290693007"
  },
  {
   "company": "Xometry",
@@ -687,6 +687,13 @@
  },
  {
   "company": "Teleport",
+  "title": "Staff Backend Engineer - Performance - US",
+  "location": "United States (Remote)",
+  "why": "роль: engineer",
+  "url": "https://jobs.ashbyhq.com/goteleport/4ac5c867-e63e-41eb-a978-8a63e29f6e49"
+ },
+ {
+  "company": "Teleport",
   "title": "Senior Backend Engineer - Performance - Ireland",
   "location": "Ireland (Remote)",
   "why": "роль: engineer",
@@ -700,13 +707,6 @@
   "url": "https://jobs.ashbyhq.com/goteleport/98a1b0c7-5b52-4283-931f-6a874664d561"
  },
  {
-  "company": "Teleport",
-  "title": "Staff Backend Engineer - Performance - US",
-  "location": "United States (Remote)",
-  "why": "роль: engineer",
-  "url": "https://jobs.ashbyhq.com/goteleport/4ac5c867-e63e-41eb-a978-8a63e29f6e49"
- },
- {
   "company": "Telnyx",
   "title": "Founding Growth Engineer (AI Growth / Conversion / Distribution)",
   "location": "San Francisco, CA",
@@ -716,16 +716,16 @@
  {
   "company": "Wheely",
   "title": "Backend Engineer (Mid/Senior), Marketplace",
-  "location": "London, England, United Kingdom",
+  "location": "Λευκωσία, Nicosia, Cyprus",
   "why": "роль: engineer",
-  "url": "https://boards.greenhouse.io/wheely/jobs/8016820003?gh_jid=8016820003"
+  "url": "https://boards.greenhouse.io/wheely/jobs/7712039003?gh_jid=7712039003"
  },
  {
   "company": "Wheely",
   "title": "Backend Engineer (Mid/Senior), Marketplace",
-  "location": "Λευκωσία, Nicosia, Cyprus",
+  "location": "London, England, United Kingdom",
   "why": "роль: engineer",
-  "url": "https://boards.greenhouse.io/wheely/jobs/7712039003?gh_jid=7712039003"
+  "url": "https://boards.greenhouse.io/wheely/jobs/8016820003?gh_jid=8016820003"
  },
  {
   "company": "inDrive",
@@ -870,23 +870,16 @@
  {
   "company": "Xometry",
   "title": "Senior Product Manager, Account-Based Marketing & Targeted Messaging",
-  "location": "Waltham, MA",
-  "why": "роль: product manager",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5292464007"
- },
- {
-  "company": "Xometry",
-  "title": "Senior Product Manager, Account-Based Marketing & Targeted Messaging",
   "location": "North Bethesda, MD",
   "why": "роль: product manager",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5285905007"
  },
  {
   "company": "Xometry",
-  "title": "Staff Product Manager, Supplier Experience & Go-to-Market (Thomas)",
+  "title": "Senior Product Manager, Account-Based Marketing & Targeted Messaging",
   "location": "Waltham, MA",
   "why": "роль: product manager",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5292471007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5292464007"
  },
  {
   "company": "Xometry",
@@ -894,6 +887,13 @@
   "location": "North Bethesda, MD",
   "why": "роль: product manager",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5285920007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Staff Product Manager, Supplier Experience & Go-to-Market (Thomas)",
+  "location": "Waltham, MA",
+  "why": "роль: product manager",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5292471007"
  },
  {
   "company": "Viseven",
@@ -1127,6 +1127,13 @@
   "url": "https://jobs.ashbyhq.com/surfshark/787cbe93-0496-4055-a797-08da44e83148"
  },
  {
+  "company": "Surfshark",
+  "title": "Head of Brand Marketing (Incogni)",
+  "location": "Warsaw",
+  "why": "шум: brand",
+  "url": "https://jobs.ashbyhq.com/surfshark/25643ccd-802f-4937-8778-0b841a999266"
+ },
+ {
   "company": "Xometry",
   "title": "Senior Manager, Brand Marketing",
   "location": "Waltham, MA",
@@ -1185,16 +1192,16 @@
  {
   "company": "Xometry",
   "title": "Director, External Communications",
-  "location": "Waltham, MA",
+  "location": "North Bethesda, MD",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280234007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280216007"
  },
  {
   "company": "Xometry",
   "title": "Director, External Communications",
-  "location": "North Bethesda, MD",
+  "location": "Waltham, MA",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280216007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280234007"
  },
  {
   "company": "Xometry",
@@ -1206,16 +1213,16 @@
  {
   "company": "Xometry",
   "title": "Technical Executive Communications Manager",
-  "location": "North Bethesda, MD",
+  "location": "Waltham, MA",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5257253007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5265567007"
  },
  {
   "company": "Xometry",
   "title": "Technical Executive Communications Manager",
-  "location": "Waltham, MA",
+  "location": "North Bethesda, MD",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5265567007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5257253007"
  },
  {
   "company": "Xometry",
@@ -1265,13 +1272,6 @@
   "location": "Europe",
   "why": "шум: community",
   "url": "https://jobs.ashbyhq.com/solidgate/db7a1ac8-7f52-400f-8ea7-6e7b0223ad0a"
- },
- {
-  "company": "Surfshark",
-  "title": "Community Manager",
-  "location": "Vilnius",
-  "why": "шум: community",
-  "url": "https://jobs.ashbyhq.com/surfshark/c00871cb-341d-433f-8bb6-42f9dd9c4431"
  },
  {
   "company": "Xometry",
@@ -1386,13 +1386,6 @@
   "url": "https://jobs.ashbyhq.com/SKELAR/336af994-74f9-482c-8ac3-2deb22084113"
  },
  {
-  "company": "Social Discovery Group",
-  "title": "Senior AI Content Specialist",
-  "location": "Worldwide",
-  "why": "шум: content",
-  "url": "https://social-discovery-ventures.breezy.hr/p/4d65647294b301-senior-ai-content-specialist"
- },
- {
   "company": "TraceAir",
   "title": "Content Marketing Specialist",
   "location": "Remote job",
@@ -1444,16 +1437,16 @@
  {
   "company": "Duolingo",
   "title": "Senior Creative Director, Marketing",
-  "location": "London, England",
+  "location": "New York, NY",
   "why": "шум: creative",
-  "url": "https://careers.duolingo.com/jobs/8442934002?gh_jid=8442934002"
+  "url": "https://careers.duolingo.com/jobs/8442932002?gh_jid=8442932002"
  },
  {
   "company": "Duolingo",
   "title": "Senior Creative Director, Marketing",
-  "location": "New York, NY",
+  "location": "London, England",
   "why": "шум: creative",
-  "url": "https://careers.duolingo.com/jobs/8442932002?gh_jid=8442932002"
+  "url": "https://careers.duolingo.com/jobs/8442934002?gh_jid=8442934002"
  },
  {
   "company": "Genesis (Studio)",
@@ -1654,6 +1647,13 @@
  {
   "company": "Xometry",
   "title": "Senior Lifecycle Marketing Manager",
+  "location": "Lexington, KY",
+  "why": "шум: lifecycle",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5273974007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Senior Lifecycle Marketing Manager",
   "location": "North Bethesda, MD",
   "why": "шум: lifecycle",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5273969007"
@@ -1664,20 +1664,6 @@
   "location": "Waltham, MA",
   "why": "шум: lifecycle",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5273973007"
- },
- {
-  "company": "Xometry",
-  "title": "Senior Lifecycle Marketing Manager",
-  "location": "Lexington, KY",
-  "why": "шум: lifecycle",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5273974007"
- },
- {
-  "company": "AI Digital",
-  "title": "Performance Optimization Manager (Paid Social), Indian Hub",
-  "location": "Remote job",
-  "why": "шум: paid",
-  "url": "https://aidigital.recruitee.com/o/performance-optimization-manager-paid-social-indian-hub"
  },
  {
   "company": "DataDome",
@@ -1692,6 +1678,13 @@
   "location": "Poland",
   "why": "шум: partner marketing",
   "url": "https://job-boards.greenhouse.io/exadelinc/jobs/6237421004"
+ },
+ {
+  "company": "ManyChat",
+  "title": "Partner Marketing Manager",
+  "location": "Austin, US",
+  "why": "шум: partner marketing",
+  "url": "https://jobs.ashbyhq.com/manychat/8aa555d8-d617-4fd9-95fb-8578648871e1"
  },
  {
   "company": "Teleport",
@@ -1743,6 +1736,13 @@
   "url": "https://jobs.ashbyhq.com/1password/0c43c4e2-a005-4389-909a-588a530a8a52"
  },
  {
+  "company": "AI Digital",
+  "title": "Performance Optimization Manager, Indian Hub",
+  "location": "Remote job",
+  "why": "шум: performance",
+  "url": "https://aidigital.recruitee.com/o/performance-optimization-manager-indian-hub"
+ },
+ {
   "company": "Ahrefs",
   "title": "Head of Performance Marketing - Letaido",
   "location": "Cambridge, Massachusetts, United States; Palo Alto, California, United States",
@@ -1762,6 +1762,13 @@
   "location": "New York, NY",
   "why": "шум: performance",
   "url": "https://careers.duolingo.com/jobs/8895215002?gh_jid=8895215002"
+ },
+ {
+  "company": "Flo Health",
+  "title": "Performance Marketing Copywriter",
+  "location": "London",
+  "why": "шум: performance",
+  "url": "https://job-boards.greenhouse.io/flohealth/jobs/8217502003"
  },
  {
   "company": "HerculesAI",
@@ -1846,6 +1853,13 @@
   "location": "Remote (United States | Canada)",
   "why": "шум: product marketing",
   "url": "https://jobs.ashbyhq.com/1password/06df5109-358e-4e0b-a9d4-9fba67a028af"
+ },
+ {
+  "company": "Ahrefs",
+  "title": "Product Marketing Manager ",
+  "location": "Cambridge, Massachusetts, United States; Palo Alto, California, United States",
+  "why": "шум: product marketing",
+  "url": "https://job-boards.greenhouse.io/ahrefsjobs/jobs/5790235004"
  },
  {
   "company": "ClickHouse",
@@ -1967,11 +1981,11 @@
   "url": "https://jobs.ashbyhq.com/SKELAR/74cb17d7-283f-423a-9b7f-7b33110bf879"
  },
  {
-  "company": "Social Discovery Group",
-  "title": "Product Marketing Manager",
-  "location": "Poland",
+  "company": "Semrush",
+  "title": "Global Head of Product Marketing PLG (Marketing Team)",
+  "location": "Berlin",
   "why": "шум: product marketing",
-  "url": "https://social-discovery-ventures.breezy.hr/p/aece1f3f10a601-product-marketing-manager"
+  "url": "https://semrush.wd5.myworkdayjobs.com/semrushcareers/job/Berlin/Global-Head-of-Product-Marketing-PLG--Marketing-Team-_JR100969"
  },
  {
   "company": "Teleport",
@@ -2016,13 +2030,6 @@
   "url": "https://jobs.ashbyhq.com/tempo-io/1f624100-96c9-4e90-ae43-6d2debc9a991"
  },
  {
-  "company": "airSlate",
-  "title": "Sr. Product Marketing Manager",
-  "location": "Poland",
-  "why": "шум: product marketing",
-  "url": "https://jobs.lever.co/airslate/77a4539d-285c-4e95-9dd4-dbc87f1eaa87"
- },
- {
   "company": "Surfshark",
   "title": "Head of Retention&LTV",
   "location": "Vilnius",
@@ -2044,32 +2051,18 @@
   "url": "https://jobs.ashbyhq.com/SKELAR/dae637c7-e317-4764-8f41-8e7c8fda6909"
  },
  {
+  "company": "SKELAR",
+  "title": "SMM Specialist ",
+  "location": "Global, Remote",
+  "why": "шум: smm",
+  "url": "https://jobs.ashbyhq.com/SKELAR/238b1b1c-375d-45fb-9399-cb28487d60cc"
+ },
+ {
   "company": "Solidgate",
   "title": "SMM&Comms Specialist",
   "location": "Kyiv",
   "why": "шум: smm",
   "url": "https://jobs.ashbyhq.com/solidgate/844f88c2-4a84-4c31-a021-1d2feee2149f"
- },
- {
-  "company": "inDrive",
-  "title": "Social Media Manager (SMM) - inVision U",
-  "location": "Kazakhstan",
-  "why": "шум: smm",
-  "url": "https://indrive.pinpointhq.com/en/postings/41bf72db-19ef-4cb1-ab70-db6ac8ceee53"
- },
- {
-  "company": "ClickHouse",
-  "title": "Senior Social Media Manager - UK",
-  "location": "United Kingdom",
-  "why": "шум: social media",
-  "url": "https://jobs.ashbyhq.com/clickhouse/d9d3e937-2373-4a4d-a339-3b5f5b9d3825"
- },
- {
-  "company": "ClickHouse",
-  "title": "Senior Social Media Manager",
-  "location": "United States",
-  "why": "шум: social media",
-  "url": "https://jobs.ashbyhq.com/clickhouse/60cebb7f-603b-4831-9bc3-65d90c32eb10"
  },
  {
   "company": "HerculesAI",
@@ -2122,13 +2115,6 @@
  },
  {
   "company": "Genesis (Studio)",
-  "title": "User Acquisition Manager (Google) (JustDone)",
-  "location": "Київ, UA",
-  "why": "шум: user acquisition",
-  "url": "https://gen-tech.breezy.hr/p/3a57d21ebb90-user-acquisition-manager-google-justdone"
- },
- {
-  "company": "Genesis (Studio)",
   "title": "User Acquisition Manager(Web, PPC+SEO)",
   "location": "Київ, місто Київ",
   "why": "шум: user acquisition",
@@ -2140,13 +2126,6 @@
   "location": "",
   "why": "шум: user acquisition",
   "url": "https://careers.jooble.com/jobs/8781721-senior-user-acquisition-manager-meta-ads-applyme"
- },
- {
-  "company": "Reface (Neocortext)",
-  "title": "Senior User Acquisition Manager (Meta)",
-  "location": "Україна",
-  "why": "шум: user acquisition",
-  "url": "https://reface.breezy.hr/p/d999e732a00b-senior-user-acquisition-manager-meta"
  },
  {
   "company": "Ruby Labs",
@@ -2206,20 +2185,6 @@
  },
  {
   "company": "SKELAR",
-  "title": "User Acquisition Lead",
-  "location": "Ukraine, Remote",
-  "why": "шум: user acquisition",
-  "url": "https://jobs.ashbyhq.com/SKELAR/8d5f9e52-d718-45fb-8b98-cd732dd3bccb"
- },
- {
-  "company": "SKELAR",
-  "title": "User Acquisition Manager - Duomo",
-  "location": "Any of our Offices (Kyiv / Lviv / Warsaw)",
-  "why": "шум: user acquisition",
-  "url": "https://jobs.ashbyhq.com/SKELAR/45f631fb-eecb-4f63-b057-53b8579d44e0"
- },
- {
-  "company": "SKELAR",
   "title": "Senior User Acquisition Manager",
   "location": "Kyiv or Warsaw Office",
   "why": "шум: user acquisition",
@@ -2245,13 +2210,6 @@
   "location": "Kyiv or Lviv Office",
   "why": "шум: user acquisition",
   "url": "https://jobs.ashbyhq.com/SKELAR/a9b33855-0ffa-4888-8b27-436cc55722eb"
- },
- {
-  "company": "SKELAR",
-  "title": "User Acquisition Manager",
-  "location": "Ukraine, Remote",
-  "why": "шум: user acquisition",
-  "url": "https://jobs.ashbyhq.com/SKELAR/0c3396a3-1d8c-4b98-80ab-8a6a7bdba636"
  },
  {
   "company": "SKELAR",
