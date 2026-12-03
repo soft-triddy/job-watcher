@@ -1,6 +1,13 @@
 [
  {
   "company": "Sony Music (AWAL)",
+  "title": "Creator Strategy & Viral Marketing Lead - AWAL",
+  "location": "United States, California, Los Angeles",
+  "why": "гео: california",
+  "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8617129002"
+ },
+ {
+  "company": "Sony Music (AWAL)",
   "title": "Director, Digital Media Planning - AWAL",
   "location": "United States, California, Los Angeles",
   "why": "гео: california",
@@ -12,13 +19,6 @@
   "location": "United States, California, Los Angeles",
   "why": "гео: california",
   "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8816820002"
- },
- {
-  "company": "Sony Music (AWAL)",
-  "title": "Senior Director, Creator Strategy & Viral Marketing - AWAL",
-  "location": "United States, California, Los Angeles",
-  "why": "гео: california",
-  "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8617129002"
  },
  {
   "company": "POSH",
@@ -182,13 +182,6 @@
   "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8928014002"
  },
  {
-  "company": "Audiohook",
-  "title": "Strategic Affiliate Partnerships Manager",
-  "location": "United States",
-  "why": "шум: affiliate",
-  "url": "https://jobs.ashbyhq.com/audiohook/d2234be7-0a75-4a5d-ae5c-631d9a738a53"
- },
- {
   "company": "POSH",
   "title": "Junior Affiliate Manager",
   "location": "New York City",
@@ -236,5 +229,19 @@
   "location": "New York City",
   "why": "шум: social media",
   "url": "https://jobs.ashbyhq.com/hookmusic/07f1c352-365e-4887-9472-92c5656e43da"
+ },
+ {
+  "company": "Sony Music (AWAL)",
+  "title": "Associate Director, Marketing Strategy & Premium Video - The Orchard",
+  "location": "United States, Florida, Miami",
+  "why": "шум: video",
+  "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966168002"
+ },
+ {
+  "company": "The Orchard",
+  "title": "Associate Director, Marketing Strategy & Premium Video - The Orchard",
+  "location": "Miami, Florida",
+  "why": "шум: video",
+  "url": "https://job-boards.greenhouse.io/theorchard/jobs/8965786002"
  }
 ]
