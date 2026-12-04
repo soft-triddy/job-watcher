@@ -1,10 +1,24 @@
 [
  {
+  "company": "ВсеИнструменты.ру",
+  "title": "Solution Architect / Архитектор решений (маркетинг)",
+  "location": "Москва · Remote",
+  "why": "роль: architect",
+  "url": "https://career.habr.com/vacancies/1000169939"
+ },
+ {
   "company": "Mindbox",
   "title": "Менеджер по успеху клиентов (Customer success manager) в mid-market",
   "location": "Москва",
   "why": "роль: customer success",
   "url": "https://career.habr.com/vacancies/1000170456"
+ },
+ {
+  "company": "ВсеИнструменты.ру",
+  "title": "Senior Designer (Ребрендинг)",
+  "location": "Москва",
+  "why": "роль: design",
+  "url": "https://career.habr.com/vacancies/1000169962"
  },
  {
   "company": "Космос Тревел",
@@ -35,25 +49,11 @@
   "url": "https://career.habr.com/vacancies/1000170451"
  },
  {
-  "company": "FRESH",
-  "title": "PR-директор / Senior PR Manager",
-  "location": "Москва",
-  "why": "шум: pr",
-  "url": "https://career.habr.com/vacancies/1000170737"
- },
- {
   "company": "CORE.XP",
   "title": "SMM-менеджер / Контент-менеджер",
   "location": "Москва",
   "why": "шум: smm",
   "url": "https://career.habr.com/vacancies/1000170876"
- },
- {
-  "company": "FRESH",
-  "title": "SMM-менеджер / Креатор",
-  "location": "Ростов-на-Дону",
-  "why": "шум: smm",
-  "url": "https://career.habr.com/vacancies/1000170742"
  },
  {
   "company": "Космос Тревел",
@@ -77,20 +77,6 @@
   "url": "https://career.habr.com/vacancies/1000170410"
  },
  {
-  "company": "FRESH",
-  "title": "Региональный бренд-менеджер / маркетолог",
-  "location": "Новороссийск",
-  "why": "шум: бренд",
-  "url": "https://career.habr.com/vacancies/1000170745"
- },
- {
-  "company": "FRESH",
-  "title": "Региональный бренд-менеджер",
-  "location": "Краснодар",
-  "why": "шум: бренд",
-  "url": "https://career.habr.com/vacancies/1000170739"
- },
- {
   "company": "Космос Тревел",
   "title": "Бренд-маркетолог",
   "location": "Москва",
@@ -110,12 +96,5 @@
   "location": "Сочи",
   "why": "шум: контент",
   "url": "https://career.habr.com/vacancies/1000170754"
- },
- {
-  "company": "FRESH",
-  "title": "Контент-менеджер",
-  "location": "Пенза",
-  "why": "шум: контент",
-  "url": "https://career.habr.com/vacancies/1000170743"
  }
 ]
