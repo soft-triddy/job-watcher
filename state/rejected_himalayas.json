@@ -42,18 +42,18 @@
   "url": "https://himalayas.app/companies/fuelerate/jobs/email-marketing-designer-cro-designer?utm_source=api"
  },
  {
+  "company": "micro1",
+  "title": "Communications & Design Expert",
+  "location": "",
+  "why": "роль: design",
+  "url": "https://himalayas.app/companies/micro1/jobs/communications-design-expert?utm_source=api"
+ },
+ {
   "company": "Flowmingo",
   "title": "Sales Growth Business Partner (Referral Partner, Commission-Based)",
   "location": "",
   "why": "роль: sales",
   "url": "https://himalayas.app/companies/flowmingo/jobs/sales-growth-business-partner-referral-partner-commission-based?utm_source=api"
- },
- {
-  "company": "CapsLock",
-  "title": "Talent Acquisition Specialist",
-  "location": "148 стран, есть Кыргызстан",
-  "why": "роль: talent acquisition",
-  "url": "https://himalayas.app/companies/capslock/jobs/talent-acquisition-specialist-7666912127?utm_source=api"
  },
  {
   "company": "Indigo VC",
@@ -96,13 +96,6 @@
   "location": "",
   "why": "шум: community",
   "url": "https://himalayas.app/companies/micro1/jobs/social-and-community-lead?utm_source=api"
- },
- {
-  "company": "Animalz",
-  "title": "Senior Content Marketer, Campaigns/Enterprise",
-  "location": "195 стран, есть Кыргызстан",
-  "why": "шум: content",
-  "url": "https://himalayas.app/companies/animalz/jobs/senior-content-marketer-campaigns-enterprise-6339722346?utm_source=api"
  },
  {
   "company": "Canonical",
@@ -161,6 +154,13 @@
   "url": "https://himalayas.app/companies/team-blue/jobs/b2b-community-influencer-manager?utm_source=api"
  },
  {
+  "company": "HighTicket.io",
+  "title": "AI Video Editor (Paid Ads)",
+  "location": "",
+  "why": "шум: paid",
+  "url": "https://himalayas.app/companies/highticket-io/jobs/ai-video-editor-paid-ads?utm_source=api"
+ },
+ {
   "company": "Mind Partners",
   "title": "Partner Marketing Manager",
   "location": "148 стран, есть Кыргызстан",
@@ -196,6 +196,13 @@
   "url": "https://himalayas.app/companies/rmg-talent/jobs/performance-marketer-mainstream-consumer-subscription-app?utm_source=api"
  },
  {
+  "company": "Superside",
+  "title": "Head of Performance Creative",
+  "location": "148 стран, есть Кыргызстан",
+  "why": "шум: performance",
+  "url": "https://himalayas.app/companies/superside/jobs/head-of-performance-creative?utm_source=api"
+ },
+ {
   "company": "Canonical",
   "title": "Senior Product Marketing Manager",
   "location": "148 стран, есть Кыргызстан",
@@ -222,13 +229,6 @@
   "location": "148 стран, есть Кыргызстан",
   "why": "шум: product marketing",
   "url": "https://himalayas.app/companies/canonical/jobs/product-marketing-lead?utm_source=api"
- },
- {
-  "company": "Consensys",
-  "title": "Product Marketing Lead - Trade",
-  "location": "194 стран, есть Кыргызстан",
-  "why": "шум: product marketing",
-  "url": "https://himalayas.app/companies/consensys-io/jobs/product-marketing-lead-trade?utm_source=api"
  },
  {
   "company": "Kayzen",
