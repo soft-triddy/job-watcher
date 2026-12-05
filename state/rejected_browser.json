@@ -135,16 +135,16 @@
  {
   "company": "Databricks",
   "title": "Senior Solutions Architect - Digital Natives",
-  "location": "Sweden",
+  "location": "Finland",
   "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885049002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8905967002"
  },
  {
   "company": "Databricks",
   "title": "Senior Solutions Architect - Digital Natives",
-  "location": "Finland",
+  "location": "Sweden",
   "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8905967002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885049002"
  },
  {
   "company": "Databricks",
@@ -156,9 +156,16 @@
  {
   "company": "Databricks",
   "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-  "location": "Remote - Pennsylvania",
+  "location": "Remote - Colorado",
   "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755482002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002"
+ },
+ {
+  "company": "Databricks",
+  "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+  "location": "Denver, Colorado",
+  "why": "роль: architect",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8900134002"
  },
  {
   "company": "Databricks",
@@ -170,16 +177,9 @@
  {
   "company": "Databricks",
   "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-  "location": "Remote - Colorado",
+  "location": "Remote - Pennsylvania",
   "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002"
- },
- {
-  "company": "Databricks",
-  "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-  "location": "Northeast - United States",
-  "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755474002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755482002"
  },
  {
   "company": "Databricks",
@@ -191,16 +191,16 @@
  {
   "company": "Databricks",
   "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-  "location": "Remote - New York",
+  "location": "Northeast - United States",
   "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755476002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755474002"
  },
  {
   "company": "Databricks",
   "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-  "location": "Denver, Colorado",
+  "location": "Remote - New York",
   "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8900134002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755476002"
  },
  {
   "company": "Databricks",
@@ -379,6 +379,13 @@
  },
  {
   "company": "Databricks",
+  "title": "Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
+  "location": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Indiana; Los Angeles, California; New York City, New York; San Francisco, California; Seattle, Washington; Washington, D.C.",
+  "why": "роль: engineer",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461163002"
+ },
+ {
+  "company": "Databricks",
   "title": "Manager, Field Engineering - Global Telecommunications",
   "location": "Remote - Georgia",
   "why": "роль: engineer",
@@ -407,108 +414,17 @@
  },
  {
   "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-  "location": "Philadelphia, Pennsylvania",
-  "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494153002"
- },
- {
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-  "location": "San Francisco, California",
-  "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461163002"
- },
- {
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-  "location": "Austin, Texas",
-  "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461219002"
- },
- {
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-  "location": "Dallas, Texas",
-  "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461218002"
- },
- {
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-  "location": "Los Angeles, California",
-  "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461168002"
- },
- {
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-  "location": "Mountain View, California",
-  "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461251002"
- },
- {
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-  "location": "Raleigh, North Carolina",
-  "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461258002"
- },
- {
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-  "location": "Washington, D.C.",
-  "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461241002"
- },
- {
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-  "location": "Atlanta, Georgia",
-  "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461239002"
- },
- {
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-  "location": "New York City, New York",
-  "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461226002"
- },
- {
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-  "location": "Denver, Colorado",
-  "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461243002"
- },
- {
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-  "location": "Seattle, Washington",
-  "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461193002"
- },
- {
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-  "location": "Boston, Massachusetts",
-  "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461222002"
- },
- {
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-  "location": "Chicago, Illinois",
-  "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461220002"
- },
- {
-  "company": "Databricks",
   "title": "Sr. Forward Deployed Engineer (FDE) - Digital Native Business",
   "location": "Mountain View, California",
   "why": "роль: engineer",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8647743002"
+ },
+ {
+  "company": "Databricks",
+  "title": "Sr. Forward Deployed Engineer (FDE) - Digital Native Business",
+  "location": "West Coast - United States",
+  "why": "роль: engineer",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8807081002"
  },
  {
   "company": "Databricks",
@@ -537,13 +453,6 @@
   "location": "Seattle, Washington",
   "why": "роль: engineer",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8807063002"
- },
- {
-  "company": "Databricks",
-  "title": "Sr. Forward Deployed Engineer (FDE) - Digital Native Business",
-  "location": "West Coast - United States",
-  "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8807081002"
  },
  {
   "company": "Databricks",
@@ -693,11 +602,25 @@
   "url": "https://careers.formlabs.com/job/8395549/apply/"
  },
  {
+  "company": "Printify",
+  "title": "Marketing Internship - Summer 2027",
+  "location": "",
+  "why": "роль: intern",
+  "url": "https://wellfound.com/jobs/5148887-marketing-internship-summer-2027"
+ },
+ {
   "company": "QIC digital hub",
   "title": "internshipsPaid Internships in Tech: IT, Product, Data, Marketing, HR",
   "location": "",
   "why": "роль: intern",
   "url": "https://academy.qic.digital/career-internship"
+ },
+ {
+  "company": "Teleperformance",
+  "title": "Kundenberater SHK (m/w/d) | Inbound",
+  "location": "",
+  "why": "роль: kundenberater",
+  "url": "https://short.sg/j/68818445"
  },
  {
   "company": "Infomediji",
@@ -732,14 +655,14 @@
   "title": "Product Owner (Marketing Product)",
   "location": "",
   "why": "роль: product owner",
-  "url": "https://www.creatio.com/company/careers/job-openings/product-owner-marketing-product-1"
+  "url": "https://www.creatio.com/company/careers/job-openings/product-owner-marketing-product-0"
  },
  {
   "company": "Creatio",
   "title": "Product Owner (Marketing Product)",
   "location": "",
   "why": "роль: product owner",
-  "url": "https://www.creatio.com/company/careers/job-openings/product-owner-marketing-product-0"
+  "url": "https://www.creatio.com/company/careers/job-openings/product-owner-marketing-product-1"
  },
  {
   "company": "Formlabs",
@@ -805,13 +728,6 @@
   "url": "https://careers.veeam.com/job/warsaw/talent-acquisition-partner/22681/104130796256"
  },
  {
-  "company": "Veeam",
-  "title": "Senior Talent Acquisition Partner (2 Years Fixed Term Contract)",
-  "location": "",
-  "why": "роль: talent acquisition",
-  "url": "https://careers.veeam.com/job/bucharest/senior-talent-acquisition-partner-2-years-fixed-term-contract/22681/104118284640"
- },
- {
   "company": "Infomediji",
   "title": "Content Acquisition Manager (US & EU markets)",
   "location": "",
@@ -873,20 +789,6 @@
   "location": "Greater Manchester-Manchester",
   "why": "шум: brand",
   "url": "https://careerseng-teleperformance.icims.com/jobs/103441/brand-advisor--italian-speaking-market/job"
- },
- {
-  "company": "Teleperformance",
-  "title": "Brand Advisor- English speaking market",
-  "location": "Greater Manchester-Manchester",
-  "why": "шум: brand",
-  "url": "https://careerseng-teleperformance.icims.com/jobs/103373/brand-advisor--english-speaking-market/job"
- },
- {
-  "company": "Teleperformance",
-  "title": "Brand Advisor- Korean/English Market",
-  "location": "Greater Manchester-Manchester",
-  "why": "шум: brand",
-  "url": "https://careerseng-teleperformance.icims.com/jobs/103440/brand-advisor--korean-english-market/job"
  },
  {
   "company": "Nord Security",
@@ -1069,6 +971,13 @@
   "location": "",
   "why": "шум: content",
   "url": "https://team.peopleforce.io/careers/v/256243-middle-content-strategist-latam"
+ },
+ {
+  "company": "Runa Capital",
+  "title": "Senior Technical Content Marketer",
+  "location": "",
+  "why": "шум: content",
+  "url": "https://talent.runacap.com/companies/bunny-net/jobs/102045648-senior-technical-content-marketer#content"
  },
  {
   "company": "Siren Group",
@@ -1352,13 +1261,6 @@
  },
  {
   "company": "Databricks",
-  "title": "Principal Product Marketing Manager, Application Development",
-  "location": "West Coast - United States",
-  "why": "шум: product marketing",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8487145002"
- },
- {
-  "company": "Databricks",
   "title": "Sr. Product Marketing Manager, Lakewatch & Agentic Apps",
   "location": "West Coast - United States",
   "why": "шум: product marketing",
@@ -1503,5 +1405,12 @@
   "location": "Limassol, Cyprus",
   "why": "шум: user acquisition",
   "url": "https://job-boards.eu.greenhouse.io/soft2bet/jobs/5008033101"
+ },
+ {
+  "company": "R-Pharm",
+  "title": "Бренд-менеджер (Бизнес-юнит \"Косметология\")",
+  "location": "",
+  "why": "шум: бренд",
+  "url": "https://career.rpharm.com/vacancies/vacancy?vacancy_id=7889"
  }
 ]
