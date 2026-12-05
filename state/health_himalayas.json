@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-04 18:03 UTC",
+ "updated": "2026-12-05 18:02 UTC",
  "label": "🏔 Himalayas",
  "total": 10,
  "broken": 0,
- "jobs_total": 270,
- "marketing": 52,
+ "jobs_total": 271,
+ "marketing": 51,
  "sources": {
   "мир: «marketing»": {
-   "jobs": 79,
+   "jobs": 78,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "alerted": false
   },
   "мир: «growth»": {
@@ -19,31 +19,31 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "alerted": false
   },
   "мир: «demand»": {
-   "jobs": 3,
+   "jobs": 2,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "alerted": false
   },
   "мир: «seo»": {
-   "jobs": 15,
+   "jobs": 16,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "alerted": false
   },
   "мир: «crm»": {
-   "jobs": 33,
+   "jobs": 35,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "alerted": false
   },
   "KG: «marketing»": {
@@ -51,31 +51,31 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "alerted": false
   },
   "KG: «growth»": {
-   "jobs": 54,
+   "jobs": 55,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "alerted": false
   },
   "KG: «demand»": {
-   "jobs": 24,
+   "jobs": 25,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "alerted": false
   },
   "KG: «seo»": {
-   "jobs": 32,
+   "jobs": 34,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "alerted": false
   },
   "KG: «crm»": {
@@ -83,7 +83,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-04",
+   "last_ok": "2026-12-05",
    "alerted": false
   }
  }
