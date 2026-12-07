@@ -6,9 +6,9 @@ jobs:
     steps:
       - shell: bash {0}
         run: |
-          for u in https://superhuman.com/company/careers https://evolwe.ai/join-the-team/ https://laoshi.io/careers/; do
-            curl -s -m 25 -o /tmp/b -w "%{http_code} %{size_download} %{time_total} | $u\n" -A "Mozilla/5.0" "$u"
-            grep -oiE "(ashbyhq|greenhouse|workable|lever\.co|recruitee|teamtailor|bamboohr|breezy|smartrecruiters|pinpoint|rippling|personio|notion\.site|/careers/[a-z0-9-]+|/jobs/[a-z0-9-]+)[^\"' <]{0,70}" /tmp/b | sort -u | head -12
-            grep -oiE "(market|growth|seo)[a-z ,&-]{0,50}(manager|lead|specialist|head)" /tmp/b | sort -u | head
-          done
-          curl -s -m 25 "https://vacancies-app.aviasales.ru/api/vacancies?language=ru" -A "Mozilla/5.0" -w "\n%{http_code}\n" | head -c 1500
+          curl -s -m 25 -A "Mozilla/5.0" https://superhuman.com/company/careers | grep -oiE ".{0,120}greenhouse.io/grammarly.{0,160}" | head -3
+          for u in https://boards-api.greenhouse.io/v1/boards/grammarly/jobs https://boards-api.greenhouse.io/v1/boards/grammarly/jobs/ "https://job-boards.greenhouse.io/grammarly" "https://boards.greenhouse.io/embed/job_board?for=grammarly" https://api.greenhouse.io/v1/boards/grammarly/jobs https://boards-api.eu.greenhouse.io/v1/boards/grammarly/jobs; do curl -s -m 20 -o /tmp/b -w "%{http_code} %{size_download} | $u\n" "$u"; head -c 150 /tmp/b; echo; done
+          curl -s -m 20 -A "Mozilla/5.0" "https://vacancies-app.aviasales.ru/api/vacancies?language=ru" | python3 -c "
+          import json,sys;d=json.load(sys.stdin);print(len(d));print([ (x['id'],x['position'],x['team']['name'],x.get('workPlace')) for x in d if 'arket' in (x['position']+x['team']['name'])])"
+          curl -s -m 20 -o /dev/null -w "%{http_code} detail\n" -A "Mozilla/5.0" "https://www.aviasales.ru/about/vacancies/4352794"
+          curl -s -m 20 -A "Mozilla/5.0" "https://vacancies-app.aviasales.ru/api/vacancies/4352794?language=ru" | head -c 400
