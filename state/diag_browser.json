@@ -1,43 +1,64 @@
 {
- "Creatio": {
-  "final_url": "https://www.creatio.com/company/careers/job-openings",
-  "page_title": "Openings | Creatio",
-  "iframes": [
-   "https://consentcdn.cookiebot.com/sdk/bc-v5.min.html"
-  ],
-  "text_head": "This website uses cookies We may use cookies and similar technologies to collect information about the ways you interact with and use the website, to support and enhance features and functionality, to monitor performance, to personalize content and experiences, for marketing and analytics, and for other lawful purposes. We also may share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services. Please, see more details on the \"",
-  "html_len": 472492,
+ "Aviasales": {
+  "final_url": "https://www.aviasales.ru/about/vacancies",
+  "page_title": "Вакансии в Авиасейлс",
+  "iframes": [],
+  "text_head": "Verified Protected by ALTCHA Вакансии Специализация Analytics 3 Content 0 Design 0 Development 2 Finance 2 HR 2 Information security 0 Legal 1 Maintanence 0 Marketing 1 Office 0 Product management 3 Project management 0 Sales 4 Support 5 Сбросить фильтры B2B: Tech 1С Developer Travelpayouts Business Development Manager Inbound Outbound Travelpayouts Business Development Manager (Worldwide) Finance Finance Business Partner Travelpayouts Head of Business Development Inbound Outbound Travelpayouts: HR HR Business Partner HR BP Travelpayouts Key Account Manager Inbound Outbound Support: LD L&D Onb",
+  "html_len": 146382,
   "json_responses": [
-   "https://us-assets.i.posthog.com/array/phc_ytkkCjaPKx8ckjFUPCaQcRcCEsHFMRDSTgjmse5oGkzm/config",
-   "https://profile.creatio.com/user/menu"
+   "https://vacancies-app.aviasales.ru/api/altcha/generate",
+   "https://vacancies-app.aviasales.ru/api/vacancies?language=ru"
   ],
-  "mode": "dom",
+  "mode": "json-без-ссылок",
+  "structured": 23,
+  "structured_quality": 0,
+  "jsonld": 0,
+  "nolink": 23,
+  "structured_sample": [
+   "1С Developer",
+   "Business Development Manager",
+   "Business Development Manager (Worldwide)",
+   "Finance Business Partner",
+   "Head of Business Development",
+   "HR Business Partner"
+  ],
+  "dom": 0,
+  "dom_sample": [],
+  "link": "https://www.aviasales.ru/about/vacancies",
+  "found": 0,
+  "err": "",
+  "found_sample": []
+ },
+ "Evolwe AI": {
+  "link": "https://evolwe.ai/join-the-team/#join-the-team",
+  "err": "завис > 75с"
+ },
+ "Laoshi": {
+  "final_url": "https://laoshi.io/careers/",
+  "page_title": "We are hiring",
+  "iframes": [],
+  "text_head": "Skip to content We are hiring Main → We are hiring We make the world's best mobile app for learning and teaching Chinese language Our goal is to become the #1 service for those who study and teach Chinese. We strive to have our app installed by every Chinese language learner. Our design was rewarded Red Dot Award, and we were selected as #2 Product of the Day at Product Hunt. Who we need Middle IOS Developer Combine, SwiftUI, Firebase, AWS, CoreData. Legacy (Swift also). Remote fulltime. Learn more Android developer Kotlin, Flow, Room, Firebase, AWS, CustomViews Learn more Chinese names genera",
+  "html_len": 55384,
+  "json_responses": [],
+  "mode": "текст",
   "structured": 0,
   "structured_quality": 0,
   "jsonld": 0,
   "nolink": 0,
   "structured_sample": [],
-  "dom": 170,
-  "dom_sample": [
-   "AI Consultant -> https://www.creatio.com/company/careers/job-openings/ai-consultant",
-   "Support Operator -> https://www.creatio.com/company/careers/job-openings/support-operator-2",
-   "Global market -> https://www.creatio.com/company/careers/job-openings/support-operator-2",
-   "Support Operator -> https://www.creatio.com/company/careers/job-openings/support-operator-3",
-   "Global market -> https://www.creatio.com/company/careers/job-openings/support-operator-3",
-   "Support Analyst -> https://www.creatio.com/company/careers/job-openings/support-analyst-4",
-   "Global market -> https://www.creatio.com/company/careers/job-openings/support-analyst-4",
-   "AI Consultant -> https://www.creatio.com/company/careers/job-openings/ai-consultant-5"
-  ],
-  "link": "https://www.creatio.com/company/careers/job-openings",
-  "found": 170,
+  "dom": 0,
+  "dom_sample": [],
+  "link": "https://laoshi.io/careers/",
+  "found": 0,
   "err": "",
-  "found_sample": [
-   "AI Consultant -> https://www.creatio.com/company/careers/job-openings/ai-consultant",
-   "Support Operator -> https://www.creatio.com/company/careers/job-openings/support-operator-2",
-   "Global market -> https://www.creatio.com/company/careers/job-openings/support-operator-2",
-   "Support Operator -> https://www.creatio.com/company/careers/job-openings/support-operator-3",
-   "Global market -> https://www.creatio.com/company/careers/job-openings/support-operator-3",
-   "Support Analyst -> https://www.creatio.com/company/careers/job-openings/support-analyst-4"
-  ]
+  "found_sample": []
+ },
+ "Splitmetrics": {
+  "link": "https://splitmetrics.com/careers/",
+  "err": "завис > 75с"
+ },
+ "Superhuman": {
+  "link": "https://superhuman.com/company/careers",
+  "err": "завис > 75с"
  }
 }
