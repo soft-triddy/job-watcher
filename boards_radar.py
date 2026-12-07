@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Хабр Карьера по маркетингу: JSON, которым пользуется их собственная страница поиска.
+Хабр Карьера по маркетингу + вакансии Авиасейлс: JSON, которым пользуется их собственная страница поиска.
 Дальше — общий маркетинговый фильтр, оценщик, seen.
 (DOU и Djinni отключены 06.10 — украинские доски; hh убран 01.11 — без токена отвечает серверам GitHub 403.)
 """
@@ -12,7 +12,7 @@ from core import UA, is_marketing, near_misses, load, save, report, Health
 STATE    = "state/seen_boards.json"
 HEALTH   = "state/health_boards.json"
 REJECTED = "state/rejected_boards.json"
-LABEL    = "📋 Хабр"
+LABEL    = "📋 Хабр/Авиасейлс"
 TIMEOUT  = 30
 
 HABR   = ["маркетинг", "marketing", "growth", "CRM", "SEO"]     # поисковые запросы Хабр Карьеры
@@ -42,7 +42,19 @@ def habr(query):
         time.sleep(1)
     return out
 
-SOURCES = [(f"Хабр «{q}»", habr, q) for q in HABR]
+def aviasales(lang):
+    """Авиасейлс: страница вакансий за капчей ALTCHA, браузерный радар получал 0 (с 15.10).
+       Их собственный JSON отдаётся без капчи; ссылка на карточку — /about/vacancies/<id>."""
+    out = []
+    for v in _get("https://vacancies-app.aviasales.ru/api/vacancies", language=lang).json():
+        loc = v.get("workPlace") or ""
+        out.append({"guid": f"aviasales:{v.get('id')}", "title": (v.get("position") or "").strip(),
+                    "company": "Aviasales" + (f" ({(v.get('team') or {}).get('name')})" if (v.get("team") or {}).get("name") else ""),
+                    "location": "Remote" if "удал" in loc.lower() else loc,
+                    "url": f"https://www.aviasales.ru/about/vacancies/{v.get('id')}"})
+    return out
+
+SOURCES = [(f"Хабр «{q}»", habr, q) for q in HABR] + [("Авиасейлс", aviasales, "ru")]
 
 def main():
     seen = load(STATE, {})
