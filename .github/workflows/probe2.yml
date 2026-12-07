@@ -6,7 +6,6 @@ jobs:
     steps:
       - shell: bash {0}
         run: |
-          curl -s -m 25 -A "Mozilla/5.0" -o /tmp/b -w "%{http_code} %{size_download}\n" https://superhuman.com/company/careers/jobs
-          grep -oE 'href="[^"]*(job|position|gh_jid)[^"]*"' /tmp/b | sort -u | head -15
-          grep -oiE '"(title|name)":"[^"]{5,80}(Manager|Lead|Marketing)[^"]{0,40}"' /tmp/b | sort -u | head -10
-          grep -oiE "greenhouse[^\"' ]{0,80}|ashby[^\"' ]{0,80}|api/[a-z/-]*jobs[^\"' ]{0,60}" /tmp/b | sort -u | head -10
+          curl -s -m 25 -A "Mozilla/5.0" -o /tmp/b https://superhuman.com/company/careers/jobs
+          grep -oiE ".{0,200}ashby.{0,200}" /tmp/b | head -4
+          for s in superhuman grammarly superhuman-platform superhumanplatform grammarly-inc superhuman-inc; do curl -s -m 15 -o /tmp/a -w "%{http_code} $s " "https://api.ashbyhq.com/posting-api/job-board/$s"; python3 -c "import json;d=json.load(open('/tmp/a'));print(len(d['jobs']),[j['title'] for j in d['jobs'] if 'arket' in j['title']][:8])" 2>/dev/null || echo; done
