@@ -1,64 +1,6 @@
 {
- "Aviasales": {
-  "final_url": "https://www.aviasales.ru/about/vacancies",
-  "page_title": "Вакансии в Авиасейлс",
-  "iframes": [],
-  "text_head": "Verified Protected by ALTCHA Вакансии Специализация Analytics 3 Content 0 Design 0 Development 2 Finance 2 HR 2 Information security 0 Legal 1 Maintanence 0 Marketing 1 Office 0 Product management 3 Project management 0 Sales 4 Support 5 Сбросить фильтры B2B: Tech 1С Developer Travelpayouts Business Development Manager Inbound Outbound Travelpayouts Business Development Manager (Worldwide) Finance Finance Business Partner Travelpayouts Head of Business Development Inbound Outbound Travelpayouts: HR HR Business Partner HR BP Travelpayouts Key Account Manager Inbound Outbound Support: LD L&D Onb",
-  "html_len": 146382,
-  "json_responses": [
-   "https://vacancies-app.aviasales.ru/api/altcha/generate",
-   "https://vacancies-app.aviasales.ru/api/vacancies?language=ru"
-  ],
-  "mode": "json-без-ссылок",
-  "structured": 23,
-  "structured_quality": 0,
-  "jsonld": 0,
-  "nolink": 23,
-  "structured_sample": [
-   "1С Developer",
-   "Business Development Manager",
-   "Business Development Manager (Worldwide)",
-   "Finance Business Partner",
-   "Head of Business Development",
-   "HR Business Partner"
-  ],
-  "dom": 0,
-  "dom_sample": [],
-  "link": "https://www.aviasales.ru/about/vacancies",
-  "found": 0,
-  "err": "",
-  "found_sample": []
- },
- "Evolwe AI": {
-  "link": "https://evolwe.ai/join-the-team/#join-the-team",
-  "err": "завис > 75с"
- },
- "Laoshi": {
-  "final_url": "https://laoshi.io/careers/",
-  "page_title": "We are hiring",
-  "iframes": [],
-  "text_head": "Skip to content We are hiring Main → We are hiring We make the world's best mobile app for learning and teaching Chinese language Our goal is to become the #1 service for those who study and teach Chinese. We strive to have our app installed by every Chinese language learner. Our design was rewarded Red Dot Award, and we were selected as #2 Product of the Day at Product Hunt. Who we need Middle IOS Developer Combine, SwiftUI, Firebase, AWS, CoreData. Legacy (Swift also). Remote fulltime. Learn more Android developer Kotlin, Flow, Room, Firebase, AWS, CustomViews Learn more Chinese names genera",
-  "html_len": 55384,
-  "json_responses": [],
-  "mode": "текст",
-  "structured": 0,
-  "structured_quality": 0,
-  "jsonld": 0,
-  "nolink": 0,
-  "structured_sample": [],
-  "dom": 0,
-  "dom_sample": [],
-  "link": "https://laoshi.io/careers/",
-  "found": 0,
-  "err": "",
-  "found_sample": []
- },
- "Splitmetrics": {
-  "link": "https://splitmetrics.com/careers/",
-  "err": "завис > 75с"
- },
  "Superhuman": {
-  "link": "https://superhuman.com/company/careers",
+  "link": "https://superhuman.com/company/careers/jobs",
   "err": "завис > 75с"
  }
 }
