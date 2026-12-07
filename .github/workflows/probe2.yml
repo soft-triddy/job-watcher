@@ -4,10 +4,11 @@ jobs:
   p:
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          c(){ code=$(curl -s -m 25 -o /tmp/b -w "%{http_code} %{size_download} %{time_total}" -A "Mozilla/5.0" "$1"); echo "$code | $1"; head -c ${2:-0} /tmp/b | tr '\n' ' '; [ -n "$2" ] && echo; }
-          for s in superhuman grammarly superhumanai; do c "https://api.ashbyhq.com/posting-api/job-board/$s" 200; c "https://boards-api.greenhouse.io/v1/boards/$s/jobs" 200; done
-          for s in splitmetrics seatunique seat-unique evolwe evolweai; do c "https://api.ashbyhq.com/posting-api/job-board/$s" 120; c "https://boards-api.greenhouse.io/v1/boards/$s/jobs" 120; c "https://apply.workable.com/api/v1/widget/accounts/$s" 120; c "https://$s.recruitee.com/api/offers/" 120; c "https://api.lever.co/v0/postings/$s?mode=json" 120; c "https://$s.teamtailor.com/jobs.json" 60; c "https://$s.bamboohr.com/careers/list" 120; done
-          for u in https://superhuman.com/company/careers https://splitmetrics.com/careers/ https://www.seatunique.com/careers https://evolwe.ai/join-the-team/ https://laoshi.io/careers/; do c "$u"; grep -oiE "(ashbyhq|greenhouse|workable|lever\.co|recruitee|teamtailor|bamboohr|breezy|smartrecruiters|pinpoint|rippling|personio|notion\.site|careers\.[a-z]+)[^\"' ]{0,60}" /tmp/b | sort -u | head -8; done
-          c "https://vacancies-app.aviasales.ru/api/vacancies?language=ru" 1500
-          c "https://vacancies-app.aviasales.ru/api/vacancies?language=en" 300
+      - shell: bash {0}
+        run: |
+          for u in https://superhuman.com/company/careers https://evolwe.ai/join-the-team/ https://laoshi.io/careers/; do
+            curl -s -m 25 -o /tmp/b -w "%{http_code} %{size_download} %{time_total} | $u\n" -A "Mozilla/5.0" "$u"
+            grep -oiE "(ashbyhq|greenhouse|workable|lever\.co|recruitee|teamtailor|bamboohr|breezy|smartrecruiters|pinpoint|rippling|personio|notion\.site|/careers/[a-z0-9-]+|/jobs/[a-z0-9-]+)[^\"' <]{0,70}" /tmp/b | sort -u | head -12
+            grep -oiE "(market|growth|seo)[a-z ,&-]{0,50}(manager|lead|specialist|head)" /tmp/b | sort -u | head
+          done
+          curl -s -m 25 "https://vacancies-app.aviasales.ru/api/vacancies?language=ru" -A "Mozilla/5.0" -w "\n%{http_code}\n" | head -c 1500
