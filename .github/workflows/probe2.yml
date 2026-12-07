@@ -1,0 +1,12 @@
+name: probe2
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - shell: bash {0}
+        run: |
+          curl -s -m 25 -A "Mozilla/5.0" -o /tmp/b -w "%{http_code} %{size_download}\n" https://superhuman.com/company/careers/jobs
+          grep -oE 'href="[^"]*(job|position|gh_jid)[^"]*"' /tmp/b | sort -u | head -15
+          grep -oiE '"(title|name)":"[^"]{5,80}(Manager|Lead|Marketing)[^"]{0,40}"' /tmp/b | sort -u | head -10
+          grep -oiE "greenhouse[^\"' ]{0,80}|ashby[^\"' ]{0,80}|api/[a-z/-]*jobs[^\"' ]{0,60}" /tmp/b | sort -u | head -10
