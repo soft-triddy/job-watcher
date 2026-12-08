@@ -1,31 +1,17 @@
 [
  {
-  "company": "ВсеИнструменты.ру",
-  "title": "Solution Architect / Архитектор решений (маркетинг)",
-  "location": "Москва · Remote",
-  "why": "роль: architect",
-  "url": "https://career.habr.com/vacancies/1000169939"
- },
- {
-  "company": "ВсеИнструменты.ру",
-  "title": "Senior Designer (Ребрендинг)",
-  "location": "Москва",
-  "why": "роль: design",
-  "url": "https://career.habr.com/vacancies/1000169962"
- },
- {
-  "company": "Космос Тревел",
-  "title": "Менеджер по маркетингу и рекламе, графический дизайнер",
-  "location": "Сочи",
-  "why": "роль: дизайн",
-  "url": "https://career.habr.com/vacancies/1000170832"
- },
- {
-  "company": "Lead Reapers",
-  "title": "Маркетолог (TikTok Media Buyer | iGaming)",
+  "company": "IBS",
+  "title": "Инженер по нагрузочному тестированию (JMeter) / Performance QA Engineer",
   "location": "Remote",
-  "why": "шум: media buyer",
-  "url": "https://career.habr.com/vacancies/1000170354"
+  "why": "роль: engineer",
+  "url": "https://career.habr.com/vacancies/1000170231"
+ },
+ {
+  "company": "Abbott",
+  "title": "Специалист по контенту канала электронной коммерции / E-com Content Specialist",
+  "location": "Москва",
+  "why": "шум: content",
+  "url": "https://career.habr.com/vacancies/1000170193"
  },
  {
   "company": "Aviasales (Travelpayouts: Marketing)",
@@ -35,45 +21,38 @@
   "url": "https://www.aviasales.ru/about/vacancies/4270790"
  },
  {
-  "company": "Солар",
-  "title": "Product Marketing Manager",
-  "location": "Москва",
-  "why": "шум: product marketing",
-  "url": "https://career.habr.com/vacancies/1000167222"
- },
- {
-  "company": "CORE.XP",
-  "title": "SMM-менеджер / Контент-менеджер",
-  "location": "Москва",
-  "why": "шум: smm",
-  "url": "https://career.habr.com/vacancies/1000170876"
- },
- {
-  "company": "Космос Тревел",
-  "title": "Руководитель SMM",
-  "location": "Москва",
-  "why": "шум: smm",
-  "url": "https://career.habr.com/vacancies/1000170825"
- },
- {
-  "company": "Космос Тревел",
+  "company": "Makk",
   "title": "Бренд-маркетолог",
-  "location": "Москва",
+  "location": "Барнаул",
   "why": "шум: бренд",
-  "url": "https://career.habr.com/vacancies/1000170822"
+  "url": "https://career.habr.com/vacancies/1000170298"
  },
  {
-  "company": "МегаФон",
-  "title": "Бизнес-партнер по аналитике и эффективности бренда",
+  "company": "Skoltech",
+  "title": "Ведущий научный сотрудник (Телекоммуникационные протоколы и стандарты)",
   "location": "Москва",
-  "why": "шум: бренд",
-  "url": "https://career.habr.com/vacancies/1000167005"
- },
- {
-  "company": "ЕВРАЗ",
-  "title": "Руководитель коммуникационных проектов",
-  "location": "Нижний Тагил",
   "why": "шум: коммуникац",
-  "url": "https://career.habr.com/vacancies/1000170600"
+  "url": "https://career.habr.com/vacancies/1000170232"
+ },
+ {
+  "company": "Abbott",
+  "title": "Специалист по контенту канала электронной коммерции",
+  "location": "Москва",
+  "why": "шум: контент",
+  "url": "https://career.habr.com/vacancies/1000170188"
+ },
+ {
+  "company": "BI.ZONE",
+  "title": "Старший продуктовый маркетолог",
+  "location": "Москва",
+  "why": "шум: продуктов",
+  "url": "https://career.habr.com/vacancies/1000170646"
+ },
+ {
+  "company": "E-Promo",
+  "title": "Специалист по таргетированной рекламе",
+  "location": "Санкт-Петербург · Remote",
+  "why": "шум: таргет",
+  "url": "https://career.habr.com/vacancies/1000170652"
  }
 ]

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08 02:23 UTC",
+ "updated": "2026-12-08 15:43 UTC",
  "label": "📋 Хабр/Авиасейлс",
  "total": 6,
  "broken": 0,
- "jobs_total": 157,
- "marketing": 14,
+ "jobs_total": 145,
+ "marketing": 20,
  "sources": {
   "Хабр «маркетинг»": {
    "jobs": 50,
@@ -47,7 +47,7 @@
    "alerted": false
   },
   "Авиасейлс": {
-   "jobs": 23,
+   "jobs": 24,
    "err": "",
    "note": "",
    "bad_streak": 0,
