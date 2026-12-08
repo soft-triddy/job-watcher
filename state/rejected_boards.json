@@ -7,13 +7,6 @@
   "url": "https://career.habr.com/vacancies/1000169939"
  },
  {
-  "company": "Mindbox",
-  "title": "Менеджер по успеху клиентов (Customer success manager) в mid-market",
-  "location": "Москва",
-  "why": "роль: customer success",
-  "url": "https://career.habr.com/vacancies/1000170456"
- },
- {
   "company": "ВсеИнструменты.ру",
   "title": "Senior Designer (Ребрендинг)",
   "location": "Москва",
@@ -33,6 +26,13 @@
   "location": "Remote",
   "why": "шум: media buyer",
   "url": "https://career.habr.com/vacancies/1000170354"
+ },
+ {
+  "company": "Aviasales (Travelpayouts: Marketing)",
+  "title": "Product Marketing Lead",
+  "location": "Remote",
+  "why": "шум: product marketing",
+  "url": "https://www.aviasales.ru/about/vacancies/4270790"
  },
  {
   "company": "Солар",
@@ -57,24 +57,10 @@
  },
  {
   "company": "Космос Тревел",
-  "title": "Руководитель SMM",
-  "location": "Москва",
-  "why": "шум: smm",
-  "url": "https://career.habr.com/vacancies/1000170798"
- },
- {
-  "company": "Космос Тревел",
   "title": "Бренд-маркетолог",
   "location": "Москва",
   "why": "шум: бренд",
   "url": "https://career.habr.com/vacancies/1000170822"
- },
- {
-  "company": "Космос Тревел",
-  "title": "Бренд-менеджер ресторанов",
-  "location": "Москва",
-  "why": "шум: бренд",
-  "url": "https://career.habr.com/vacancies/1000170808"
  },
  {
   "company": "МегаФон",
@@ -82,5 +68,12 @@
   "location": "Москва",
   "why": "шум: бренд",
   "url": "https://career.habr.com/vacancies/1000167005"
+ },
+ {
+  "company": "ЕВРАЗ",
+  "title": "Руководитель коммуникационных проектов",
+  "location": "Нижний Тагил",
+  "why": "шум: коммуникац",
+  "url": "https://career.habr.com/vacancies/1000170600"
  }
 ]
