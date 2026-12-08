@@ -63,13 +63,6 @@
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8871486002"
  },
  {
-  "company": "Printify",
-  "title": "Mid-Market Account Executive",
-  "location": "",
-  "why": "роль: account executive",
-  "url": "https://wellfound.com/jobs/5017008-mid-market-account-executive"
- },
- {
   "company": "Temporal",
   "title": "Account Executive, Growth (Scale)",
   "location": "",
@@ -156,34 +149,6 @@
  {
   "company": "Databricks",
   "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-  "location": "Philadelphia, Pennsylvania",
-  "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8487768002"
- },
- {
-  "company": "Databricks",
-  "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-  "location": "Remote - Pennsylvania",
-  "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755482002"
- },
- {
-  "company": "Databricks",
-  "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-  "location": "Denver, Colorado",
-  "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8900134002"
- },
- {
-  "company": "Databricks",
-  "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-  "location": "Northeast - United States",
-  "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755474002"
- },
- {
-  "company": "Databricks",
-  "title": "Solutions Architect - Communications, Media, Entertainment and Games",
   "location": "New Jersey",
   "why": "роль: architect",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755492002"
@@ -198,9 +163,37 @@
  {
   "company": "Databricks",
   "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+  "location": "Northeast - United States",
+  "why": "роль: architect",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755474002"
+ },
+ {
+  "company": "Databricks",
+  "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+  "location": "Denver, Colorado",
+  "why": "роль: architect",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8900134002"
+ },
+ {
+  "company": "Databricks",
+  "title": "Solutions Architect - Communications, Media, Entertainment and Games",
   "location": "Remote - New York",
   "why": "роль: architect",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755476002"
+ },
+ {
+  "company": "Databricks",
+  "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+  "location": "Philadelphia, Pennsylvania",
+  "why": "роль: architect",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8487768002"
+ },
+ {
+  "company": "Databricks",
+  "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+  "location": "Remote - Pennsylvania",
+  "why": "роль: architect",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755482002"
  },
  {
   "company": "Databricks",
@@ -243,13 +236,6 @@
   "location": "Milan, Italy",
   "why": "роль: architect",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8921583002"
- },
- {
-  "company": "Databricks",
-  "title": "Solutions Architect – Digital Sovereignty",
-  "location": "Munich, Germany",
-  "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8932117002"
  },
  {
   "company": "Databricks",
@@ -306,13 +292,6 @@
   "location": "New Jersey; New York City, New York; Remote - New York",
   "why": "роль: capital market",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885039002"
- },
- {
-  "company": "Luxoft",
-  "title": "Business Analyst, Capital Markets (Post-Trade)",
-  "location": "",
-  "why": "роль: capital market",
-  "url": "https://career.luxoft.com/jobs/business-analyst-capital-markets-post-trade-30465"
  },
  {
   "company": "Preply",
@@ -401,9 +380,9 @@
  {
   "company": "Databricks",
   "title": "Sr. Forward Deployed Engineer (FDE) - Digital Native Business",
-  "location": "Mountain View, California",
+  "location": "San Francisco, California",
   "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8647743002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8488399002"
  },
  {
   "company": "Databricks",
@@ -436,9 +415,9 @@
  {
   "company": "Databricks",
   "title": "Sr. Forward Deployed Engineer (FDE) - Digital Native Business",
-  "location": "San Francisco, California",
+  "location": "Mountain View, California",
   "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8488399002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8647743002"
  },
  {
   "company": "Databricks",
@@ -623,11 +602,11 @@
   "url": "https://job-boards.greenhouse.io/flohealth/jobs/8042676003?gh_jid=8042676003"
  },
  {
-  "company": "QIC digital hub",
-  "title": "Senior Product Manager, Marketplace",
+  "company": "Gismart",
+  "title": "Growth Product Manager (AI RnD)",
   "location": "",
   "why": "роль: product manager",
-  "url": "https://www.qic.digital/careers/senior-product-manager-marketplace"
+  "url": "https://gismart.com/vacancy/growth-product-manager-ai-rnd/"
  },
  {
   "company": "Creatio",
@@ -642,6 +621,20 @@
   "location": "",
   "why": "роль: product owner",
   "url": "https://www.creatio.com/company/careers/job-openings/product-owner-marketing-product-1"
+ },
+ {
+  "company": "Creatio",
+  "title": "Product Owner (Application Lifecycle Management)",
+  "location": "",
+  "why": "роль: product owner",
+  "url": "https://www.creatio.com/company/careers/job-openings/product-owner-application-lifecycle-management"
+ },
+ {
+  "company": "Creatio",
+  "title": "Product Owner (Application Lifecycle Management)",
+  "location": "",
+  "why": "роль: product owner",
+  "url": "https://www.creatio.com/company/careers/job-openings/product-owner-application-lifecycle-management-0"
  },
  {
   "company": "Formlabs",
@@ -670,13 +663,6 @@
   "location": "",
   "why": "роль: representative",
   "url": "https://fundraiseup.com/careers/4753359005/?gh_jid=4753359005"
- },
- {
-  "company": "Gitlab",
-  "title": "Contract Talent Acquisition Sourcer, Sales (APJ)",
-  "location": "Remote, Singapore",
-  "why": "роль: talent acquisition",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8904961002"
  },
  {
   "company": "Infomediji",
@@ -728,13 +714,6 @@
   "url": "https://job-boards.eu.greenhouse.io/soft2bet/jobs/4787816101"
  },
  {
-  "company": "Unlimit",
-  "title": "Marketing Specialist (Email, Reputation & Affiliate)",
-  "location": "",
-  "why": "шум: affiliate",
-  "url": "https://jobs.lever.co/unlimit/56d9f75c-c372-43a6-94cd-7d0b8d92d856"
- },
- {
   "company": "Accel Club",
   "title": "Brand",
   "location": "",
@@ -756,6 +735,13 @@
   "url": "https://fireart.studio/careers/content-writer/"
  },
  {
+  "company": "Teleperformance",
+  "title": "Brand Advisor- English speaking market",
+  "location": "Greater Manchester-Manchester",
+  "why": "шум: brand",
+  "url": "https://careerseng-teleperformance.icims.com/jobs/103373/brand-advisor--english-speaking-market/job"
+ },
+ {
   "company": "Nord Security",
   "title": "Business Insight Manager · Mid-Senior Nord Security Vilnius Hybrid Marketing & Communications",
   "location": "",
@@ -768,13 +754,6 @@
   "location": "",
   "why": "шум: communications",
   "url": "https://nordsecurity.com/careers/a4bacc3a-299a-4ebe-9189-b0ee65d5e7b3/"
- },
- {
-  "company": "Nord Security",
-  "title": "Customer Lifecycle Manager · Mid-Senior · Saily Saily Vilnius / Kaunas Hybrid Marketing & Communications",
-  "location": "",
-  "why": "шум: communications",
-  "url": "https://nordsecurity.com/careers/a5dc56da-b79a-4317-871d-c475b2d474d9/"
  },
  {
   "company": "Nord Security",
@@ -896,6 +875,13 @@
   "url": "https://adapty.io/careers/content-marketing-manager/"
  },
  {
+  "company": "Adapty",
+  "title": "Head of Media & Content",
+  "location": "",
+  "why": "шум: content",
+  "url": "https://adapty.io/careers/head-of-media-content/"
+ },
+ {
   "company": "BETBY",
   "title": "PRODUCT OPERATIONS SPECIALIST (CONTENT FOCUS)",
   "location": "",
@@ -908,13 +894,6 @@
   "location": "",
   "why": "шум: content",
   "url": "https://career.centro.team/apply/Otkj9RJswT/Content-Moderation-Specialist"
- },
- {
-  "company": "Emerging Travel Group",
-  "title": "Content Editor",
-  "location": "",
-  "why": "шум: content",
-  "url": "https://www.emergingtravel.com/career/positions/108/?ref=%2Fcareer%2Fpositions%2F"
  },
  {
   "company": "Exante",
@@ -988,6 +967,13 @@
  },
  {
   "company": "Nord Security",
+  "title": "Copywriter · Mid-Senior · Coveron Coveron Vilnius / Kaunas Hybrid Marketing & Communications",
+  "location": "",
+  "why": "шум: copywrit",
+  "url": "https://nordsecurity.com/careers/acdda827-0d4f-4126-81d1-d0a2284e0101/"
+ },
+ {
+  "company": "Nord Security",
   "title": "Copywriter · Mid-Senior · Coveron Coveron Warsaw Hybrid Marketing & Communications",
   "location": "",
   "why": "шум: copywrit",
@@ -995,10 +981,17 @@
  },
  {
   "company": "Nord Security",
-  "title": "Copywriter · Mid-Senior · Coveron Coveron Vilnius / Kaunas Hybrid Marketing & Communications",
+  "title": "Creative Copywriter · Mid-Senior · Saily Saily Warsaw Hybrid Marketing & Communications",
   "location": "",
   "why": "шум: copywrit",
-  "url": "https://nordsecurity.com/careers/acdda827-0d4f-4126-81d1-d0a2284e0101/"
+  "url": "https://nordsecurity.com/careers/66ad66dc-7069-4640-839b-153ff6dfd9f0/"
+ },
+ {
+  "company": "Nord Security",
+  "title": "Creative Copywriter · Mid-Senior · Saily Saily Vilnius / Kaunas Hybrid Marketing & Communications",
+  "location": "",
+  "why": "шум: copywrit",
+  "url": "https://nordsecurity.com/careers/7983490e-2aee-4523-a00c-bc11ebb0daef/"
  },
  {
   "company": "Mate Academy",
@@ -1078,13 +1071,6 @@
   "url": "https://krisp.ai/jobs/partner-marketing-manager/"
  },
  {
-  "company": "Runa Capital",
-  "title": "Head of Field & Partner Marketing (Remote East Coast / Central)",
-  "location": "",
-  "why": "шум: partner marketing",
-  "url": "https://talent.runacap.com/companies/n8n-2-91d84904-994a-4de3-95e6-b6147df914fe/jobs/101842579-head-of-field-partner-marketing-remote-east-coast-central#content"
- },
- {
   "company": "Accel Club",
   "title": "Performance Marketing",
   "location": "",
@@ -1113,6 +1099,13 @@
   "url": "https://careers.formlabs.com/job/8247039/apply/"
  },
  {
+  "company": "Formlabs",
+  "title": "Senior Manager, Performance Marketing",
+  "location": "",
+  "why": "шум: performance",
+  "url": "https://careers.formlabs.com/job/8461365/apply/"
+ },
+ {
   "company": "Plurio AI",
   "title": "Head of Performance Marketing",
   "location": "",
@@ -1121,17 +1114,17 @@
  },
  {
   "company": "Nord Security",
-  "title": "PPC Expert · Senior NordVPN Vilnius / Kaunas Hybrid Marketing & Communications",
-  "location": "",
-  "why": "шум: ppc",
-  "url": "https://nordsecurity.com/careers/5ec55e95-18e0-4d94-b343-ff6c27efffa9/"
- },
- {
-  "company": "Nord Security",
   "title": "PPC Expert · Senior NordVPN Warsaw Hybrid Marketing & Communications",
   "location": "",
   "why": "шум: ppc",
   "url": "https://nordsecurity.com/careers/9a167a40-9500-4a72-8ebb-1de7b5d80559/"
+ },
+ {
+  "company": "Nord Security",
+  "title": "PPC Expert · Senior NordVPN Vilnius / Kaunas Hybrid Marketing & Communications",
+  "location": "",
+  "why": "шум: ppc",
+  "url": "https://nordsecurity.com/careers/5ec55e95-18e0-4d94-b343-ff6c27efffa9/"
  },
  {
   "company": "Nord Security",
@@ -1156,17 +1149,17 @@
  },
  {
   "company": "Nord Security",
-  "title": "PPC Specialist · Senior NordVPN Warsaw Hybrid Marketing & Communications",
-  "location": "",
-  "why": "шум: ppc",
-  "url": "https://nordsecurity.com/careers/825a025b-1e2a-4920-b0c1-18e2cadf5746/"
- },
- {
-  "company": "Nord Security",
   "title": "PPC Specialist · Senior NordVPN Vilnius / Kaunas Hybrid Marketing & Communications",
   "location": "",
   "why": "шум: ppc",
   "url": "https://nordsecurity.com/careers/e14dea78-0e58-4008-8191-77a3dea5adbb/"
+ },
+ {
+  "company": "Nord Security",
+  "title": "PPC Specialist · Senior NordVPN Warsaw Hybrid Marketing & Communications",
+  "location": "",
+  "why": "шум: ppc",
+  "url": "https://nordsecurity.com/careers/825a025b-1e2a-4920-b0c1-18e2cadf5746/"
  },
  {
   "company": "Immigram",
@@ -1239,13 +1232,6 @@
   "url": "https://careers.formlabs.com/job/8070550/apply/"
  },
  {
-  "company": "Mate Academy",
-  "title": "Product Marketing Manager (R&D APP)",
-  "location": "",
-  "why": "шум: product marketing",
-  "url": "https://career.mate.academy/jobs/8072093-product-marketing-manager-r-d-app"
- },
- {
   "company": "Nord Security",
   "title": "Product Marketing Manager · AI Security Nord B2B Vilnius / Kaunas Hybrid Marketing & Communications",
   "location": "",
@@ -1260,11 +1246,11 @@
   "url": "https://nordsecurity.com/careers/39e1f928-11f1-45fd-9c99-b32d0793ae62/"
  },
  {
-  "company": "Runa Capital",
-  "title": "Product Marketing Manager",
+  "company": "Semrush",
+  "title": "Global Head of Product Marketing PLG (Marketing Team)",
   "location": "",
   "why": "шум: product marketing",
-  "url": "https://talent.runacap.com/companies/procurify/jobs/101857037-product-marketing-manager#content"
+  "url": "https://careers.semrush.com/jobs/JR100969_Berlin/"
  },
  {
   "company": "Veriff",
@@ -1279,13 +1265,6 @@
   "location": "San Francisco, California",
   "why": "шум: public relations",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8860657002"
- },
- {
-  "company": "Emerging Travel Group",
-  "title": "Data Analyst (Loyalty & Retention)",
-  "location": "",
-  "why": "шум: retention",
-  "url": "https://www.emergingtravel.com/career/positions/196/?ref=%2Fcareer%2Fpositions%2F"
  },
  {
   "company": "Flowwow",
@@ -1335,6 +1314,13 @@
   "location": "",
   "why": "шум: user acquisition",
   "url": "https://easybrain.com/careers/vacancy/user-acquisition-manager"
+ },
+ {
+  "company": "Gismart",
+  "title": "User Acquisition Manager (AI RnD)",
+  "location": "",
+  "why": "шум: user acquisition",
+  "url": "https://gismart.com/vacancy/ua-manager-meta-genflex-ai/"
  },
  {
   "company": "Gismart",
