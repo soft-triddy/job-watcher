@@ -140,13 +140,6 @@
   "url": "https://jobs.ashbyhq.com/1password/197457a9-acda-42e7-b23a-3ac11c00dda3"
  },
  {
-  "company": "1Password",
-  "title": "Account Executive - Commercial (Mid-Market), San Francisco/Bay Area",
-  "location": "San Francisco, CA",
-  "why": "роль: account executive",
-  "url": "https://jobs.ashbyhq.com/1password/4c385433-be83-4338-ab0b-11e9fae5402a"
- },
- {
   "company": "HerculesAI",
   "title": "Senior Technical Account Executive, Mid-market",
   "location": "San Francisco",
@@ -198,9 +191,9 @@
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
-  "location": "Detroit, MI",
+  "location": "Huntsville, AL",
   "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290686007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290692007"
  },
  {
   "company": "Xometry",
@@ -212,16 +205,16 @@
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
-  "location": "Waltham, MA",
+  "location": "Detroit, MI",
   "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290693007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290686007"
  },
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
-  "location": "Huntsville, AL",
+  "location": "Waltham, MA",
   "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290692007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290693007"
  },
  {
   "company": "Xometry",
@@ -617,6 +610,13 @@
  },
  {
   "company": "Joom",
+  "title": "AI Automation Engineer (Growth) at JoomPulse",
+  "location": "Lisbon",
+  "why": "роль: engineer",
+  "url": "https://apply.workable.com/j/3DBC2703DB"
+ },
+ {
+  "company": "Joom",
   "title": "Senior Data Acquisition Engineer at JoomPulse",
   "location": "Lisbon",
   "why": "роль: engineer",
@@ -793,13 +793,6 @@
  {
   "company": "Ruby Labs",
   "title": "Senior Growth Product Manager",
-  "location": "European Union",
-  "why": "роль: product manager",
-  "url": "https://jobs.ashbyhq.com/ruby-labs/d16eca81-ea62-4592-a0cc-5d742c8c1b0f"
- },
- {
-  "company": "Ruby Labs",
-  "title": "Senior Growth Product Manager",
   "location": "Ukraine",
   "why": "роль: product manager",
   "url": "https://jobs.ashbyhq.com/ruby-labs/946e2f7c-5c28-48a2-b1e5-7ce88f89cb5a"
@@ -842,30 +835,16 @@
  {
   "company": "Xometry",
   "title": "Senior Product Manager, Account-Based Marketing & Targeted Messaging",
-  "location": "North Bethesda, MD",
-  "why": "роль: product manager",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5285905007"
- },
- {
-  "company": "Xometry",
-  "title": "Senior Product Manager, Account-Based Marketing & Targeted Messaging",
   "location": "Waltham, MA",
   "why": "роль: product manager",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5292464007"
  },
  {
   "company": "Xometry",
-  "title": "Staff Product Manager, Supplier Experience & Go-to-Market (Thomas)",
-  "location": "Waltham, MA",
-  "why": "роль: product manager",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5292471007"
- },
- {
-  "company": "Xometry",
-  "title": "Staff Product Manager, Supplier Experience & Go-to-Market (Thomas)",
+  "title": "Senior Product Manager, Account-Based Marketing & Targeted Messaging",
   "location": "North Bethesda, MD",
   "why": "роль: product manager",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5285920007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5285905007"
  },
  {
   "company": "Viseven",
@@ -939,10 +918,10 @@
  },
  {
   "company": "MGID",
-  "title": "Client Acquisition/Sales Manager (AdTech, Media Option)",
+  "title": "Client Acquisition/Sales Executive (AdTech, Media Option)",
   "location": "Bangkok, Krung Thep Maha Nakhon, Thailand",
   "why": "роль: sales",
-  "url": "https://careers.mgid.com/o/client-acquisitionsales-manager-adtech-media-option"
+  "url": "https://careers.mgid.com/o/client-acquisitionsales-executive-adtech-media-option"
  },
  {
   "company": "Solidgate",
@@ -1020,6 +999,20 @@
   "location": "Київ, UA",
   "why": "шум: acquisition",
   "url": "https://gen-tech.breezy.hr/p/f4e8a6614006-partner-acquisition-manager-b2c"
+ },
+ {
+  "company": "Joom",
+  "title": "Merchant Acquisition Marketing Manager at Joom",
+  "location": "Shenzhen",
+  "why": "шум: acquisition",
+  "url": "https://apply.workable.com/j/32796659D9"
+ },
+ {
+  "company": "MGID",
+  "title": "Publisher Acquisition Executive (AdTech, Vietnam)",
+  "location": "Ho Chi Minh, Hồ Chí Minh, Vietnam",
+  "why": "шум: acquisition",
+  "url": "https://careers.mgid.com/o/publisher-acquisition-executive-adtech-vietnam"
  },
  {
   "company": "MGID",
@@ -1155,13 +1148,6 @@
   "url": "https://indrive.pinpointhq.com/en/postings/b751ef0c-4aa1-43ab-b174-ab4cc64b2514"
  },
  {
-  "company": "inDrive",
-  "title": "Drivers Branding Supervisor",
-  "location": "Mexico",
-  "why": "шум: brand",
-  "url": "https://indrive.pinpointhq.com/en/postings/d05ec9bc-5012-4433-b997-df373343fe00"
- },
- {
   "company": "1Password",
   "title": "Senior Communications Manager",
   "location": "Remote (United States | Canada)",
@@ -1220,9 +1206,9 @@
  {
   "company": "Xometry",
   "title": "Technical Executive Communications Manager",
-  "location": "Waltham, MA",
+  "location": "North Bethesda, MD",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5265567007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5257253007"
  },
  {
   "company": "Xometry",
@@ -1234,16 +1220,9 @@
  {
   "company": "Xometry",
   "title": "Technical Executive Communications Manager",
-  "location": "North Bethesda, MD",
+  "location": "Waltham, MA",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5257253007"
- },
- {
-  "company": "Xometry",
-  "title": "Vice President, Communications ",
-  "location": "North Bethesda, MD ",
-  "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5278186007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5265567007"
  },
  {
   "company": "Xometry",
@@ -1251,6 +1230,13 @@
   "location": "Waltham, MA",
   "why": "шум: communications",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5278188007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Vice President, Communications ",
+  "location": "North Bethesda, MD ",
+  "why": "шум: communications",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5278186007"
  },
  {
   "company": "Ahrefs",
@@ -1365,13 +1351,6 @@
   "url": "https://jobs.ashbyhq.com/inworld-ai/c0214d0c-6526-4da3-91d1-cb4623287684"
  },
  {
-  "company": "Noom",
-  "title": "Director, Content Strategy",
-  "location": "New York, New York, United States; Princeton, New Jersey, United States",
-  "why": "шум: content",
-  "url": "https://www.noom.com/careers/job-listings/?gh_jid=8259974"
- },
- {
   "company": "Paysend",
   "title": "Director, Content Production",
   "location": "",
@@ -1433,6 +1412,13 @@
   "location": "Tel Aviv",
   "why": "шум: content",
   "url": "https://jobs.lever.co/airslate/65b92dec-8594-4b9e-afb0-59d79450f1ca"
+ },
+ {
+  "company": "Flo Health",
+  "title": "Marketing Copywriter",
+  "location": "London",
+  "why": "шум: copywrit",
+  "url": "https://job-boards.greenhouse.io/flohealth/jobs/8217502003"
  },
  {
   "company": "Duolingo",
@@ -1499,7 +1485,7 @@
  },
  {
   "company": "SKELAR",
-  "title": "Senior/Lead Creative Marketing Manager — Risora",
+  "title": "Senior/Lead Creative Marketing Manager — EdTech",
   "location": "Warsaw",
   "why": "шум: creative",
   "url": "https://jobs.ashbyhq.com/SKELAR/04846c19-0c91-4d17-94a9-8fe0a9125413"
@@ -1661,13 +1647,6 @@
  {
   "company": "Xometry",
   "title": "Senior Lifecycle Marketing Manager",
-  "location": "Waltham, MA",
-  "why": "шум: lifecycle",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5273973007"
- },
- {
-  "company": "Xometry",
-  "title": "Senior Lifecycle Marketing Manager",
   "location": "Lexington, KY",
   "why": "шум: lifecycle",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5273974007"
@@ -1678,6 +1657,13 @@
   "location": "North Bethesda, MD",
   "why": "шум: lifecycle",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5273969007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Senior Lifecycle Marketing Manager",
+  "location": "Waltham, MA",
+  "why": "шум: lifecycle",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5273973007"
  },
  {
   "company": "Surfshark",
@@ -1751,6 +1737,13 @@
  },
  {
   "company": "AI Digital",
+  "title": "Performance Optimization Manager",
+  "location": "Remote job",
+  "why": "шум: performance",
+  "url": "https://aidigital.recruitee.com/o/performance-optimization-manager-3"
+ },
+ {
+  "company": "AI Digital",
   "title": "Performance Optimization Manager, Indian Hub",
   "location": "Remote job",
   "why": "шум: performance",
@@ -1776,13 +1769,6 @@
   "location": "New York, NY",
   "why": "шум: performance",
   "url": "https://careers.duolingo.com/jobs/8895215002?gh_jid=8895215002"
- },
- {
-  "company": "Flo Health",
-  "title": "Performance Marketing Copywriter",
-  "location": "London",
-  "why": "шум: performance",
-  "url": "https://job-boards.greenhouse.io/flohealth/jobs/8217502003"
  },
  {
   "company": "HerculesAI",
