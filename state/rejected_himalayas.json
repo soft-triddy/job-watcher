@@ -1,12 +1,5 @@
 [
  {
-  "company": "Autodesk",
-  "title": "Midmarket Account Executive, Global Expansion Sales",
-  "location": "148 стран, есть Кыргызстан",
-  "why": "роль: account executive",
-  "url": "https://himalayas.app/companies/autodesk/jobs/midmarket-account-executive-global-expansion-sales-5160571853?utm_source=api"
- },
- {
   "company": "VAme Ltd",
   "title": "Senior Account Executive – B2B SaaS (US Market)",
   "location": "",
@@ -147,8 +140,15 @@
   "url": "https://himalayas.app/companies/canonical/jobs/content-marketing-team-manager?utm_source=api"
  },
  {
+  "company": "TensorPass",
+  "title": "Content and Community Lead",
+  "location": "",
+  "why": "шум: content",
+  "url": "https://himalayas.app/companies/tensorpass/jobs/content-and-community-lead?utm_source=api"
+ },
+ {
   "company": "Arkscale Ventures",
-  "title": "Email Marketing Agency Founder (Remote): 1,000 USD a month + profit share",
+  "title": "Email Marketing Agency Founder (Remote): monthly allowance + profit share",
   "location": "",
   "why": "шум: email",
   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/email-marketing-agency-founder-remote-1-000-usd-a-month-profit-share?utm_source=api"
@@ -215,13 +215,6 @@
   "location": "174 стран, есть Кыргызстан",
   "why": "шум: performance",
   "url": "https://himalayas.app/companies/careerxtra/jobs/senior-performance-marketer-adult-rtb-europe-asia?utm_source=api"
- },
- {
-  "company": "Finch",
-  "title": "Head of Client Success, EMEA (Performance Agency)",
-  "location": "148 стран, есть Кыргызстан",
-  "why": "шум: performance",
-  "url": "https://himalayas.app/companies/finch/jobs/head-of-client-success-emea-performance-agency?utm_source=api"
  },
  {
   "company": "RMG Talent",
@@ -320,6 +313,13 @@
   "location": "148 стран, есть Кыргызстан",
   "why": "шум: social media",
   "url": "https://himalayas.app/companies/salve-inno-consulting/jobs/social-media-marketing-specialist-with-russian?utm_source=api"
+ },
+ {
+  "company": "TensorPass",
+  "title": "Social Media and Creator Manager",
+  "location": "",
+  "why": "шум: social media",
+  "url": "https://himalayas.app/companies/tensorpass/jobs/social-media-and-creator-manager?utm_source=api"
  },
  {
   "company": "Bjak",
