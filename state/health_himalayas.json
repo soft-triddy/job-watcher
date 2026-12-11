@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-10 00:09 UTC",
+ "updated": "2026-12-11 02:39 UTC",
  "label": "🏔 Himalayas",
  "total": 10,
  "broken": 0,
- "jobs_total": 263,
- "marketing": 55,
+ "jobs_total": 262,
+ "marketing": 54,
  "sources": {
   "мир: «marketing»": {
-   "jobs": 81,
+   "jobs": 84,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "alerted": false
   },
   "мир: «growth»": {
@@ -19,7 +19,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "alerted": false
   },
   "мир: «demand»": {
@@ -27,7 +27,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "alerted": false
   },
   "мир: «seo»": {
@@ -35,7 +35,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "alerted": false
   },
   "мир: «crm»": {
@@ -43,7 +43,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "alerted": false
   },
   "KG: «marketing»": {
@@ -51,15 +51,15 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "alerted": false
   },
   "KG: «growth»": {
-   "jobs": 55,
+   "jobs": 51,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "alerted": false
   },
   "KG: «demand»": {
@@ -67,15 +67,15 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "alerted": false
   },
   "KG: «seo»": {
-   "jobs": 31,
+   "jobs": 33,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "alerted": false
   },
   "KG: «crm»": {
@@ -83,7 +83,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-10",
+   "last_ok": "2026-12-11",
    "alerted": false
   }
  }
