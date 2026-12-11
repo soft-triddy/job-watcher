@@ -15,6 +15,13 @@
  },
  {
   "company": "Xometry",
+  "title": "Digital Marketing Account Manager",
+  "location": "Waltham, MA",
+  "why": "гео: MA",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5324428007"
+ },
+ {
+  "company": "Xometry",
   "title": "Senior Digital Marketing Account Manager ",
   "location": "Waltham, MA ",
   "why": "гео: MA",
@@ -504,13 +511,6 @@
   "url": "https://job-boards.eu.greenhouse.io/coherentsolutions/jobs/4951669101"
  },
  {
-  "company": "Coherent Solutions",
-  "title": "Java Developer (Digital Marketing domain)",
-  "location": "Mexico",
-  "why": "роль: engineer",
-  "url": "https://job-boards.eu.greenhouse.io/coherentsolutions/jobs/4918655101"
- },
- {
   "company": "DataDome",
   "title": "Senior Frontend Engineer (Full Stack growth path)",
   "location": "France - Remote",
@@ -523,6 +523,13 @@
   "location": "New York, NY; Pittsburgh, PA",
   "why": "роль: engineer",
   "url": "https://careers.duolingo.com/jobs/8970778002?gh_jid=8970778002"
+ },
+ {
+  "company": "Duolingo",
+  "title": "Senior Engineering Manager, Growth",
+  "location": "Pittsburgh, PA",
+  "why": "роль: engineer",
+  "url": "https://careers.duolingo.com/jobs/8982141002?gh_jid=8982141002"
  },
  {
   "company": "Duolingo",
@@ -586,20 +593,6 @@
   "location": "Vilnius",
   "why": "роль: engineer",
   "url": "https://jobs.ashbyhq.com/hostinger/803969f6-22ae-4896-b6a4-914ee2ae4e28"
- },
- {
-  "company": "Hostinger",
-  "title": "System Engineer | Email Team",
-  "location": "Vilnius",
-  "why": "роль: engineer",
-  "url": "https://jobs.ashbyhq.com/hostinger/2b1f5cd4-f4ca-4078-830f-4f0479bf5c92"
- },
- {
-  "company": "Hostinger",
-  "title": "Quality Engineer | Growth Team",
-  "location": "Vilnius",
-  "why": "роль: engineer",
-  "url": "https://jobs.ashbyhq.com/hostinger/5de8eec3-9a53-4d6f-ac52-fcba9a9cd2dd"
  },
  {
   "company": "Hostinger",
@@ -719,6 +712,20 @@
   "location": "United States",
   "why": "роль: product manager",
   "url": "https://jobs.ashbyhq.com/clickhouse/dab5bb2b-db63-49b4-b839-684dc4743675"
+ },
+ {
+  "company": "ClickHouse",
+  "title": "Product Manager, Growth",
+  "location": "United States",
+  "why": "роль: product manager",
+  "url": "https://jobs.ashbyhq.com/clickhouse/93797c26-90bb-42c9-8674-c33529059fe5"
+ },
+ {
+  "company": "ClickHouse",
+  "title": "Product Manager, Growth",
+  "location": "United Kingdom",
+  "why": "роль: product manager",
+  "url": "https://jobs.ashbyhq.com/clickhouse/d624eea0-6241-49a5-95d9-c084451ea191"
  },
  {
   "company": "Duolingo",
@@ -1141,18 +1148,18 @@
   "url": "https://indrive.pinpointhq.com/en/postings/b751ef0c-4aa1-43ab-b174-ab4cc64b2514"
  },
  {
+  "company": "inDrive",
+  "title": "Integrated Media Manager (Brand Awareness), Mexico & CAM",
+  "location": "Mexico",
+  "why": "шум: brand",
+  "url": "https://indrive.pinpointhq.com/en/postings/84a6451e-206d-44c6-950d-fc2368d720fa"
+ },
+ {
   "company": "1Password",
   "title": "Senior Communications Manager",
   "location": "Remote (United States | Canada)",
   "why": "шум: communications",
   "url": "https://jobs.ashbyhq.com/1password/08cb1ce3-984a-4878-b445-45632020d221"
- },
- {
-  "company": "1Password",
-  "title": "Senior Staff GTM Communications Manager",
-  "location": "Toronto, ON",
-  "why": "шум: communications",
-  "url": "https://jobs.ashbyhq.com/1password/6dd97f24-9dcd-45dc-8d00-dfeff5971453"
  },
  {
   "company": "ClickHouse",
@@ -1199,13 +1206,6 @@
  {
   "company": "Xometry",
   "title": "Technical Executive Communications Manager",
-  "location": "Waltham, MA",
-  "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5265567007"
- },
- {
-  "company": "Xometry",
-  "title": "Technical Executive Communications Manager",
   "location": "Lexington, KY",
   "why": "шум: communications",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5265566007"
@@ -1219,10 +1219,10 @@
  },
  {
   "company": "Xometry",
-  "title": "Vice President, Communications ",
+  "title": "Technical Executive Communications Manager",
   "location": "Waltham, MA",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5278188007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5265567007"
  },
  {
   "company": "Xometry",
@@ -1230,6 +1230,13 @@
   "location": "North Bethesda, MD ",
   "why": "шум: communications",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5278186007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Vice President, Communications ",
+  "location": "Waltham, MA",
+  "why": "шум: communications",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5278188007"
  },
  {
   "company": "Ahrefs",
@@ -1400,20 +1407,6 @@
   "url": "https://job-boards.greenhouse.io/flohealth/jobs/8217502003"
  },
  {
-  "company": "Duolingo",
-  "title": "Senior Creative Director, Marketing",
-  "location": "London, England",
-  "why": "шум: creative",
-  "url": "https://careers.duolingo.com/jobs/8442934002?gh_jid=8442934002"
- },
- {
-  "company": "Duolingo",
-  "title": "Senior Creative Director, Marketing",
-  "location": "New York, NY",
-  "why": "шум: creative",
-  "url": "https://careers.duolingo.com/jobs/8442932002?gh_jid=8442932002"
- },
- {
   "company": "Genesis (Studio)",
   "title": "Creative Marketing Manager",
   "location": "Київ, UA",
@@ -1457,7 +1450,7 @@
  },
  {
   "company": "SKELAR",
-  "title": "Creative Marketing Manager ",
+  "title": "Creative Marketing Manager - R&D ",
   "location": "Ukraine, Remote",
   "why": "шум: creative",
   "url": "https://jobs.ashbyhq.com/SKELAR/d938af7c-4b54-48c6-b15b-a752b7ec1eec"
@@ -1631,27 +1624,6 @@
   "url": "https://jobs.ashbyhq.com/manychat/44e1f61b-1451-4e2c-ad6b-ced3f2c6e4e4"
  },
  {
-  "company": "Xometry",
-  "title": "Senior Lifecycle Marketing Manager",
-  "location": "Lexington, KY",
-  "why": "шум: lifecycle",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5273974007"
- },
- {
-  "company": "Xometry",
-  "title": "Senior Lifecycle Marketing Manager",
-  "location": "Waltham, MA",
-  "why": "шум: lifecycle",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5273973007"
- },
- {
-  "company": "Xometry",
-  "title": "Senior Lifecycle Marketing Manager",
-  "location": "North Bethesda, MD",
-  "why": "шум: lifecycle",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5273969007"
- },
- {
   "company": "Surfshark",
   "title": "Senior Paid Social Specialist (HeyPolo)",
   "location": "Vilnius",
@@ -1771,13 +1743,6 @@
   "url": "https://jobs.ashbyhq.com/hostinger/3daacc1e-8e05-4f05-b7d3-8f1d0774649d"
  },
  {
-  "company": "Praktika.ai",
-  "title": "Performance Marketing Manger",
-  "location": "",
-  "why": "шум: performance",
-  "url": "https://praktika.teamtailor.com/jobs/8464853-performance-marketing-manger"
- },
- {
   "company": "Ruby Labs",
   "title": "Senior Influencer Marketing Manager (Performance)",
   "location": "Ukraine",
@@ -1821,7 +1786,7 @@
  },
  {
   "company": "Humanoid AI",
-  "title": "PR Manager - Influencer Relations & Events",
+  "title": "PR Manager, Influencer Relations & Events",
   "location": "UK, London",
   "why": "шум: pr",
   "url": "https://jobs.ashbyhq.com/humanoid/2a4b61a6-e959-43f6-a3e0-4b4e43748db6"
@@ -2002,13 +1967,6 @@
   "url": "https://jobs.ashbyhq.com/tempo-io/1f624100-96c9-4e90-ae43-6d2debc9a991"
  },
  {
-  "company": "Surfshark",
-  "title": "Head of Retention&LTV",
-  "location": "Vilnius",
-  "why": "шум: retention",
-  "url": "https://jobs.ashbyhq.com/surfshark/a097715a-0731-4010-8fcc-eb5b42581896"
- },
- {
   "company": "Genesis (Studio)",
   "title": "Senior SMM Manager (Scriptwriter)",
   "location": "Ukraine",
@@ -2051,6 +2009,34 @@
   "url": "https://jobs.ashbyhq.com/hostinger/14b838ac-5187-4c43-aa02-ef67832a0bed"
  },
  {
+  "company": "HumanSignal",
+  "title": "Freelance Social Media Expert – AI Training",
+  "location": "Thailand",
+  "why": "шум: social media",
+  "url": "https://job-boards.greenhouse.io/humansignal/jobs/6289479004"
+ },
+ {
+  "company": "HumanSignal",
+  "title": "Freelance Social Media Expert – AI Training",
+  "location": "Germany",
+  "why": "шум: social media",
+  "url": "https://job-boards.greenhouse.io/humansignal/jobs/6289482004"
+ },
+ {
+  "company": "HumanSignal",
+  "title": "Freelance Social Media Expert – AI Training",
+  "location": "Vietnam",
+  "why": "шум: social media",
+  "url": "https://job-boards.greenhouse.io/humansignal/jobs/6290295004"
+ },
+ {
+  "company": "HumanSignal",
+  "title": "Freelance Social Media Expert – AI Training",
+  "location": "Spain",
+  "why": "шум: social media",
+  "url": "https://job-boards.greenhouse.io/humansignal/jobs/6289481004"
+ },
+ {
   "company": "SKELAR",
   "title": "Social Media Manager (Employer Brand) - Self-Improvement",
   "location": "Warsaw",
@@ -2063,6 +2049,13 @@
   "location": "Kyiv",
   "why": "шум: social media",
   "url": "https://jobs.ashbyhq.com/solidgate/844f88c2-4a84-4c31-a021-1d2feee2149f"
+ },
+ {
+  "company": "Xometry",
+  "title": "Social Media Manager ",
+  "location": "Bangalore, India",
+  "why": "шум: social media",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5318439007"
  },
  {
   "company": "Ruby Labs",
@@ -2224,13 +2217,6 @@
   "location": "Lviv",
   "why": "шум: user acquisition",
   "url": "https://jobs.ashbyhq.com/SKELAR/f8adb9dd-f2fb-439c-9a70-f206e0a91d08"
- },
- {
-  "company": "SKELAR",
-  "title": "User Acquisition Manager (Meta) - Business Tools App",
-  "location": "Global, Remote",
-  "why": "шум: user acquisition",
-  "url": "https://jobs.ashbyhq.com/SKELAR/7e352dff-cdb0-43ef-8a4a-07ff783bb32c"
  },
  {
   "company": "SKELAR",
