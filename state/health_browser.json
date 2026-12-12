@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12 01:04 UTC",
+ "updated": "2026-12-12 23:38 UTC",
  "label": "🌐 Браузер",
  "total": 298,
- "broken": 2,
- "jobs_total": 2986,
+ "broken": 1,
+ "jobs_total": 2988,
  "marketing": 106,
  "sources": {
   "Accel Club": {
@@ -647,9 +647,9 @@
    "alerted": false
   },
   "WayRay": {
-   "jobs": 2,
+   "jobs": 1,
    "err": "",
-   "note": "json",
+   "note": "текстовый режим, маркетинг: 0",
    "bad_streak": 0,
    "last_ok": "2026-12-12",
    "alerted": false
@@ -671,11 +671,11 @@
    "alerted": false
   },
   "Kolesa Group": {
-   "jobs": 0,
-   "err": "завис > 75с",
-   "note": "",
-   "bad_streak": 1,
-   "last_ok": "2026-12-11",
+   "jobs": 2,
+   "err": "",
+   "note": "dom",
+   "bad_streak": 0,
+   "last_ok": "2026-12-12",
    "alerted": false
   },
   "ElectroNeek": {
@@ -815,7 +815,7 @@
    "alerted": false
   },
   "Group IB": {
-   "jobs": 21,
+   "jobs": 26,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -831,7 +831,7 @@
    "alerted": false
   },
   "Nord Security": {
-   "jobs": 82,
+   "jobs": 84,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -871,7 +871,7 @@
    "alerted": false
   },
   "Flo": {
-   "jobs": 38,
+   "jobs": 39,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -1218,7 +1218,7 @@
    "jobs": 0,
    "err": "завис > 75с",
    "note": "",
-   "bad_streak": 73,
+   "bad_streak": 74,
    "last_ok": "",
    "alerted": true
   },
@@ -1711,7 +1711,7 @@
    "alerted": false
   },
   "JET": {
-   "jobs": 21,
+   "jobs": 16,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -1951,7 +1951,7 @@
    "alerted": false
   },
   "R-Pharm": {
-   "jobs": 145,
+   "jobs": 142,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -2023,7 +2023,7 @@
    "alerted": false
   },
   "Selectel": {
-   "jobs": 9,
+   "jobs": 11,
    "err": "",
    "note": "json",
    "bad_streak": 0,
