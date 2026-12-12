@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-11 02:39 UTC",
+ "updated": "2026-12-12 02:30 UTC",
  "label": "🏔 Himalayas",
  "total": 10,
  "broken": 0,
- "jobs_total": 262,
- "marketing": 54,
+ "jobs_total": 264,
+ "marketing": 53,
  "sources": {
   "мир: «marketing»": {
-   "jobs": 84,
+   "jobs": 85,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-11",
+   "last_ok": "2026-12-12",
    "alerted": false
   },
   "мир: «growth»": {
-   "jobs": 20,
+   "jobs": 21,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-11",
+   "last_ok": "2026-12-12",
    "alerted": false
   },
   "мир: «demand»": {
@@ -27,7 +27,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-11",
+   "last_ok": "2026-12-12",
    "alerted": false
   },
   "мир: «seo»": {
@@ -35,15 +35,15 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-11",
+   "last_ok": "2026-12-12",
    "alerted": false
   },
   "мир: «crm»": {
-   "jobs": 28,
+   "jobs": 26,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-11",
+   "last_ok": "2026-12-12",
    "alerted": false
   },
   "KG: «marketing»": {
@@ -51,15 +51,15 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-11",
+   "last_ok": "2026-12-12",
    "alerted": false
   },
   "KG: «growth»": {
-   "jobs": 51,
+   "jobs": 52,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-11",
+   "last_ok": "2026-12-12",
    "alerted": false
   },
   "KG: «demand»": {
@@ -67,7 +67,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-11",
+   "last_ok": "2026-12-12",
    "alerted": false
   },
   "KG: «seo»": {
@@ -75,7 +75,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-11",
+   "last_ok": "2026-12-12",
    "alerted": false
   },
   "KG: «crm»": {
@@ -83,7 +83,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-11",
+   "last_ok": "2026-12-12",
    "alerted": false
   }
  }
