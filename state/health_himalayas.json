@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-14 00:56 UTC",
+ "updated": "2026-12-15 06:42 UTC",
  "label": "🏔 Himalayas",
  "total": 10,
  "broken": 0,
- "jobs_total": 268,
+ "jobs_total": 279,
  "marketing": 55,
  "sources": {
   "мир: «marketing»": {
-   "jobs": 87,
+   "jobs": 85,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "alerted": false
   },
   "мир: «growth»": {
@@ -19,7 +19,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "alerted": false
   },
   "мир: «demand»": {
@@ -27,7 +27,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "alerted": false
   },
   "мир: «seo»": {
@@ -35,15 +35,15 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "alerted": false
   },
   "мир: «crm»": {
-   "jobs": 27,
+   "jobs": 29,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "alerted": false
   },
   "KG: «marketing»": {
@@ -51,7 +51,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "alerted": false
   },
   "KG: «growth»": {
@@ -59,7 +59,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "alerted": false
   },
   "KG: «demand»": {
@@ -67,7 +67,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "alerted": false
   },
   "KG: «seo»": {
@@ -75,7 +75,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "alerted": false
   },
   "KG: «crm»": {
@@ -83,7 +83,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-14",
+   "last_ok": "2026-12-15",
    "alerted": false
   }
  }
