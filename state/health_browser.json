@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16 03:29 UTC",
+ "updated": "2026-12-16 18:32 UTC",
  "label": "🌐 Браузер",
- "total": 298,
- "broken": 1,
- "jobs_total": 3079,
- "marketing": 107,
+ "total": 299,
+ "broken": 2,
+ "jobs_total": 3045,
+ "marketing": 116,
  "sources": {
   "Accel Club": {
    "jobs": 8,
@@ -151,7 +151,7 @@
    "alerted": false
   },
   "Plurio AI": {
-   "jobs": 9,
+   "jobs": 8,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -223,7 +223,7 @@
    "alerted": false
   },
   "Exante": {
-   "jobs": 19,
+   "jobs": 17,
    "err": "",
    "note": "json-без-ссылок",
    "bad_streak": 0,
@@ -343,7 +343,7 @@
    "alerted": false
   },
   "Grid Dynamics": {
-   "jobs": 174,
+   "jobs": 172,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -359,7 +359,7 @@
    "alerted": false
   },
   "Infomediji": {
-   "jobs": 56,
+   "jobs": 58,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -735,7 +735,7 @@
    "alerted": false
   },
   "Luxoft": {
-   "jobs": 7,
+   "jobs": 15,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -809,7 +809,7 @@
   "Plesk": {
    "jobs": 1,
    "err": "",
-   "note": "json",
+   "note": "текстовый режим, маркетинг: 0",
    "bad_streak": 0,
    "last_ok": "2026-12-16",
    "alerted": false
@@ -831,7 +831,7 @@
    "alerted": false
   },
   "Nord Security": {
-   "jobs": 91,
+   "jobs": 90,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -847,7 +847,7 @@
    "alerted": false
   },
   "Service Titan": {
-   "jobs": 72,
+   "jobs": 75,
    "err": "",
    "note": "json",
    "bad_streak": 0,
@@ -863,7 +863,7 @@
    "alerted": false
   },
   "Krisp": {
-   "jobs": 8,
+   "jobs": 7,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -871,7 +871,7 @@
    "alerted": false
   },
   "Flo": {
-   "jobs": 39,
+   "jobs": 38,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -903,7 +903,7 @@
    "alerted": false
   },
   "Databricks": {
-   "jobs": 787,
+   "jobs": 780,
    "err": "",
    "note": "json",
    "bad_streak": 0,
@@ -935,7 +935,7 @@
    "alerted": false
   },
   "Formlabs": {
-   "jobs": 249,
+   "jobs": 258,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -1167,7 +1167,7 @@
    "alerted": false
   },
   "Temporal": {
-   "jobs": 102,
+   "jobs": 101,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -1207,7 +1207,7 @@
    "alerted": false
   },
   "QIC digital hub": {
-   "jobs": 7,
+   "jobs": 8,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -1218,7 +1218,7 @@
    "jobs": 0,
    "err": "завис > 75с",
    "note": "",
-   "bad_streak": 77,
+   "bad_streak": 78,
    "last_ok": "",
    "alerted": true
   },
@@ -1535,7 +1535,7 @@
    "alerted": false
   },
   "Creatio": {
-   "jobs": 81,
+   "jobs": 79,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -1599,7 +1599,7 @@
    "alerted": false
   },
   "EVO Group": {
-   "jobs": 11,
+   "jobs": 12,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -1695,10 +1695,10 @@
    "alerted": false
   },
   "iSpring": {
-   "jobs": 8,
-   "err": "",
-   "note": "dom",
-   "bad_streak": 0,
+   "jobs": 0,
+   "err": "завис > 75с",
+   "note": "",
+   "bad_streak": 1,
    "last_ok": "2026-12-16",
    "alerted": false
   },
@@ -1767,7 +1767,7 @@
    "alerted": false
   },
   "MacPaw": {
-   "jobs": 7,
+   "jobs": 6,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -1943,17 +1943,17 @@
    "alerted": false
   },
   "PROMT": {
-   "jobs": 2,
+   "jobs": 1,
    "err": "",
-   "note": "dom",
+   "note": "текстовый режим, маркетинг: 0",
    "bad_streak": 0,
    "last_ok": "2026-12-16",
    "alerted": false
   },
   "R-Pharm": {
-   "jobs": 141,
+   "jobs": 1,
    "err": "",
-   "note": "dom",
+   "note": "текстовый режим, маркетинг: 0",
    "bad_streak": 0,
    "last_ok": "2026-12-16",
    "alerted": false
@@ -2023,7 +2023,7 @@
    "alerted": false
   },
   "Selectel": {
-   "jobs": 11,
+   "jobs": 10,
    "err": "",
    "note": "json",
    "bad_streak": 0,
@@ -2071,9 +2071,9 @@
    "alerted": false
   },
   "SoftServe": {
-   "jobs": 1,
+   "jobs": 12,
    "err": "",
-   "note": "текстовый режим, маркетинг: 0",
+   "note": "dom",
    "bad_streak": 0,
    "last_ok": "2026-12-16",
    "alerted": false
@@ -2151,7 +2151,7 @@
    "alerted": false
   },
   "Veriff": {
-   "jobs": 9,
+   "jobs": 8,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -2239,7 +2239,7 @@
    "alerted": false
   },
   "Veeam": {
-   "jobs": 17,
+   "jobs": 16,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -2287,7 +2287,7 @@
    "alerted": false
   },
   "Acclaim AI": {
-   "jobs": 13,
+   "jobs": 12,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -2295,7 +2295,7 @@
    "alerted": false
   },
   "Altegio": {
-   "jobs": 1,
+   "jobs": 2,
    "err": "",
    "note": "dom",
    "bad_streak": 0,
@@ -2386,6 +2386,14 @@
    "jobs": 1,
    "err": "",
    "note": "текстовый режим, маркетинг: 0",
+   "bad_streak": 0,
+   "last_ok": "2026-12-16",
+   "alerted": false
+  },
+  "↪ SKELAR": {
+   "jobs": 103,
+   "err": "",
+   "note": "dom",
    "bad_streak": 0,
    "last_ok": "2026-12-16",
    "alerted": false
