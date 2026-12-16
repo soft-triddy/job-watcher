@@ -371,6 +371,13 @@
   "url": "https://jobs.ashbyhq.com/hercules/6d8b1ca2-3bec-44c1-9c0f-72c2f29094b6"
  },
  {
+  "company": "HerculesAI",
+  "title": "Performance Ad Designer, Paid Social",
+  "location": "Remote - North America",
+  "why": "роль: design",
+  "url": "https://jobs.ashbyhq.com/hercules/2c37d950-a273-4d4e-a837-f0dd7aee1d32"
+ },
+ {
   "company": "Higgsfield AI",
   "title": "Product Designer (Product Growth)",
   "location": "Almaty, Kazakhstan",
@@ -404,34 +411,6 @@
   "location": "Remote",
   "why": "роль: design",
   "url": "https://jobs.ashbyhq.com/recraft/cb167c40-2cf6-4ba5-bced-1eaa2c2b7645"
- },
- {
-  "company": "SKELAR",
-  "title": "Full-stack Marketing Designer",
-  "location": "Ukraine, Remote",
-  "why": "роль: design",
-  "url": "https://jobs.ashbyhq.com/SKELAR/097f08ad-4d39-4f63-8308-7c73b9b45a5e"
- },
- {
-  "company": "SKELAR",
-  "title": "Middle Creative Marketing Designer",
-  "location": "Ukraine, Remote",
-  "why": "роль: design",
-  "url": "https://jobs.ashbyhq.com/SKELAR/fe15c246-30ab-4c63-a1ba-c563cce40e11"
- },
- {
-  "company": "SKELAR",
-  "title": "Marketing Designer switch to Creative Marketing Manager",
-  "location": "Ukraine, Remote",
-  "why": "роль: design",
-  "url": "https://jobs.ashbyhq.com/SKELAR/771a6117-bccd-4f63-930a-64e9b692ecf0"
- },
- {
-  "company": "SKELAR",
-  "title": "Content Designer (Graphic & Motion) - Self-Improvement App",
-  "location": "Ukraine, Remote",
-  "why": "роль: design",
-  "url": "https://jobs.ashbyhq.com/SKELAR/0e1add1c-066c-4e22-94a3-8e20e4c5a154"
  },
  {
   "company": "Solidgate",
@@ -665,11 +644,11 @@
   "url": "https://jobs.ashbyhq.com/goteleport/98a1b0c7-5b52-4283-931f-6a874664d561"
  },
  {
-  "company": "Telnyx",
-  "title": "Founding Growth Engineer (AI Growth / Conversion / Distribution)",
-  "location": "San Francisco, CA",
+  "company": "Wheely",
+  "title": "Backend Engineer (Mid/Senior), Marketplace",
+  "location": "Λευκωσία, Nicosia, Cyprus",
   "why": "роль: engineer",
-  "url": "https://job-boards.greenhouse.io/telnyx54/jobs/8207203003"
+  "url": "https://boards.greenhouse.io/wheely/jobs/7712039003?gh_jid=7712039003"
  },
  {
   "company": "Wheely",
@@ -677,13 +656,6 @@
   "location": "London, England, United Kingdom",
   "why": "роль: engineer",
   "url": "https://boards.greenhouse.io/wheely/jobs/8016820003?gh_jid=8016820003"
- },
- {
-  "company": "Wheely",
-  "title": "Backend Engineer (Mid/Senior), Marketplace",
-  "location": "Λευκωσία, Nicosia, Cyprus",
-  "why": "роль: engineer",
-  "url": "https://boards.greenhouse.io/wheely/jobs/7712039003?gh_jid=7712039003"
  },
  {
   "company": "inDrive",
@@ -852,13 +824,6 @@
   "location": "Prague",
   "why": "роль: representative",
   "url": "https://job-boards.greenhouse.io/wrike/jobs/4716971005"
- },
- {
-  "company": "Wrike",
-  "title": "Strategic Inside Sales Representative [AMS market shift: 3:30pm - 12:30am]",
-  "location": "Prague",
-  "why": "роль: representative",
-  "url": "https://job-boards.greenhouse.io/wrike/jobs/4661771005"
  },
  {
   "company": "Ajax Systems",
@@ -1206,16 +1171,16 @@
  {
   "company": "Xometry",
   "title": "Technical Executive Communications Manager",
-  "location": "Lexington, KY",
+  "location": "Waltham, MA",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5265566007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5265567007"
  },
  {
   "company": "Xometry",
   "title": "Technical Executive Communications Manager",
-  "location": "Waltham, MA",
+  "location": "Lexington, KY",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5265567007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5265566007"
  },
  {
   "company": "Xometry",
@@ -1258,6 +1223,20 @@
   "location": "Europe",
   "why": "шум: community",
   "url": "https://jobs.ashbyhq.com/solidgate/db7a1ac8-7f52-400f-8ea7-6e7b0223ad0a"
+ },
+ {
+  "company": "BetterMe",
+  "title": "AI Content Producer",
+  "location": "Ukraine",
+  "why": "шум: content",
+  "url": "https://betterme.breezy.hr/p/c3caf5f989a5-ai-content-producer"
+ },
+ {
+  "company": "BetterMe",
+  "title": "Creator Content Specialist",
+  "location": "Ukraine",
+  "why": "шум: content",
+  "url": "https://betterme.breezy.hr/p/52d2f52e347a-creator-content-specialist"
  },
  {
   "company": "HerculesAI",
@@ -1318,23 +1297,16 @@
  {
   "company": "HumanSignal",
   "title": "Freelance Content Marketing Specialist – AI Training",
-  "location": "Germany",
-  "why": "шум: content",
-  "url": "https://job-boards.greenhouse.io/humansignal/jobs/6291512004"
- },
- {
-  "company": "HumanSignal",
-  "title": "Freelance Content Marketing Specialist – AI Training",
-  "location": "Spain",
-  "why": "шум: content",
-  "url": "https://job-boards.greenhouse.io/humansignal/jobs/6291525004"
- },
- {
-  "company": "HumanSignal",
-  "title": "Freelance Content Marketing Specialist – AI Training",
   "location": "Vietnam",
   "why": "шум: content",
   "url": "https://job-boards.greenhouse.io/humansignal/jobs/6293800004"
+ },
+ {
+  "company": "HumanSignal",
+  "title": "Freelance Content Marketing Specialist – AI Training",
+  "location": "Germany",
+  "why": "шум: content",
+  "url": "https://job-boards.greenhouse.io/humansignal/jobs/6291512004"
  },
  {
   "company": "Influ2",
@@ -1356,13 +1328,6 @@
   "location": "",
   "why": "шум: content",
   "url": "https://paysend.teamtailor.com/jobs/8764028-director-content-production"
- },
- {
-  "company": "SKELAR",
-  "title": "Content Manager",
-  "location": "Global, Remote",
-  "why": "шум: content",
-  "url": "https://jobs.ashbyhq.com/SKELAR/336af994-74f9-482c-8ac3-2deb22084113"
  },
  {
   "company": "TraceAir",
@@ -1428,76 +1393,6 @@
   "url": "https://gen-tech.breezy.hr/p/0c1df9b12557-senior-creative-marketing-manager-codefinity"
  },
  {
-  "company": "SKELAR",
-  "title": "Trainee/Junior Creative Marketing Manager - Health&Wellness app",
-  "location": "Lviv",
-  "why": "шум: creative",
-  "url": "https://jobs.ashbyhq.com/SKELAR/56769f4d-cd58-4d03-acff-62acc758cba2"
- },
- {
-  "company": "SKELAR",
-  "title": "Creative Marketing Manager ",
-  "location": "Kyiv",
-  "why": "шум: creative",
-  "url": "https://jobs.ashbyhq.com/SKELAR/23397cd2-b6bc-44b2-8745-8f29c90800cc"
- },
- {
-  "company": "SKELAR",
-  "title": "Creative Marketing Manager",
-  "location": "Global, Remote",
-  "why": "шум: creative",
-  "url": "https://jobs.ashbyhq.com/SKELAR/2414da99-8e18-40cd-9fae-05ddebdfe618"
- },
- {
-  "company": "SKELAR",
-  "title": "Creative Marketing Manager - Cybersecurity Assistant",
-  "location": "Kyiv",
-  "why": "шум: creative",
-  "url": "https://jobs.ashbyhq.com/SKELAR/8f185eaa-1b79-4af0-af8e-411bf0ce6ee4"
- },
- {
-  "company": "SKELAR",
-  "title": "Creative Marketing Manager - R&D ",
-  "location": "Ukraine, Remote",
-  "why": "шум: creative",
-  "url": "https://jobs.ashbyhq.com/SKELAR/d938af7c-4b54-48c6-b15b-a752b7ec1eec"
- },
- {
-  "company": "SKELAR",
-  "title": "Senior/Lead Creative Marketing Manager — EdTech",
-  "location": "Warsaw",
-  "why": "шум: creative",
-  "url": "https://jobs.ashbyhq.com/SKELAR/04846c19-0c91-4d17-94a9-8fe0a9125413"
- },
- {
-  "company": "SKELAR",
-  "title": "Middle Creative Marketing Manager - EdTech",
-  "location": "Any of our Offices (Kyiv / Lviv / Warsaw)",
-  "why": "шум: creative",
-  "url": "https://jobs.ashbyhq.com/SKELAR/74c0f618-209a-42b8-af12-14eb0097bb96"
- },
- {
-  "company": "SKELAR",
-  "title": "Junior Creative Marketing Manager - EdTech ",
-  "location": "Any of our Offices (Kyiv / Lviv / Warsaw)",
-  "why": "шум: creative",
-  "url": "https://jobs.ashbyhq.com/SKELAR/e7ec773a-d331-47b7-b084-ae55d896293b"
- },
- {
-  "company": "SKELAR",
-  "title": "Creative Marketing Manager",
-  "location": "Kyiv or Lviv Office",
-  "why": "шум: creative",
-  "url": "https://jobs.ashbyhq.com/SKELAR/71a96120-53be-452f-b35e-b766da6cd369"
- },
- {
-  "company": "SKELAR",
-  "title": "Creative Marketing Manager - Business Tools app",
-  "location": "Ukraine, Remote",
-  "why": "шум: creative",
-  "url": "https://jobs.ashbyhq.com/SKELAR/4626b416-4c5a-4484-97e0-f78aba2730c8"
- },
- {
   "company": "Genesis (Studio)",
   "title": "Email Marketing Manager (PlantIn)",
   "location": "київ, UA",
@@ -1547,13 +1442,6 @@
   "url": "https://jobs.ashbyhq.com/clickhouse/4ca8a241-1f09-498a-b8cc-09c9bcce1fd3"
  },
  {
-  "company": "Mirantis",
-  "title": "Field Marketing Manager, EMEA",
-  "location": "London",
-  "why": "шум: field marketing",
-  "url": "https://jobs.smartrecruiters.com/Mirantis/744000158728060"
- },
- {
   "company": "Ahrefs",
   "title": "Head of Influencer Marketing - Letaido",
   "location": "Cambridge, Massachusetts, United States; Palo Alto, California, United States",
@@ -1587,13 +1475,6 @@
   "location": "Austin, US",
   "why": "шум: influencer",
   "url": "https://jobs.ashbyhq.com/manychat/a91a344a-5ce2-4800-ad79-a20b87d8f46f"
- },
- {
-  "company": "SKELAR",
-  "title": "Junior Influencer Marketing Manager",
-  "location": "Warsaw",
-  "why": "шум: influencer",
-  "url": "https://jobs.ashbyhq.com/SKELAR/38e775c8-8944-4805-8028-c23e2fc0bba9"
  },
  {
   "company": "Sumsub",
@@ -1631,11 +1512,11 @@
   "url": "https://jobs.ashbyhq.com/manychat/44e1f61b-1451-4e2c-ad6b-ced3f2c6e4e4"
  },
  {
-  "company": "HerculesAI",
-  "title": "Creative Marketing Strategist, Paid Social",
-  "location": "Remote - North America",
+  "company": "AI Digital",
+  "title": "Performance Optimization Manager (Paid Social)",
+  "location": "Remote job",
   "why": "шум: paid",
-  "url": "https://jobs.ashbyhq.com/hercules/78a00e0d-24d2-4313-8be1-a7463cc97aa6"
+  "url": "https://aidigital.recruitee.com/o/performance-optimization-manager-paid-social"
  },
  {
   "company": "HerculesAI",
@@ -1778,6 +1659,13 @@
   "url": "https://jobs.ashbyhq.com/ruby-labs/832502f1-059b-48c1-93f8-badd9550ee89"
  },
  {
+  "company": "Solidgate",
+  "title": " Payment Performance Lead ",
+  "location": "Europe",
+  "why": "шум: performance",
+  "url": "https://jobs.ashbyhq.com/solidgate/e32b090b-395e-4ccc-b515-3d010032a32c"
+ },
+ {
   "company": "Surfshark",
   "title": "Senior Performance Creative Strategist (HeyPolo)",
   "location": "Vilnius",
@@ -1897,20 +1785,6 @@
   "url": "https://job-boards.greenhouse.io/pandadoc/jobs/8351533"
  },
  {
-  "company": "SKELAR",
-  "title": "Product Marketing Manager - Self-Improvement App",
-  "location": "Warsaw",
-  "why": "шум: product marketing",
-  "url": "https://jobs.ashbyhq.com/SKELAR/c3149ff0-1004-439a-aab9-03f1f25f2d74"
- },
- {
-  "company": "SKELAR",
-  "title": "Product Marketing Manager",
-  "location": "Any of our Offices (Kyiv / Lviv / Warsaw)",
-  "why": "шум: product marketing",
-  "url": "https://jobs.ashbyhq.com/SKELAR/b8e75a85-e1f1-4ad3-beec-76a847ef01cf"
- },
- {
   "company": "Semrush",
   "title": "Global Head of Product Marketing PLG (Marketing Team)",
   "location": "Berlin",
@@ -1967,32 +1841,18 @@
   "url": "https://jobs.ashbyhq.com/tempo-io/1f624100-96c9-4e90-ae43-6d2debc9a991"
  },
  {
+  "company": "Surfshark",
+  "title": "Head of Retention&LTV",
+  "location": "Vilnius",
+  "why": "шум: retention",
+  "url": "https://jobs.ashbyhq.com/surfshark/a097715a-0731-4010-8fcc-eb5b42581896"
+ },
+ {
   "company": "Genesis (Studio)",
   "title": "Senior SMM Manager (Scriptwriter)",
   "location": "Ukraine",
   "why": "шум: smm",
   "url": "https://gen-tech.breezy.hr/p/a9b303aeee89-senior-smm-manager-scriptwriter"
- },
- {
-  "company": "SKELAR",
-  "title": "SMM switch to Creative Marketing Manager",
-  "location": "Ukraine, Remote",
-  "why": "шум: smm",
-  "url": "https://jobs.ashbyhq.com/SKELAR/dae637c7-e317-4764-8f41-8e7c8fda6909"
- },
- {
-  "company": "SKELAR",
-  "title": "SMM Specialist ",
-  "location": "Global, Remote",
-  "why": "шум: smm",
-  "url": "https://jobs.ashbyhq.com/SKELAR/238b1b1c-375d-45fb-9399-cb28487d60cc"
- },
- {
-  "company": "SKELAR",
-  "title": "SMM Specialist",
-  "location": "Global, Remote",
-  "why": "шум: smm",
-  "url": "https://jobs.ashbyhq.com/SKELAR/d678df49-1e24-4639-b466-2a224532dee5"
  },
  {
   "company": "HerculesAI",
@@ -2018,23 +1878,9 @@
  {
   "company": "HumanSignal",
   "title": "Freelance Social Media Manager – AI Training",
-  "location": "Spain",
-  "why": "шум: social media",
-  "url": "https://job-boards.greenhouse.io/humansignal/jobs/6289481004"
- },
- {
-  "company": "HumanSignal",
-  "title": "Freelance Social Media Manager – AI Training",
   "location": "Vietnam",
   "why": "шум: social media",
   "url": "https://job-boards.greenhouse.io/humansignal/jobs/6290295004"
- },
- {
-  "company": "SKELAR",
-  "title": "Social Media Manager (Employer Brand) - Self-Improvement",
-  "location": "Warsaw",
-  "why": "шум: social media",
-  "url": "https://jobs.ashbyhq.com/SKELAR/2b354fb7-4ffe-488a-9d3f-9ff30b55ea0e"
  },
  {
   "company": "Solidgate",
@@ -2147,68 +1993,5 @@
   "location": "European Union",
   "why": "шум: user acquisition",
   "url": "https://jobs.ashbyhq.com/ruby-labs/9e12639a-63c3-4bda-836c-a63638220778"
- },
- {
-  "company": "SKELAR",
-  "title": "Senior User Acquisition Manager",
-  "location": "Kyiv or Warsaw Office",
-  "why": "шум: user acquisition",
-  "url": "https://jobs.ashbyhq.com/SKELAR/bd3a313f-4a34-4789-8fa6-6ff98ba78eb1"
- },
- {
-  "company": "SKELAR",
-  "title": "User Acquisition Manager (Meta)",
-  "location": "Warsaw",
-  "why": "шум: user acquisition",
-  "url": "https://jobs.ashbyhq.com/SKELAR/a776b22a-f0ed-47fa-8adb-11f38c64fb1e"
- },
- {
-  "company": "SKELAR",
-  "title": "User Acquisition Manager",
-  "location": "Ukraine, Remote",
-  "why": "шум: user acquisition",
-  "url": "https://jobs.ashbyhq.com/SKELAR/4b053736-8c38-40db-ac05-836314ed0cb7"
- },
- {
-  "company": "SKELAR",
-  "title": "User Acquisition Manager (Google Ads) - R&D",
-  "location": "Warsaw",
-  "why": "шум: user acquisition",
-  "url": "https://jobs.ashbyhq.com/SKELAR/29980060-dab7-4924-8f67-10d8d23a5415"
- },
- {
-  "company": "SKELAR",
-  "title": "Lead User Acquisition Manager",
-  "location": "Kyiv or Warsaw Office",
-  "why": "шум: user acquisition",
-  "url": "https://jobs.ashbyhq.com/SKELAR/8befcb3a-913f-4cf7-986e-475605ea6509"
- },
- {
-  "company": "SKELAR",
-  "title": "User Acquisition Manager - Self-Improvement App",
-  "location": "Warsaw",
-  "why": "шум: user acquisition",
-  "url": "https://jobs.ashbyhq.com/SKELAR/9a4e9568-f043-4503-a781-9e6b428da939"
- },
- {
-  "company": "SKELAR",
-  "title": "Trainee/Junior User Acquisition Manager - Health&Wellness app",
-  "location": "Lviv",
-  "why": "шум: user acquisition",
-  "url": "https://jobs.ashbyhq.com/SKELAR/f8adb9dd-f2fb-439c-9a70-f206e0a91d08"
- },
- {
-  "company": "SKELAR",
-  "title": "User Acquisition Manager (Meta)",
-  "location": "Ukraine, Remote",
-  "why": "шум: user acquisition",
-  "url": "https://jobs.ashbyhq.com/SKELAR/508b6b26-295e-4f33-9991-fbc1574b3694"
- },
- {
-  "company": "SKELAR",
-  "title": "User Acquisition Manager",
-  "location": "Kyiv",
-  "why": "шум: user acquisition",
-  "url": "https://jobs.ashbyhq.com/SKELAR/24be562f-e213-4a96-9a88-f0be40b6d59d"
  }
 ]

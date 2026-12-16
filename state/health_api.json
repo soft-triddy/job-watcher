@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16 01:13 UTC",
+ "updated": "2026-12-16 16:02 UTC",
  "label": "🆕 ATS",
  "total": 125,
- "broken": 1,
- "jobs_total": 2728,
- "marketing": 101,
+ "broken": 2,
+ "jobs_total": 2643,
+ "marketing": 96,
  "sources": {
   "10Web": {
    "jobs": 0,
@@ -39,7 +39,7 @@
    "alerted": false
   },
   "AI Digital": {
-   "jobs": 23,
+   "jobs": 25,
    "err": "",
    "note": "Recruitee:aidigital",
    "bad_streak": 0,
@@ -47,7 +47,7 @@
    "alerted": false
   },
   "airSlate": {
-   "jobs": 13,
+   "jobs": 12,
    "err": "",
    "note": "Lever:airslate",
    "bad_streak": 0,
@@ -71,7 +71,7 @@
    "alerted": false
   },
   "Avride": {
-   "jobs": 52,
+   "jobs": 51,
    "err": "",
    "note": "Greenhouse:avride",
    "bad_streak": 0,
@@ -119,7 +119,7 @@
    "alerted": false
   },
   "ClickHouse": {
-   "jobs": 204,
+   "jobs": 207,
    "err": "",
    "note": "Ashby:clickhouse",
    "bad_streak": 0,
@@ -159,7 +159,7 @@
    "alerted": false
   },
   "Flo Health": {
-   "jobs": 39,
+   "jobs": 38,
    "err": "",
    "note": "Greenhouse:flohealth",
    "bad_streak": 0,
@@ -175,7 +175,7 @@
    "alerted": false
   },
   "Higgsfield AI": {
-   "jobs": 102,
+   "jobs": 101,
    "err": "",
    "note": "Ashby:higgsfieldai",
    "bad_streak": 0,
@@ -199,7 +199,7 @@
    "alerted": false
   },
   "HumanSignal": {
-   "jobs": 11,
+   "jobs": 9,
    "err": "",
    "note": "Greenhouse:humansignal",
    "bad_streak": 0,
@@ -223,7 +223,7 @@
    "alerted": false
   },
   "Inworld AI": {
-   "jobs": 16,
+   "jobs": 17,
    "err": "",
    "note": "Ashby:inworld-ai",
    "bad_streak": 0,
@@ -231,7 +231,7 @@
    "alerted": false
   },
   "Joom": {
-   "jobs": 22,
+   "jobs": 21,
    "err": "",
    "note": "Workable:joom",
    "bad_streak": 0,
@@ -287,7 +287,7 @@
    "alerted": false
   },
   "Ruby Labs": {
-   "jobs": 30,
+   "jobs": 32,
    "err": "",
    "note": "Ashby:ruby-labs",
    "bad_streak": 0,
@@ -319,7 +319,7 @@
    "alerted": false
   },
   "Sumsub": {
-   "jobs": 36,
+   "jobs": 34,
    "err": "",
    "note": "Teamtailor:sumsub",
    "bad_streak": 0,
@@ -431,7 +431,7 @@
    "alerted": false
   },
   "Wrike": {
-   "jobs": 57,
+   "jobs": 55,
    "err": "",
    "note": "Greenhouse:wrike",
    "bad_streak": 0,
@@ -463,7 +463,7 @@
    "alerted": false
   },
   "inDrive": {
-   "jobs": 167,
+   "jobs": 166,
    "err": "",
    "note": "Pinpoint:indrive",
    "bad_streak": 0,
@@ -471,7 +471,7 @@
    "alerted": false
   },
   "Praktika.ai": {
-   "jobs": 4,
+   "jobs": 5,
    "err": "",
    "note": "Teamtailor:praktika",
    "bad_streak": 0,
@@ -551,7 +551,7 @@
    "alerted": false
   },
   "Mirantis": {
-   "jobs": 89,
+   "jobs": 87,
    "err": "",
    "note": "SmartRecruiters:Mirantis",
    "bad_streak": 0,
@@ -567,7 +567,7 @@
    "alerted": false
   },
   "Telnyx": {
-   "jobs": 57,
+   "jobs": 55,
    "err": "",
    "note": "Greenhouse:telnyx54",
    "bad_streak": 0,
@@ -591,7 +591,7 @@
    "alerted": false
   },
   "Qdrant": {
-   "jobs": 8,
+   "jobs": 9,
    "err": "",
    "note": "Ashby:qdrant.tech",
    "bad_streak": 0,
@@ -615,7 +615,7 @@
    "alerted": false
   },
   "GoStudent": {
-   "jobs": 21,
+   "jobs": 22,
    "err": "",
    "note": "Greenhouse:gostudent",
    "bad_streak": 0,
@@ -639,7 +639,7 @@
    "alerted": false
   },
   "Ajax Systems": {
-   "jobs": 185,
+   "jobs": 188,
    "err": "",
    "note": "Lever:ajax",
    "bad_streak": 0,
@@ -647,7 +647,7 @@
    "alerted": false
   },
   "BetterMe": {
-   "jobs": 0,
+   "jobs": 11,
    "err": "",
    "note": "Breezy:betterme",
    "bad_streak": 0,
@@ -674,12 +674,12 @@
    "jobs": 0,
    "err": "не подобрался слаг (Greenhouse)",
    "note": "",
-   "bad_streak": 8,
+   "bad_streak": 9,
    "last_ok": "2026-12-07",
    "alerted": true
   },
   "Boku (Fortumo)": {
-   "jobs": 11,
+   "jobs": 12,
    "err": "",
    "note": "Greenhouse:boku",
    "bad_streak": 0,
@@ -727,7 +727,7 @@
    "alerted": false
   },
   "Inbank": {
-   "jobs": 11,
+   "jobs": 12,
    "err": "",
    "note": "Greenhouse:inbank",
    "bad_streak": 0,
@@ -743,7 +743,7 @@
    "alerted": false
   },
   "Jooble": {
-   "jobs": 6,
+   "jobs": 5,
    "err": "",
    "note": "Teamtailor:jooble",
    "bad_streak": 0,
@@ -807,15 +807,15 @@
    "alerted": false
   },
   "SKELAR": {
-   "jobs": 102,
-   "err": "",
-   "note": "Ashby:SKELAR",
-   "bad_streak": 0,
+   "jobs": 0,
+   "err": "не подобрался слаг (Ashby)",
+   "note": "",
+   "bad_streak": 1,
    "last_ok": "2026-12-16",
    "alerted": false
   },
   "Skeleton Technologies": {
-   "jobs": 41,
+   "jobs": 42,
    "err": "",
    "note": "Workable:skeletontech",
    "bad_streak": 0,
@@ -823,7 +823,7 @@
    "alerted": false
   },
   "Solidgate": {
-   "jobs": 53,
+   "jobs": 54,
    "err": "",
    "note": "Ashby:solidgate",
    "bad_streak": 0,
@@ -839,7 +839,7 @@
    "alerted": false
   },
   "Surfshark": {
-   "jobs": 28,
+   "jobs": 30,
    "err": "",
    "note": "Ashby:surfshark",
    "bad_streak": 0,
@@ -871,7 +871,7 @@
    "alerted": false
   },
   "Perforce (ZeroTurnaround/JRebel)": {
-   "jobs": 12,
+   "jobs": 11,
    "err": "",
    "note": "Lever:perforce",
    "bad_streak": 0,
@@ -879,7 +879,7 @@
    "alerted": false
   },
   "C Teleport": {
-   "jobs": 9,
+   "jobs": 8,
    "err": "",
    "note": "Teamtailor:cteleport",
    "bad_streak": 0,
@@ -887,7 +887,7 @@
    "alerted": false
   },
   "PandaDoc": {
-   "jobs": 14,
+   "jobs": 13,
    "err": "",
    "note": "Greenhouse:pandadoc",
    "bad_streak": 0,
@@ -895,7 +895,7 @@
    "alerted": false
   },
   "Orion Innovation": {
-   "jobs": 94,
+   "jobs": 100,
    "err": "",
    "note": "Greenhouse:orioninnovation",
    "bad_streak": 0,
