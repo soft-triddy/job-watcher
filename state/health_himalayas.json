@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16 04:20 UTC",
+ "updated": "2026-12-16 19:28 UTC",
  "label": "🏔 Himalayas",
  "total": 10,
  "broken": 0,
  "jobs_total": 276,
- "marketing": 52,
+ "marketing": 51,
  "sources": {
   "мир: «marketing»": {
    "jobs": 86,
@@ -55,7 +55,7 @@
    "alerted": false
   },
   "KG: «growth»": {
-   "jobs": 52,
+   "jobs": 53,
    "err": "",
    "note": "",
    "bad_streak": 0,
@@ -63,7 +63,7 @@
    "alerted": false
   },
   "KG: «demand»": {
-   "jobs": 24,
+   "jobs": 23,
    "err": "",
    "note": "",
    "bad_streak": 0,
