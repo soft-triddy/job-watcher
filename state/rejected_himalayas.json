@@ -70,13 +70,6 @@
   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-sales-win-cold-email-lead-generation-clients?utm_source=api"
  },
  {
-  "company": "Flowmingo",
-  "title": "Sales Growth Business Partner (Referral Partner, Commission-Based)",
-  "location": "",
-  "why": "роль: sales",
-  "url": "https://himalayas.app/companies/flowmingo/jobs/sales-growth-business-partner-referral-partner-commission-based?utm_source=api"
- },
- {
   "company": "Indigo VC",
   "title": "Acquisition Executive (Roblox Games)",
   "location": "",
@@ -159,13 +152,6 @@
   "location": "",
   "why": "шум: content",
   "url": "https://himalayas.app/companies/tensorpass/jobs/content-and-community-lead?utm_source=api"
- },
- {
-  "company": "Welo Global",
-  "title": "English to Kyrgyz Review Lead for UI, Marketing & Product Content",
-  "location": "248 стран, есть Кыргызстан",
-  "why": "шум: content",
-  "url": "https://himalayas.app/companies/welo-global/jobs/english-to-kyrgyz-review-lead-for-ui-marketing-product-content?utm_source=api"
  },
  {
   "company": "Arkscale Ventures",
@@ -287,13 +273,6 @@
   "url": "https://himalayas.app/companies/kayzen/jobs/senior-product-marketing-manager-m-f-d?utm_source=api"
  },
  {
-  "company": "Kinaxis",
-  "title": "Principal, Innovations- GTM Strategy & Product Marketing",
-  "location": "148 стран, есть Кыргызстан",
-  "why": "шум: product marketing",
-  "url": "https://himalayas.app/companies/kinaxis/jobs/principal-innovations-gtm-strategy-product-marketing-6297634404?utm_source=api"
- },
- {
   "company": "Outgoing",
   "title": "Founding Product Marketing Manager",
   "location": "148 стран, есть Кыргызстан",
@@ -329,13 +308,6 @@
   "url": "https://himalayas.app/companies/okx/jobs/global-social-media-lead?utm_source=api"
  },
  {
-  "company": "Salve.Inno Consulting",
-  "title": "Social Media Marketing Specialist with Russian",
-  "location": "148 стран, есть Кыргызстан",
-  "why": "шум: social media",
-  "url": "https://himalayas.app/companies/salve-inno-consulting/jobs/social-media-marketing-specialist-with-russian?utm_source=api"
- },
- {
   "company": "TensorPass",
   "title": "Social Media and Creator Manager",
   "location": "",
@@ -348,6 +320,13 @@
   "location": "",
   "why": "шум: user acquisition",
   "url": "https://himalayas.app/companies/bjak/jobs/performance-marketing-lead-user-acquisition?utm_source=api"
+ },
+ {
+  "company": "Clera",
+  "title": "Senior User Acquisition Manager",
+  "location": "",
+  "why": "шум: user acquisition",
+  "url": "https://himalayas.app/companies/clera/jobs/senior-user-acquisition-manager?utm_source=api"
  },
  {
   "company": "ScholarshipOwl",
