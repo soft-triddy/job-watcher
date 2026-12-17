@@ -1,5 +1,12 @@
 [
  {
+  "company": "Космос Тревел",
+  "title": "Менеджер по маркетингу и рекламе, графический дизайнер",
+  "location": "Сочи",
+  "why": "роль: дизайн",
+  "url": "https://career.habr.com/vacancies/1000170832"
+ },
+ {
   "company": "Aviasales (Travelpayouts: HR)",
   "title": "Internal Communications Specialist",
   "location": "",
@@ -14,11 +21,39 @@
   "url": "https://career.habr.com/vacancies/1000170737"
  },
  {
+  "company": "CORE.XP",
+  "title": "SMM-менеджер / Контент-менеджер",
+  "location": "Москва",
+  "why": "шум: smm",
+  "url": "https://career.habr.com/vacancies/1000170876"
+ },
+ {
   "company": "FRESH",
   "title": "SMM-менеджер / Креатор",
   "location": "Ростов-на-Дону",
   "why": "шум: smm",
   "url": "https://career.habr.com/vacancies/1000170742"
+ },
+ {
+  "company": "TEDDY FOOD",
+  "title": "SMM-менеджер (контент и рассылки)",
+  "location": "Remote",
+  "why": "шум: smm",
+  "url": "https://career.habr.com/vacancies/1000171086"
+ },
+ {
+  "company": "Космос Тревел",
+  "title": "Руководитель SMM",
+  "location": "Москва",
+  "why": "шум: smm",
+  "url": "https://career.habr.com/vacancies/1000170825"
+ },
+ {
+  "company": "Космос Тревел",
+  "title": "Руководитель SMM",
+  "location": "Москва",
+  "why": "шум: smm",
+  "url": "https://career.habr.com/vacancies/1000170798"
  },
  {
   "company": "FRESH",
@@ -35,6 +70,20 @@
   "url": "https://career.habr.com/vacancies/1000170739"
  },
  {
+  "company": "Космос Тревел",
+  "title": "Бренд-маркетолог",
+  "location": "Москва",
+  "why": "шум: бренд",
+  "url": "https://career.habr.com/vacancies/1000170822"
+ },
+ {
+  "company": "Космос Тревел",
+  "title": "Бренд-менеджер ресторанов",
+  "location": "Москва",
+  "why": "шум: бренд",
+  "url": "https://career.habr.com/vacancies/1000170808"
+ },
+ {
   "company": "FRESH",
   "title": "Контент-менеджер, Сочи",
   "location": "Сочи",
@@ -47,19 +96,5 @@
   "location": "Пенза",
   "why": "шум: контент",
   "url": "https://career.habr.com/vacancies/1000170743"
- },
- {
-  "company": "BI.ZONE",
-  "title": "Старший продуктовый маркетолог",
-  "location": "Москва",
-  "why": "шум: продуктов",
-  "url": "https://career.habr.com/vacancies/1000170646"
- },
- {
-  "company": "E-Promo",
-  "title": "Специалист по таргетированной рекламе",
-  "location": "Санкт-Петербург · Remote",
-  "why": "шум: таргет",
-  "url": "https://career.habr.com/vacancies/1000170652"
  }
 ]
