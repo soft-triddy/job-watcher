@@ -7,13 +7,6 @@
   "url": "https://himalayas.app/companies/vame-ltd/jobs/senior-account-executive-b2b-saas-us-market?utm_source=api"
  },
  {
-  "company": "Minderest",
-  "title": "Senior Business Development Manager - EMEA Market (SaaS Enterprise)",
-  "location": "148 стран, есть Кыргызстан",
-  "why": "роль: business development",
-  "url": "https://himalayas.app/companies/minderest/jobs/senior-business-development-manager-emea-market-saas-enterprise?utm_source=api"
- },
- {
   "company": "Search Atlas",
   "title": "SEO Customer Success Team Lead",
   "location": "",
@@ -78,6 +71,13 @@
  },
  {
   "company": "David Kennedy Recruitment",
+  "title": "Affiliate Manager (German)",
+  "location": "148 стран, есть Кыргызстан",
+  "why": "шум: affiliate",
+  "url": "https://himalayas.app/companies/david-kennedy-recruitment/jobs/affiliate-manager-german?utm_source=api"
+ },
+ {
+  "company": "David Kennedy Recruitment",
   "title": "Senior Affiliate Manager",
   "location": "102 стран, есть Кыргызстан",
   "why": "шум: affiliate",
@@ -96,6 +96,13 @@
   "location": "",
   "why": "шум: affiliate",
   "url": "https://himalayas.app/companies/playattack/jobs/head-of-affiliates-6187463589?utm_source=api"
+ },
+ {
+  "company": "RMG Talent",
+  "title": "Affiliate Manager (German) – Fully Remote, EMEA",
+  "location": "148 стран, есть Кыргызстан",
+  "why": "шум: affiliate",
+  "url": "https://himalayas.app/companies/rmg-talent/jobs/affiliate-manager-german-fully-remote-emea?utm_source=api"
  },
  {
   "company": "RMG Talent",
@@ -152,6 +159,13 @@
   "location": "",
   "why": "шум: content",
   "url": "https://himalayas.app/companies/tensorpass/jobs/content-and-community-lead?utm_source=api"
+ },
+ {
+  "company": "LocalEyes",
+  "title": "COPYWRITERS WITH FRENCH AND ENGLISH",
+  "location": "149 стран, есть Кыргызстан",
+  "why": "шум: copywrit",
+  "url": "https://himalayas.app/companies/localeyes/jobs/copywriters-with-french-and-english?utm_source=api"
  },
  {
   "company": "Arkscale Ventures",
@@ -215,6 +229,13 @@
   "location": "174 стран, есть Кыргызстан",
   "why": "шум: performance",
   "url": "https://himalayas.app/companies/careerxtra/jobs/senior-performance-marketer-adult-rtb-europe-asia?utm_source=api"
+ },
+ {
+  "company": "David Kennedy Recruitment",
+  "title": "Senior Performance Marketer - Mainstream & RTB",
+  "location": "148 стран, есть Кыргызстан",
+  "why": "шум: performance",
+  "url": "https://himalayas.app/companies/david-kennedy-recruitment/jobs/senior-performance-marketer-mainstream-rtb?utm_source=api"
  },
  {
   "company": "Jobble",
