@@ -1,12 +1,5 @@
 [
  {
-  "company": "VAme Ltd",
-  "title": "Senior Account Executive – B2B SaaS (US Market)",
-  "location": "",
-  "why": "роль: account executive",
-  "url": "https://himalayas.app/companies/vame-ltd/jobs/senior-account-executive-b2b-saas-us-market?utm_source=api"
- },
- {
   "company": "Search Atlas",
   "title": "SEO Customer Success Team Lead",
   "location": "",
@@ -158,7 +151,14 @@
   "title": "Email Marketing Agency Founder (Remote): monthly allowance + profit share",
   "location": "",
   "why": "шум: email",
-  "url": "https://himalayas.app/companies/arkscale-ventures/jobs/email-marketing-agency-founder-remote-1-000-usd-a-month-profit-share?utm_source=api"
+  "url": "https://himalayas.app/companies/arkscale-ventures/jobs/email-marketing-agency-founder-remote-monthly-allowance-profit-share?utm_source=api"
+ },
+ {
+  "company": "Arkscale Ventures",
+  "title": "Remote B2B Lead Generation Specialist (Cold Email)",
+  "location": "",
+  "why": "шум: email",
+  "url": "https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-lead-generation-specialist-cold-email-6974388662?utm_source=api"
  },
  {
   "company": "SiTime",
