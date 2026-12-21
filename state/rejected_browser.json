@@ -22,17 +22,17 @@
  },
  {
   "company": "Nord Security",
-  "title": "Organic Growth Lead Saily Vilnius / Kaunas Hybrid Marketing & Communications",
-  "location": "",
-  "why": "гео: hybrid",
-  "url": "https://nordsecurity.com/careers/f12bcc30-4268-409c-a5ab-3e05233769f5/"
- },
- {
-  "company": "Nord Security",
   "title": "Organic Growth Lead Saily Warsaw Hybrid Marketing & Communications",
   "location": "",
   "why": "гео: hybrid",
   "url": "https://nordsecurity.com/careers/54868f8d-5699-4472-bd06-2cb6d1af5ee6/"
+ },
+ {
+  "company": "Nord Security",
+  "title": "Organic Growth Lead Saily Vilnius / Kaunas Hybrid Marketing & Communications",
+  "location": "",
+  "why": "гео: hybrid",
+  "url": "https://nordsecurity.com/careers/f12bcc30-4268-409c-a5ab-3e05233769f5/"
  },
  {
   "company": "Soft2Bet",
@@ -163,9 +163,9 @@
  {
   "company": "Databricks",
   "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-  "location": "Remote - Pennsylvania",
+  "location": "Remote - Colorado",
   "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755482002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002"
  },
  {
   "company": "Databricks",
@@ -184,9 +184,9 @@
  {
   "company": "Databricks",
   "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-  "location": "Remote - Colorado",
+  "location": "Remote - Pennsylvania",
   "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755482002"
  },
  {
   "company": "Databricks",
@@ -392,13 +392,6 @@
   "url": "https://jobs.ashbyhq.com/SKELAR/fe15c246-30ab-4c63-a1ba-c563cce40e11"
  },
  {
-  "company": "DataArt",
-  "title": "Senior Performance Engineer (Colombo/Hyderabad-based)",
-  "location": "",
-  "why": "роль: engineer",
-  "url": "https://www.dataart.team/vacancies/qap00007"
- },
- {
   "company": "Databricks",
   "title": "Director of Engineering - Databricks Commercialization & Marketplace",
   "location": "Bellevue, Washington",
@@ -539,13 +532,6 @@
   "url": "https://temporal.io/careers/a04c4545-b34e-40d4-b1ac-17f17976e93e"
  },
  {
-  "company": "Veeam",
-  "title": "Systems Engineer, Mid-Market, Commercial",
-  "location": "",
-  "why": "роль: engineer",
-  "url": "https://careers.veeam.com/job/united-states/systems-engineer-mid-market-commercial/22681/104739901392"
- },
- {
   "company": "Formlabs",
   "title": "Marketing Strategy MBA Intern (Summer 2027)",
   "location": "",
@@ -631,6 +617,13 @@
  },
  {
   "company": "Creatio",
+  "title": "Product Owner (Application Lifecycle Management)",
+  "location": "",
+  "why": "роль: product owner",
+  "url": "https://www.creatio.com/company/careers/job-openings/product-owner-application-lifecycle-management-0"
+ },
+ {
+  "company": "Creatio",
   "title": "Product Owner (Marketing Product)",
   "location": "",
   "why": "роль: product owner",
@@ -649,13 +642,6 @@
   "location": "",
   "why": "роль: product owner",
   "url": "https://www.creatio.com/company/careers/job-openings/product-owner-application-lifecycle-management"
- },
- {
-  "company": "Creatio",
-  "title": "Product Owner (Application Lifecycle Management)",
-  "location": "",
-  "why": "роль: product owner",
-  "url": "https://www.creatio.com/company/careers/job-openings/product-owner-application-lifecycle-management-0"
  },
  {
   "company": "Nord Security",
@@ -707,6 +693,13 @@
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569416002"
  },
  {
+  "company": "Diagnocat",
+  "title": "Senior Talent Acquisition Partner",
+  "location": "",
+  "why": "роль: talent acquisition",
+  "url": "https://wellfound.com/jobs/5137795-senior-talent-acquisition-partner"
+ },
+ {
   "company": "Infomediji",
   "title": "Talent Acquisition Partner (GTM and Business)",
   "location": "",
@@ -726,13 +719,6 @@
   "location": "",
   "why": "шум: affiliate",
   "url": "https://careers.skailer.com/alphaaffiliates/jobs/FVZF1K"
- },
- {
-  "company": "MacPaw",
-  "title": "Mobile Affiliate Specialist",
-  "location": "",
-  "why": "шум: affiliate",
-  "url": "https://macpaw.com/careers/affiliate_specialist"
  },
  {
   "company": "Nord Security",
@@ -915,13 +901,6 @@
   "location": "",
   "why": "шум: content",
   "url": "https://infomediji.com/careers/open-position/2400844"
- },
- {
-  "company": "Intellias",
-  "title": "Marketing Content Writer & Localisation Specialist",
-  "location": "",
-  "why": "шум: content",
-  "url": "https://career.intellias.com/vacancy/marketing-content-writer-localisation-specialist-31333/"
  },
  {
   "company": "Nord Security",
@@ -1148,6 +1127,13 @@
   "url": "https://jobs.ashbyhq.com/SKELAR/38e775c8-8944-4805-8028-c23e2fc0bba9"
  },
  {
+  "company": "Diagnocat",
+  "title": "Head of Master Data Lifecycle Management",
+  "location": "",
+  "why": "шум: lifecycle",
+  "url": "https://wellfound.com/jobs/5141219-head-of-master-data-lifecycle-management"
+ },
+ {
   "company": "Formlabs",
   "title": "Manager, Paid Media",
   "location": "",
@@ -1233,17 +1219,17 @@
  },
  {
   "company": "Nord Security",
-  "title": "PPC Expert · Senior NordVPN Vilnius / Kaunas Hybrid Marketing & Communications",
-  "location": "",
-  "why": "шум: ppc",
-  "url": "https://nordsecurity.com/careers/5ec55e95-18e0-4d94-b343-ff6c27efffa9/"
- },
- {
-  "company": "Nord Security",
   "title": "PPC Expert · Senior NordVPN Warsaw Hybrid Marketing & Communications",
   "location": "",
   "why": "шум: ppc",
   "url": "https://nordsecurity.com/careers/9a167a40-9500-4a72-8ebb-1de7b5d80559/"
+ },
+ {
+  "company": "Nord Security",
+  "title": "PPC Expert · Senior NordVPN Vilnius / Kaunas Hybrid Marketing & Communications",
+  "location": "",
+  "why": "шум: ppc",
+  "url": "https://nordsecurity.com/careers/5ec55e95-18e0-4d94-b343-ff6c27efffa9/"
  },
  {
   "company": "Nord Security",
@@ -1254,13 +1240,6 @@
  },
  {
   "company": "Nord Security",
-  "title": "PPC Specialist · Mid-Senior · Coveron Coveron Poland Remote Marketing & Communications",
-  "location": "",
-  "why": "шум: ppc",
-  "url": "https://nordsecurity.com/careers/b59020ad-648c-4bc7-b1d2-781a040c0f03/"
- },
- {
-  "company": "Nord Security",
   "title": "PPC Specialist · Mid-Senior · Coveron Coveron Vilnius / Kaunas Hybrid Marketing & Communications",
   "location": "",
   "why": "шум: ppc",
@@ -1268,10 +1247,10 @@
  },
  {
   "company": "Nord Security",
-  "title": "PPC Specialist · Senior NordVPN Vilnius / Kaunas Hybrid Marketing & Communications",
+  "title": "PPC Specialist · Mid-Senior · Coveron Coveron Poland Remote Marketing & Communications",
   "location": "",
   "why": "шум: ppc",
-  "url": "https://nordsecurity.com/careers/e14dea78-0e58-4008-8191-77a3dea5adbb/"
+  "url": "https://nordsecurity.com/careers/b59020ad-648c-4bc7-b1d2-781a040c0f03/"
  },
  {
   "company": "Nord Security",
@@ -1279,6 +1258,13 @@
   "location": "",
   "why": "шум: ppc",
   "url": "https://nordsecurity.com/careers/825a025b-1e2a-4920-b0c1-18e2cadf5746/"
+ },
+ {
+  "company": "Nord Security",
+  "title": "PPC Specialist · Senior NordVPN Vilnius / Kaunas Hybrid Marketing & Communications",
+  "location": "",
+  "why": "шум: ppc",
+  "url": "https://nordsecurity.com/careers/e14dea78-0e58-4008-8191-77a3dea5adbb/"
  },
  {
   "company": "Immigram",
@@ -1352,17 +1338,17 @@
  },
  {
   "company": "Nord Security",
-  "title": "Product Marketing Manager · AI Security Nord B2B Warsaw Hybrid Marketing & Communications",
-  "location": "",
-  "why": "шум: product marketing",
-  "url": "https://nordsecurity.com/careers/39e1f928-11f1-45fd-9c99-b32d0793ae62/"
- },
- {
-  "company": "Nord Security",
   "title": "Product Marketing Manager · AI Security Nord B2B Vilnius / Kaunas Hybrid Marketing & Communications",
   "location": "",
   "why": "шум: product marketing",
   "url": "https://nordsecurity.com/careers/e6809c4c-8faf-41e6-b944-863e5eaf3e31/"
+ },
+ {
+  "company": "Nord Security",
+  "title": "Product Marketing Manager · AI Security Nord B2B Warsaw Hybrid Marketing & Communications",
+  "location": "",
+  "why": "шум: product marketing",
+  "url": "https://nordsecurity.com/careers/39e1f928-11f1-45fd-9c99-b32d0793ae62/"
  },
  {
   "company": "SKELAR",
@@ -1377,6 +1363,13 @@
   "location": "",
   "why": "шум: product marketing",
   "url": "https://jobs.ashbyhq.com/SKELAR/c3149ff0-1004-439a-aab9-03f1f25f2d74"
+ },
+ {
+  "company": "Semrush",
+  "title": "Global Head of Product Marketing PLG (Marketing Team)",
+  "location": "",
+  "why": "шум: product marketing",
+  "url": "https://careers.semrush.com/jobs/JR100969_Berlin/"
  },
  {
   "company": "Veriff",
