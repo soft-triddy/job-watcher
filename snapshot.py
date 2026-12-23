@@ -11,7 +11,7 @@ Himalayas (те же запросы, что у радара), MBW, Хабр. Ф�
 import csv, json, os, re, sys, tempfile, time
 
 import requests
-from core import UA, TIMEOUT, is_marketing, load
+from core import UA, TIMEOUT, is_marketing, classify, load
 
 # ROLE=marketing (по умолчанию) — маркетинг для Насти; другие роли — разовые слепки для знакомых
 ROLE = os.environ.get("ROLE", "marketing")
@@ -42,7 +42,11 @@ OUT = "discover/snapshot.json" if ROLE == "marketing" else f"discover/snapshot_{
 REJECTED = []                               # ROLE=artem: что отсеяли и почему -> discover/snapshot_artem_rejected.json
 
 def _match(j):
-    if ROLE == "marketing": return is_marketing(j.get("title") or "", j.get("location") or "")
+    if ROLE == "marketing":
+        # слепок шире радара: роли, срезанные фильтром шума (paid, PMM, SMM, контент...), тоже попадают — с пометкой noise
+        why = classify(j.get("title") or "", j.get("location") or "")
+        j["noise"] = why if why.startswith("шум") else ""
+        return why == "" or why.startswith("шум")
     if ROLE == "artem":
         import artem_filter
         why = artem_filter.title_reason(j.get("title"), j.get("location"), j.get("source"))
@@ -185,7 +189,7 @@ def main():
                      "url": j["url"], "source": j["source"], "music": j.get("music", False),
                      "sent": j.get("key") in seen or j["url"] in seen,
                      "etype": j.get("etype", ""), "seniority": j.get("seniority", ""),
-                     "description": " ".join((text or "").split())[:DESC], "full": full})
+                     "description": " ".join((text or "").split())[:DESC], "full": full, "noise": j.get("noise", "")})
         time.sleep(0.2)
     os.makedirs("discover", exist_ok=True)
     json.dump(rows, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
