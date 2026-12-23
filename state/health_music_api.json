@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-22 14:46 UTC",
+ "updated": "2026-12-23 14:26 UTC",
  "label": "🎵 Музтех · ATS",
  "total": 20,
  "broken": 0,
- "jobs_total": 224,
- "marketing": 21,
+ "jobs_total": 225,
+ "marketing": 22,
  "sources": {
   "Anghami": {
    "jobs": 0,
    "err": "",
    "note": "Breezy:anghami",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "Audiohook": {
@@ -19,15 +19,15 @@
    "err": "",
    "note": "Ashby:audiohook",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "Audiomob": {
-   "jobs": 2,
+   "jobs": 3,
    "err": "",
    "note": "Greenhouse:audiomob",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "AudioStack": {
@@ -35,23 +35,23 @@
    "err": "",
    "note": "Workable:audiostack",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "Dice": {
-   "jobs": 10,
+   "jobs": 12,
    "err": "",
    "note": "Greenhouse:dicefm-careers",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "DistroKid": {
-   "jobs": 2,
+   "jobs": 0,
    "err": "",
    "note": "Greenhouse:distrokid",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "Duetti": {
@@ -59,7 +59,7 @@
    "err": "",
    "note": "Lever:duetti",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "Hook": {
@@ -67,7 +67,7 @@
    "err": "",
    "note": "Ashby:hookmusic",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "Moises": {
@@ -75,7 +75,7 @@
    "err": "",
    "note": "BambooHR:moises",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "Splice": {
@@ -83,7 +83,7 @@
    "err": "",
    "note": "Greenhouse:splice",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "Symphonic": {
@@ -91,7 +91,7 @@
    "err": "",
    "note": "BambooHR:symphonicdist",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "Tracklib": {
@@ -99,7 +99,7 @@
    "err": "",
    "note": "Teamtailor:tracklib",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "Udio": {
@@ -107,23 +107,23 @@
    "err": "",
    "note": "Greenhouse:udio",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "UnitedMasters": {
-   "jobs": 16,
+   "jobs": 15,
    "err": "",
    "note": "Greenhouse:unitedmasterstranslation",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "Yoto": {
-   "jobs": 7,
+   "jobs": 8,
    "err": "",
    "note": "Teamtailor:yoto",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "The Orchard": {
@@ -131,7 +131,7 @@
    "err": "",
    "note": "Greenhouse:theorchard",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "Too Lost": {
@@ -139,7 +139,7 @@
    "err": "",
    "note": "Lever:too-lost",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "POSH": {
@@ -147,7 +147,7 @@
    "err": "",
    "note": "Ashby:posh",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "Sony Music (AWAL)": {
@@ -155,7 +155,7 @@
    "err": "",
    "note": "Greenhouse:sonymusicentertainment",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   },
   "Seat Unique": {
@@ -163,7 +163,7 @@
    "err": "",
    "note": "Workable:seat-unique",
    "bad_streak": 0,
-   "last_ok": "2026-12-22",
+   "last_ok": "2026-12-23",
    "alerted": false
   }
  }
