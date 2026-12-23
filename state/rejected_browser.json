@@ -42,6 +42,13 @@
   "url": "https://job-boards.eu.greenhouse.io/soft2bet/jobs/4659010101"
  },
  {
+  "company": "Acclaim AI",
+  "title": "Growth Marketing Manager, (US market)",
+  "location": "",
+  "why": "гео: us",
+  "url": "https://www.comeet.com/jobs/acclaim/CA.00B/growth-marketing-manager-us-market/86.77A"
+ },
+ {
   "company": "Databricks",
   "title": "Account Executive - Digital Native",
   "location": "Seoul, South Korea",
@@ -163,9 +170,16 @@
  {
   "company": "Databricks",
   "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-  "location": "New Jersey",
+  "location": "Philadelphia, Pennsylvania",
   "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755492002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8487768002"
+ },
+ {
+  "company": "Databricks",
+  "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+  "location": "Northeast - United States",
+  "why": "роль: architect",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755474002"
  },
  {
   "company": "Databricks",
@@ -177,16 +191,9 @@
  {
   "company": "Databricks",
   "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-  "location": "Philadelphia, Pennsylvania",
+  "location": "New Jersey",
   "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8487768002"
- },
- {
-  "company": "Databricks",
-  "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-  "location": "Northeast - United States",
-  "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755474002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755492002"
  },
  {
   "company": "Databricks",
@@ -302,27 +309,6 @@
  },
  {
   "company": "Preply",
-  "title": "Staff Data Scientist - Marketing Location: Barcelona",
-  "location": "",
-  "why": "роль: data scien",
-  "url": "https://preply.com/en/careers/apply?ashby_jid=e593140e-1ddc-4ab0-8584-96b26c2132de&job_title=Staff%20Data%20Scientist%20-%20Marketing&job_team=Data&job_location=Barcelona"
- },
- {
-  "company": "Preply",
-  "title": "Staff Data Scientist - Marketing Location: London",
-  "location": "",
-  "why": "роль: data scien",
-  "url": "https://preply.com/en/careers/apply?ashby_jid=53eb1609-baaf-47f1-8c84-0bb466ddd5bb&job_title=Staff%20Data%20Scientist%20-%20Marketing%20&job_team=Data&job_location=London"
- },
- {
-  "company": "Preply",
-  "title": "Staff Data Scientist - Marketing Location: London",
-  "location": "",
-  "why": "роль: data scien",
-  "url": "https://preply.com/en/careers/apply?ashby_jid=f523d3f8-1b3a-4711-a378-2796943d4298&job_title=Staff%20Data%20Scientist%20-%20Marketing&job_team=Data&job_location=London"
- },
- {
-  "company": "Preply",
   "title": "Staff Data Scientist - Paid Marketing Optimization",
   "location": "",
   "why": "роль: data scien",
@@ -376,6 +362,20 @@
   "location": "",
   "why": "роль: design",
   "url": "https://jobs.ashbyhq.com/SKELAR/fe15c246-30ab-4c63-a1ba-c563cce40e11"
+ },
+ {
+  "company": "Acclaim AI",
+  "title": "Go-to-Market Engineer / Go-to-Market Operations",
+  "location": "",
+  "why": "роль: engineer",
+  "url": "https://www.comeet.com/jobs/acclaim/CA.00B/go-to-market-engineer--go-to-market-operations/86.778"
+ },
+ {
+  "company": "DataArt",
+  "title": "Senior Performance Engineer",
+  "location": "",
+  "why": "роль: engineer",
+  "url": "https://www.dataart.team/vacancies/qap00007"
  },
  {
   "company": "Databricks",
@@ -504,6 +504,13 @@
   "url": "https://preply.com/en/careers/apply?ashby_jid=5eb24838-3541-4671-b8a8-77bde6045ef8&job_title=Engineering%20Manager%20for%20Martech%20team&job_team=Engineering&job_location=London"
  },
  {
+  "company": "Printify",
+  "title": "Mid-Market Sales Engineer",
+  "location": "",
+  "why": "роль: engineer",
+  "url": "https://wellfound.com/jobs/5135882-mid-market-sales-engineer"
+ },
+ {
   "company": "Runa Capital",
   "title": "Senior HPC/GPU Performance Engineer",
   "location": "",
@@ -588,13 +595,6 @@
   "url": "https://academy.qic.digital/career-internship"
  },
  {
-  "company": "Teleperformance",
-  "title": "Content Moderator - Hungarian - ON SITE BRASOV",
-  "location": "",
-  "why": "роль: moderator",
-  "url": "https://www.tp.com/ro-ro/job-opportunities/romania/content-moderator-hungarian-on-site-brasov/"
- },
- {
   "company": "Flo",
   "title": "Senior Growth Product Manager – Monetisation",
   "location": "",
@@ -614,13 +614,6 @@
   "location": "",
   "why": "роль: product manager",
   "url": "https://careers.formlabs.com/job/8469662/apply/"
- },
- {
-  "company": "Service Titan",
-  "title": "Principal Product Manager, Consumer Marketplace (Homh)",
-  "location": "United States Remote",
-  "why": "роль: product manager",
-  "url": "https://jobs.ashbyhq.com/ServiceTitan/5b319901-0ef2-4403-bc8d-b4f2ceb95371"
  },
  {
   "company": "Creatio",
@@ -705,13 +698,6 @@
   "location": "Amsterdam, Netherlands; London, United Kingdom; Paris, France",
   "why": "роль: sales",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8982611002"
- },
- {
-  "company": "Mediacube",
-  "title": "Sales Manager of Content Services",
-  "location": "",
-  "why": "роль: sales",
-  "url": "https://mediacube.io/en/vacancies/sales-manager-of-content-services-164"
  },
  {
   "company": "Diagnocat",
@@ -820,13 +806,6 @@
  },
  {
   "company": "Nord Security",
-  "title": "Customer Retention Manager · Email Marketing · Junior-Mid NordVPN Vilnius Hybrid Marketing & Communications",
-  "location": "",
-  "why": "шум: communications",
-  "url": "https://nordsecurity.com/careers/64c0a54a-ec40-4e6d-af8a-6db1a2007caf/"
- },
- {
-  "company": "Nord Security",
   "title": "Email Automation Manager · Mid NordVPN Vilnius Hybrid Marketing & Communications",
   "location": "",
   "why": "шум: communications",
@@ -841,14 +820,14 @@
  },
  {
   "company": "Nord Security",
-  "title": "Partnerships Manager · Indirect Sales · Mid · Banking Partnerships NordVPN Poland Hybrid Marketing & Communications",
+  "title": "Partnerships Manager · Indirect Sales · Mid · Banking Partnerships NordVPN Poland Remote Marketing & Communications",
   "location": "",
   "why": "шум: communications",
   "url": "https://nordsecurity.com/careers/3fda82b3-7aca-4121-9405-4f144647681a/"
  },
  {
   "company": "Nord Security",
-  "title": "Partnerships Manager · Indirect Sales · Mid · Telco NordVPN Poland Hybrid Marketing & Communications",
+  "title": "Partnerships Manager · Indirect Sales · Mid · Telco NordVPN Poland Remote Marketing & Communications",
   "location": "",
   "why": "шум: communications",
   "url": "https://nordsecurity.com/careers/4f5706d1-e3a1-4097-a533-49dc1087ac59/"
@@ -938,20 +917,6 @@
   "url": "https://infomediji.com/careers/open-position/2400844"
  },
  {
-  "company": "Intellias",
-  "title": "Marketing Content Writer & Localisation Specialist",
-  "location": "",
-  "why": "шум: content",
-  "url": "https://career.intellias.com/vacancy/marketing-content-writer-localisation-specialist-31333/"
- },
- {
-  "company": "Mediacube",
-  "title": "Head of Content Department",
-  "location": "",
-  "why": "шум: content",
-  "url": "https://mediacube.io/en/vacancies/head-of-content-department-163"
- },
- {
   "company": "Nord Security",
   "title": "Web Content Manager · B2B Suite Nord B2B Vilnius / Kaunas Hybrid Marketing & Communications",
   "location": "",
@@ -1037,17 +1002,17 @@
  },
  {
   "company": "Nord Security",
-  "title": "Copywriter Team Lead · Saily Saily Warsaw Hybrid Marketing & Communications",
-  "location": "",
-  "why": "шум: copywrit",
-  "url": "https://nordsecurity.com/careers/9c500878-5628-4a0c-8a83-3b1efa85e11a/"
- },
- {
-  "company": "Nord Security",
   "title": "Copywriter Team Lead · Saily Saily Vilnius / Kaunas Hybrid Marketing & Communications",
   "location": "",
   "why": "шум: copywrit",
   "url": "https://nordsecurity.com/careers/5b865302-7c34-4b7c-8353-c27ee135aa7e/"
+ },
+ {
+  "company": "Nord Security",
+  "title": "Copywriter Team Lead · Saily Saily Warsaw Hybrid Marketing & Communications",
+  "location": "",
+  "why": "шум: copywrit",
+  "url": "https://nordsecurity.com/careers/9c500878-5628-4a0c-8a83-3b1efa85e11a/"
  },
  {
   "company": "Nord Security",
@@ -1064,6 +1029,27 @@
   "url": "https://nordsecurity.com/careers/7983490e-2aee-4523-a00c-bc11ebb0daef/"
  },
  {
+  "company": "Skylum",
+  "title": "Perfomance Copywriter (freelance)",
+  "location": "",
+  "why": "шум: copywrit",
+  "url": "https://skylum.peopleforce.io/careers/v/262518-perfomance-copywriter-freelance/a/new"
+ },
+ {
+  "company": "SKELAR",
+  "title": "Creative Marketing Manager",
+  "location": "",
+  "why": "шум: creative",
+  "url": "https://jobs.ashbyhq.com/SKELAR/2414da99-8e18-40cd-9fae-05ddebdfe618"
+ },
+ {
+  "company": "SKELAR",
+  "title": "Creative Marketing Manager",
+  "location": "",
+  "why": "шум: creative",
+  "url": "https://jobs.ashbyhq.com/SKELAR/23397cd2-b6bc-44b2-8745-8f29c90800cc"
+ },
+ {
   "company": "SKELAR",
   "title": "Creative Marketing Manager - Business Tools app",
   "location": "",
@@ -1076,6 +1062,13 @@
   "location": "",
   "why": "шум: creative",
   "url": "https://jobs.ashbyhq.com/SKELAR/8f185eaa-1b79-4af0-af8e-411bf0ce6ee4"
+ },
+ {
+  "company": "SKELAR",
+  "title": "Creative Marketing Manager - EdTech",
+  "location": "",
+  "why": "шум: creative",
+  "url": "https://jobs.ashbyhq.com/SKELAR/71a96120-53be-452f-b35e-b766da6cd369"
  },
  {
   "company": "SKELAR",
@@ -1135,24 +1128,31 @@
  },
  {
   "company": "Formlabs",
-  "title": "Event Marketing Manager (Maternity Cover)",
+  "title": "Event Marketing Manager",
   "location": "",
   "why": "шум: event",
-  "url": "https://careers.formlabs.com/job/8294497/apply/"
+  "url": "https://careers.formlabs.com/job/8511109/apply/"
  },
  {
   "company": "Formlabs",
   "title": "Field Marketing Specialist (Events)",
   "location": "",
   "why": "шум: event",
-  "url": "https://careers.formlabs.com/job/8303442/apply/"
+  "url": "https://careers.formlabs.com/job/8511110/apply/"
  },
  {
   "company": "Formlabs",
-  "title": "Senior Events Marketing Specialist (Maternity Cover)",
+  "title": "Senior Event Marketing Specialist",
   "location": "",
   "why": "шум: event",
-  "url": "https://careers.formlabs.com/job/8365293/apply/"
+  "url": "https://careers.formlabs.com/job/8511118/apply/"
+ },
+ {
+  "company": "Formlabs",
+  "title": "Junior Event Marketing Specialist",
+  "location": "",
+  "why": "шум: event",
+  "url": "https://careers.formlabs.com/job/8511123/apply/"
  },
  {
   "company": "Service Titan",
@@ -1202,13 +1202,6 @@
   "location": "",
   "why": "шум: paid",
   "url": "https://careers.formlabs.com/job/8456481/apply/"
- },
- {
-  "company": "Intellias",
-  "title": "Performance Marketing Lead (Paid Media & Analytics)",
-  "location": "",
-  "why": "шум: paid",
-  "url": "https://career.intellias.com/vacancy/performance-marketing-lead-paid-media-analytics-31318/"
  },
  {
   "company": "Databricks",
@@ -1267,20 +1260,6 @@
   "url": "https://www.plurio.ai/careers/head-of-performance-marketing"
  },
  {
-  "company": "SKELAR",
-  "title": "Performance Marketing • Kyiv • Full time • On-site",
-  "location": "",
-  "why": "шум: performance",
-  "url": "https://jobs.ashbyhq.com/SKELAR/23397cd2-b6bc-44b2-8745-8f29c90800cc"
- },
- {
-  "company": "SKELAR",
-  "title": "Performance Marketing • Kyiv or Lviv Office • Full time • Hybrid",
-  "location": "",
-  "why": "шум: performance",
-  "url": "https://jobs.ashbyhq.com/SKELAR/71a96120-53be-452f-b35e-b766da6cd369"
- },
- {
   "company": "Nord Security",
   "title": "PPC Expert · Senior NordVPN Warsaw Hybrid Marketing & Communications",
   "location": "",
@@ -1303,13 +1282,6 @@
  },
  {
   "company": "Nord Security",
-  "title": "PPC Specialist · Mid-Senior · Coveron Coveron Poland Remote Marketing & Communications",
-  "location": "",
-  "why": "шум: ppc",
-  "url": "https://nordsecurity.com/careers/b59020ad-648c-4bc7-b1d2-781a040c0f03/"
- },
- {
-  "company": "Nord Security",
   "title": "PPC Specialist · Mid-Senior · Coveron Coveron Vilnius / Kaunas Hybrid Marketing & Communications",
   "location": "",
   "why": "шум: ppc",
@@ -1317,10 +1289,10 @@
  },
  {
   "company": "Nord Security",
-  "title": "PPC Specialist · Senior NordVPN Vilnius / Kaunas Hybrid Marketing & Communications",
+  "title": "PPC Specialist · Mid-Senior · Coveron Coveron Poland Remote Marketing & Communications",
   "location": "",
   "why": "шум: ppc",
-  "url": "https://nordsecurity.com/careers/e14dea78-0e58-4008-8191-77a3dea5adbb/"
+  "url": "https://nordsecurity.com/careers/b59020ad-648c-4bc7-b1d2-781a040c0f03/"
  },
  {
   "company": "Nord Security",
@@ -1328,6 +1300,13 @@
   "location": "",
   "why": "шум: ppc",
   "url": "https://nordsecurity.com/careers/825a025b-1e2a-4920-b0c1-18e2cadf5746/"
+ },
+ {
+  "company": "Nord Security",
+  "title": "PPC Specialist · Senior NordVPN Vilnius / Kaunas Hybrid Marketing & Communications",
+  "location": "",
+  "why": "шум: ppc",
+  "url": "https://nordsecurity.com/careers/e14dea78-0e58-4008-8191-77a3dea5adbb/"
  },
  {
   "company": "Immigram",
@@ -1342,13 +1321,6 @@
   "location": "",
   "why": "шум: product marketing",
   "url": "https://www.comeet.com/jobs/acclaim/CA.00B/product-marketing-manager/DE.576"
- },
- {
-  "company": "Acclaim AI",
-  "title": "Product Marketing Manager",
-  "location": "",
-  "why": "шум: product marketing",
-  "url": "https://www.comeet.com/jobs/acclaim/CA.00B/product-marketing-manager/DE.576-F2.60E"
  },
  {
   "company": "Adapty",
