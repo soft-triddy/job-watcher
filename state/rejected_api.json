@@ -42,6 +42,13 @@
   "url": "https://job-boards.greenhouse.io/ahrefsjobs/jobs/6141620004"
  },
  {
+  "company": "AtBay",
+  "title": "Growth Marketing Manager",
+  "location": "Mountain View, California, United States; San Francisco, California, United States",
+  "why": "гео: california",
+  "url": "https://job-boards.greenhouse.io/atbayjobs/jobs/8241693003"
+ },
+ {
   "company": "Xometry",
   "title": "Digital Marketing Account Manager",
   "location": "St. Louis, Missouri, United States",
@@ -198,16 +205,9 @@
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
-  "location": "Lexington, KY",
+  "location": "Waltham, MA",
   "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5166073007"
- },
- {
-  "company": "Xometry",
-  "title": "Account Executive III, Marketplace Sales",
-  "location": "Huntsville, AL",
-  "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290692007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290693007"
  },
  {
   "company": "Xometry",
@@ -219,6 +219,13 @@
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
+  "location": "Huntsville, AL",
+  "why": "роль: account executive",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290692007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Account Executive III, Marketplace Sales",
   "location": "Detroit, MI",
   "why": "роль: account executive",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5290686007"
@@ -226,9 +233,9 @@
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
-  "location": "Waltham, MA",
+  "location": "Lexington, KY",
   "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290693007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5166073007"
  },
  {
   "company": "Xometry",
@@ -387,16 +394,16 @@
  {
   "company": "HumanSignal",
   "title": "Freelance Brand Designer – AI Training",
-  "location": "Germany",
+  "location": "Thailand",
   "why": "роль: design",
-  "url": "https://job-boards.greenhouse.io/humansignal/jobs/6300217004"
+  "url": "https://job-boards.greenhouse.io/humansignal/jobs/6300173004"
  },
  {
   "company": "HumanSignal",
   "title": "Freelance Brand Designer – AI Training",
-  "location": "Thailand",
+  "location": "Germany",
   "why": "роль: design",
-  "url": "https://job-boards.greenhouse.io/humansignal/jobs/6300173004"
+  "url": "https://job-boards.greenhouse.io/humansignal/jobs/6300217004"
  },
  {
   "company": "Solidgate",
@@ -618,16 +625,30 @@
  {
   "company": "Wheely",
   "title": "Backend Engineer (Mid/Senior), Marketplace",
+  "location": "London, England, United Kingdom",
+  "why": "роль: engineer",
+  "url": "https://boards.greenhouse.io/wheely/jobs/8016820003?gh_jid=8016820003"
+ },
+ {
+  "company": "Wheely",
+  "title": "Backend Engineer (Mid/Senior), Marketplace",
   "location": "Λευκωσία, Nicosia, Cyprus",
   "why": "роль: engineer",
   "url": "https://boards.greenhouse.io/wheely/jobs/7712039003?gh_jid=7712039003"
  },
  {
-  "company": "Wheely",
-  "title": "Backend Engineer (Mid/Senior), Marketplace",
-  "location": "London, England, United Kingdom",
+  "company": "Wrike",
+  "title": "Senior Forward Deployed Engineer, Marketing",
+  "location": "Czech Republic - Remote",
   "why": "роль: engineer",
-  "url": "https://boards.greenhouse.io/wheely/jobs/8016820003?gh_jid=8016820003"
+  "url": "https://job-boards.greenhouse.io/wrike/jobs/4765714005"
+ },
+ {
+  "company": "Wrike",
+  "title": "Senior Forward Deployed Engineer, Marketing",
+  "location": "Cyprus - Remote",
+  "why": "роль: engineer",
+  "url": "https://job-boards.greenhouse.io/wrike/jobs/4765738005"
  },
  {
   "company": "inDrive",
@@ -896,6 +917,13 @@
   "url": "https://voyagu.breezy.hr/p/14b8d98d895801-talent-acquisition-manager"
  },
  {
+  "company": "Wheely",
+  "title": "Talent Acquisition Partner",
+  "location": "Λευκωσία, Nicosia, Cyprus",
+  "why": "роль: talent acquisition",
+  "url": "https://boards.greenhouse.io/wheely/jobs/8241618003?gh_jid=8241618003"
+ },
+ {
   "company": "Genesis (Studio)",
   "title": "Partner Acquisition Manager (B2C)",
   "location": "Київ, UA",
@@ -974,7 +1002,7 @@
  },
  {
   "company": "Higgsfield AI",
-  "title": "Brand Art Director (Bilingual Russian/English) ",
+  "title": "Brand Art Director",
   "location": "San Francisco Bay Area, USA",
   "why": "шум: brand",
   "url": "https://jobs.ashbyhq.com/higgsfieldai/c56ca8d3-9765-49d7-8a45-faf54f4af5bf"
@@ -985,6 +1013,13 @@
   "location": "UK, London",
   "why": "шум: brand",
   "url": "https://jobs.ashbyhq.com/humanoid/14e434a0-465a-44a7-b8e4-a69bc8e522a2"
+ },
+ {
+  "company": "Lokalise",
+  "title": "Senior Content & Brand Marketer ",
+  "location": "Remote role Latvia; Remote role Spain; Remote role United Kingdom",
+  "why": "шум: brand",
+  "url": "https://lokalise.com/job?gh_jid=7818920003"
  },
  {
   "company": "Solidgate",
@@ -1017,16 +1052,16 @@
  {
   "company": "Xometry",
   "title": "Senior Manager, Brand Marketing",
-  "location": "North Bethesda, MD",
+  "location": "Waltham, MA",
   "why": "шум: brand",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5227514007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5227591007"
  },
  {
   "company": "Xometry",
   "title": "Senior Manager, Brand Marketing",
-  "location": "Waltham, MA",
+  "location": "North Bethesda, MD",
   "why": "шум: brand",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5227591007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5227514007"
  },
  {
   "company": "inDrive",
@@ -1064,6 +1099,13 @@
   "url": "https://jobs.ashbyhq.com/higgsfieldai/388124ec-528a-4e55-9536-eb0b470c8b26"
  },
  {
+  "company": "Hostinger",
+  "title": "Communications Manager",
+  "location": "Vilnius",
+  "why": "шум: communications",
+  "url": "https://jobs.ashbyhq.com/hostinger/20d2abec-4017-4fd5-93f5-1c6a0ab1137d"
+ },
+ {
   "company": "Skeleton Technologies",
   "title": "Senior Communications Manager (m/f/x)",
   "location": "",
@@ -1087,16 +1129,23 @@
  {
   "company": "Xometry",
   "title": "Director, External Communications",
+  "location": "North Bethesda, MD",
+  "why": "шум: communications",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280216007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Director, External Communications",
   "location": "Waltham, MA",
   "why": "шум: communications",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5280234007"
  },
  {
   "company": "Xometry",
-  "title": "Director, External Communications",
-  "location": "North Bethesda, MD",
+  "title": "Technical Executive Communications Manager",
+  "location": "Lexington, KY",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280216007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5265566007"
  },
  {
   "company": "Xometry",
@@ -1111,13 +1160,6 @@
   "location": "Waltham, MA",
   "why": "шум: communications",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5265567007"
- },
- {
-  "company": "Xometry",
-  "title": "Technical Executive Communications Manager",
-  "location": "Lexington, KY",
-  "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5265566007"
  },
  {
   "company": "Xometry",
@@ -1211,6 +1253,13 @@
   "url": "https://jobs.ashbyhq.com/higgsfieldai/4035d80f-a84a-42f4-b936-3b18ce63c6eb"
  },
  {
+  "company": "Higgsfield AI",
+  "title": "B2B Content Manager",
+  "location": "San Francisco Bay Area, USA",
+  "why": "шум: content",
+  "url": "https://jobs.ashbyhq.com/higgsfieldai/c985a99b-b1b9-4619-aa02-4fef0060f5dd"
+ },
+ {
   "company": "Hostinger",
   "title": "YouTube Video Content Creator (Based in Brazil)",
   "location": "Brazil",
@@ -1246,11 +1295,11 @@
   "url": "https://careers.investengine.com/jobs/8591560-content-marketing-executive"
  },
  {
-  "company": "Viseven",
-  "title": "Content Strategy & Creative Operations Lead",
-  "location": "Ukraine",
+  "company": "Splitmetrics",
+  "title": "Content Lead",
+  "location": "Remote - Europe Time Zones",
   "why": "шум: content",
-  "url": "https://jobs.lever.co/viseven/41754824-b501-4ba8-a6ef-2bef8366438c"
+  "url": "https://jobs.ashbyhq.com/splitmetrics/677d6ac2-9d06-4460-8af7-5d2540ae808c"
  },
  {
   "company": "Viseven",
@@ -1468,6 +1517,13 @@
   "location": "US - Remote",
   "why": "шум: partner marketing",
   "url": "https://job-boards.greenhouse.io/ddome/jobs/8928813002"
+ },
+ {
+  "company": "Higgsfield AI",
+  "title": "Director of Partner Marketing",
+  "location": "San Francisco Bay Area, USA",
+  "why": "шум: partner marketing",
+  "url": "https://jobs.ashbyhq.com/higgsfieldai/e1106394-fb2c-42bd-a894-13e164a9096b"
  },
  {
   "company": "ManyChat",
