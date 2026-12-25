@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 19:00 UTC",
+ "updated": "2026-12-25 00:24 UTC",
  "label": "📋 Хабр/Авиасейлс",
  "total": 6,
  "broken": 0,
@@ -11,7 +11,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "alerted": false
   },
   "Хабр «marketing»": {
@@ -19,7 +19,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "alerted": false
   },
   "Хабр «growth»": {
@@ -27,7 +27,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "alerted": false
   },
   "Хабр «CRM»": {
@@ -35,7 +35,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "alerted": false
   },
   "Хабр «SEO»": {
@@ -43,7 +43,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "alerted": false
   },
   "Авиасейлс": {
@@ -51,7 +51,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-24",
+   "last_ok": "2026-12-25",
    "alerted": false
   }
  }
