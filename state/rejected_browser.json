@@ -70,13 +70,6 @@
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937118002"
  },
  {
-  "company": "Printify",
-  "title": "Inside Sales Account Executive (Mid-Market)",
-  "location": "",
-  "why": "роль: account executive",
-  "url": "https://wellfound.com/jobs/5136726-inside-sales-account-executive-mid-market"
- },
- {
   "company": "Temporal",
   "title": "Account Executive, Growth (Scale)",
   "location": "",
@@ -163,16 +156,16 @@
  {
   "company": "Databricks",
   "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-  "location": "Northeast - United States",
+  "location": "Philadelphia, Pennsylvania",
   "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755474002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8487768002"
  },
  {
   "company": "Databricks",
   "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-  "location": "Philadelphia, Pennsylvania",
+  "location": "Northeast - United States",
   "why": "роль: architect",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8487768002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755474002"
  },
  {
   "company": "Databricks",
@@ -380,16 +373,16 @@
  {
   "company": "Databricks",
   "title": "Manager, Field Engineering - Global Telecommunications",
-  "location": "Remote - Texas",
+  "location": "Remote - Georgia",
   "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755470002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8476403002"
  },
  {
   "company": "Databricks",
   "title": "Manager, Field Engineering - Global Telecommunications",
-  "location": "Remote - Georgia",
+  "location": "Remote - Texas",
   "why": "роль: engineer",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8476403002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755470002"
  },
  {
   "company": "Databricks",
@@ -490,13 +483,6 @@
   "url": "https://preply.com/en/careers/apply?ashby_jid=5eb24838-3541-4671-b8a8-77bde6045ef8&job_title=Engineering%20Manager%20for%20Martech%20team&job_team=Engineering&job_location=London"
  },
  {
-  "company": "Printify",
-  "title": "Mid-Market Sales Engineer",
-  "location": "",
-  "why": "роль: engineer",
-  "url": "https://wellfound.com/jobs/5135882-mid-market-sales-engineer"
- },
- {
   "company": "Runa Capital",
   "title": "Senior HPC/GPU Performance Engineer",
   "location": "",
@@ -582,17 +568,17 @@
  },
  {
   "company": "Teleperformance",
-  "title": "Social Media Content Moderator -Korean On Site",
-  "location": "TPUS Port St Lucie, FL",
-  "why": "роль: moderator",
-  "url": "https://onetp.wd1.myworkdayjobs.com/Teleperformance/job/TPUS-Port-St-Lucie-FL/Social-Media-Content-Moderator--Korean-On-Site_REQ-2026-69616"
- },
- {
-  "company": "Teleperformance",
   "title": "Social Media Content Moderator English On Site",
   "location": "TPUS Port St Lucie, FL",
   "why": "роль: moderator",
   "url": "https://onetp.wd1.myworkdayjobs.com/Teleperformance/job/TPUS-Port-St-Lucie-FL/Social-Media-Content-Moderator-English-On-Site_REQ-2026-69576"
+ },
+ {
+  "company": "Teleperformance",
+  "title": "Social Media Content Moderator -Spanish On Site",
+  "location": "TPUS Port St Lucie, FL",
+  "why": "роль: moderator",
+  "url": "https://onetp.wd1.myworkdayjobs.com/Teleperformance/job/TPUS-Port-St-Lucie-FL/Social-Media-Content-Moderator--Spanish-On-Site_REQ-2026-69621"
  },
  {
   "company": "Flo",
@@ -698,6 +684,13 @@
   "location": "Amsterdam, Netherlands; London, United Kingdom; Paris, France",
   "why": "роль: sales",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8982611002"
+ },
+ {
+  "company": "Mediacube",
+  "title": "Sales Manager of Content Services",
+  "location": "",
+  "why": "роль: sales",
+  "url": "https://mediacube.io/en/vacancies/sales-manager-of-content-services-164"
  },
  {
   "company": "Diagnocat",
@@ -915,6 +908,13 @@
   "location": "",
   "why": "шум: content",
   "url": "https://infomediji.com/careers/open-position/2400844"
+ },
+ {
+  "company": "Mediacube",
+  "title": "Head of Content Department",
+  "location": "",
+  "why": "шум: content",
+  "url": "https://mediacube.io/en/vacancies/head-of-content-department-163"
  },
  {
   "company": "Nord Security",
@@ -1274,13 +1274,6 @@
   "url": "https://www.plurio.ai/careers/head-of-performance-marketing"
  },
  {
-  "company": "VIVA",
-  "title": "Quality and Performance Analysis Specialist",
-  "location": "",
-  "why": "шум: performance",
-  "url": "https://vivaarmenia.spark.work/career/job/157/quality-and-performance-analysis-specialist"
- },
- {
   "company": "Nord Security",
   "title": "PPC Expert · Senior NordVPN Warsaw Hybrid Marketing & Communications",
   "location": "",
@@ -1400,13 +1393,6 @@
   "url": "https://jobs.ashbyhq.com/SKELAR/c3149ff0-1004-439a-aab9-03f1f25f2d74"
  },
  {
-  "company": "Semrush",
-  "title": "Global Head of Product Marketing PLG (Marketing Team)",
-  "location": "",
-  "why": "шум: product marketing",
-  "url": "https://careers.semrush.com/jobs/JR100969_Berlin/"
- },
- {
   "company": "Veriff",
   "title": "Senior Director of Product Marketing",
   "location": "",
@@ -1523,14 +1509,14 @@
   "title": "User Acquisition Manager",
   "location": "",
   "why": "шум: user acquisition",
-  "url": "https://jobs.ashbyhq.com/SKELAR/4b053736-8c38-40db-ac05-836314ed0cb7"
+  "url": "https://jobs.ashbyhq.com/SKELAR/24be562f-e213-4a96-9a88-f0be40b6d59d"
  },
  {
   "company": "SKELAR",
   "title": "User Acquisition Manager",
   "location": "",
   "why": "шум: user acquisition",
-  "url": "https://jobs.ashbyhq.com/SKELAR/24be562f-e213-4a96-9a88-f0be40b6d59d"
+  "url": "https://jobs.ashbyhq.com/SKELAR/4b053736-8c38-40db-ac05-836314ed0cb7"
  },
  {
   "company": "SKELAR",
@@ -1580,12 +1566,5 @@
   "location": "Limassol, Cyprus",
   "why": "шум: user acquisition",
   "url": "https://job-boards.eu.greenhouse.io/soft2bet/jobs/5008033101"
- },
- {
-  "company": "R-Pharm",
-  "title": "Бренд-менеджер (Бизнес-юнит \"Косметология\")",
-  "location": "",
-  "why": "шум: бренд",
-  "url": "https://career.rpharm.com/vacancies/vacancy?vacancy_id=7889"
  }
 ]
