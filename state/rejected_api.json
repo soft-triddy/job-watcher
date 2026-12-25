@@ -198,23 +198,9 @@
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
-  "location": "Waltham, MA",
-  "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290693007"
- },
- {
-  "company": "Xometry",
-  "title": "Account Executive III, Marketplace Sales",
   "location": "Lexington, KY",
   "why": "роль: account executive",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5166073007"
- },
- {
-  "company": "Xometry",
-  "title": "Account Executive III, Marketplace Sales",
-  "location": "North Bethesda, MD",
-  "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5075045007"
  },
  {
   "company": "Xometry",
@@ -229,6 +215,20 @@
   "location": "Huntsville, AL",
   "why": "роль: account executive",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5290692007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Account Executive III, Marketplace Sales",
+  "location": "Waltham, MA",
+  "why": "роль: account executive",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290693007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Account Executive III, Marketplace Sales",
+  "location": "North Bethesda, MD",
+  "why": "роль: account executive",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5075045007"
  },
  {
   "company": "Xometry",
@@ -618,16 +618,16 @@
  {
   "company": "Wrike",
   "title": "Senior Forward Deployed Engineer, Marketing",
-  "location": "Cyprus - Remote",
+  "location": "Czech Republic - Remote",
   "why": "роль: engineer",
-  "url": "https://job-boards.greenhouse.io/wrike/jobs/4765738005"
+  "url": "https://job-boards.greenhouse.io/wrike/jobs/4765714005"
  },
  {
   "company": "Wrike",
   "title": "Senior Forward Deployed Engineer, Marketing",
-  "location": "Czech Republic - Remote",
+  "location": "Cyprus - Remote",
   "why": "роль: engineer",
-  "url": "https://job-boards.greenhouse.io/wrike/jobs/4765714005"
+  "url": "https://job-boards.greenhouse.io/wrike/jobs/4765738005"
  },
  {
   "company": "inDrive",
@@ -1094,16 +1094,16 @@
  {
   "company": "Xometry",
   "title": "Director, External Communications",
-  "location": "North Bethesda, MD",
+  "location": "Waltham, MA",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280216007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280234007"
  },
  {
   "company": "Xometry",
   "title": "Director, External Communications",
-  "location": "Waltham, MA",
+  "location": "North Bethesda, MD",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280234007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280216007"
  },
  {
   "company": "Xometry",
@@ -1239,20 +1239,6 @@
   "url": "https://jobs.ashbyhq.com/splitmetrics/677d6ac2-9d06-4460-8af7-5d2540ae808c"
  },
  {
-  "company": "Viseven",
-  "title": "Content Strategy & Creative Operations Lead",
-  "location": "Warszawa",
-  "why": "шум: content",
-  "url": "https://jobs.lever.co/viseven/5b15bc57-5173-4166-aad9-2f06395dbb6e"
- },
- {
-  "company": "Viseven",
-  "title": "Content Strategy & Creative Operations Lead",
-  "location": "Bucharest",
-  "why": "шум: content",
-  "url": "https://jobs.lever.co/viseven/7683715c-3ffa-474a-922a-d2ef0ee5eb89"
- },
- {
   "company": "Xometry",
   "title": "Technical Content Associate",
   "location": "Bangalore, India",
@@ -1272,13 +1258,6 @@
   "location": "London",
   "why": "шум: copywrit",
   "url": "https://job-boards.greenhouse.io/flohealth/jobs/8217502003"
- },
- {
-  "company": "Genesis (Studio)",
-  "title": "Creative Marketing Manager",
-  "location": "Київ, UA",
-  "why": "шум: creative",
-  "url": "https://gen-tech.breezy.hr/p/63e097cc45a7-creative-marketing-manager"
  },
  {
   "company": "Genesis (Studio)",
@@ -1692,6 +1671,13 @@
   "location": "Austin",
   "why": "шум: product marketing",
   "url": "https://jobs.smartrecruiters.com/Mirantis/744000148988689"
+ },
+ {
+  "company": "Semrush",
+  "title": "Global Head of Product Marketing PLG (Marketing Team)",
+  "location": "Berlin",
+  "why": "шум: product marketing",
+  "url": "https://semrush.wd5.myworkdayjobs.com/semrushcareers/job/Berlin/Global-Head-of-Product-Marketing-PLG--Marketing-Team-_JR100969"
  },
  {
   "company": "Splitmetrics",
