@@ -198,9 +198,23 @@
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
+  "location": "Waltham, MA",
+  "why": "роль: account executive",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290693007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Account Executive III, Marketplace Sales",
   "location": "Lexington, KY",
   "why": "роль: account executive",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5166073007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Account Executive III, Marketplace Sales",
+  "location": "North Bethesda, MD",
+  "why": "роль: account executive",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5075045007"
  },
  {
   "company": "Xometry",
@@ -215,20 +229,6 @@
   "location": "Huntsville, AL",
   "why": "роль: account executive",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5290692007"
- },
- {
-  "company": "Xometry",
-  "title": "Account Executive III, Marketplace Sales",
-  "location": "Waltham, MA",
-  "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290693007"
- },
- {
-  "company": "Xometry",
-  "title": "Account Executive III, Marketplace Sales",
-  "location": "North Bethesda, MD",
-  "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5075045007"
  },
  {
   "company": "Xometry",
@@ -1094,16 +1094,16 @@
  {
   "company": "Xometry",
   "title": "Director, External Communications",
-  "location": "Waltham, MA",
+  "location": "North Bethesda, MD",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280234007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280216007"
  },
  {
   "company": "Xometry",
   "title": "Director, External Communications",
-  "location": "North Bethesda, MD",
+  "location": "Waltham, MA",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280216007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280234007"
  },
  {
   "company": "Xometry",
@@ -1174,13 +1174,6 @@
   "location": "Almaty, Kazakhstan",
   "why": "шум: content",
   "url": "https://jobs.ashbyhq.com/higgsfieldai/72d3d742-f590-4fb1-9fd5-776b03b52bf4"
- },
- {
-  "company": "Higgsfield AI",
-  "title": "GTM Content / Copywriter",
-  "location": "Almaty, Kazakhstan",
-  "why": "шум: content",
-  "url": "https://jobs.ashbyhq.com/higgsfieldai/03167fdb-9ec3-4f07-b493-99722796624a"
  },
  {
   "company": "Higgsfield AI",
