@@ -63,6 +63,13 @@
   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-sales-win-cold-email-lead-generation-clients?utm_source=api"
  },
  {
+  "company": "RepairCoreX",
+  "title": "Digital Sales & Business Executive (US Market)",
+  "location": "",
+  "why": "роль: sales",
+  "url": "https://himalayas.app/companies/repaircorex/jobs/digital-sales-business-executive-us-market?utm_source=api"
+ },
+ {
   "company": "The Winter Companies",
   "title": "Account Manager – Growth & Sales",
   "location": "",
@@ -140,13 +147,6 @@
   "url": "https://himalayas.app/companies/canonical/jobs/content-marketing-team-manager?utm_source=api"
  },
  {
-  "company": "TensorPass",
-  "title": "Content and Community Lead",
-  "location": "",
-  "why": "шум: content",
-  "url": "https://himalayas.app/companies/tensorpass/jobs/content-and-community-lead?utm_source=api"
- },
- {
   "company": "Arkscale Ventures",
   "title": "Email Marketing Agency Founder (Remote): monthly allowance + profit share",
   "location": "",
@@ -173,13 +173,6 @@
   "location": "148 стран, есть Кыргызстан",
   "why": "шум: influencer",
   "url": "https://himalayas.app/companies/poseidon-comms/jobs/influencer-management-influencer-marketing-coordinator?utm_source=api"
- },
- {
-  "company": "Yodo1",
-  "title": "Influencer & Media Manager",
-  "location": "",
-  "why": "шум: influencer",
-  "url": "https://himalayas.app/companies/yodo1/jobs/influencer-media-manager?utm_source=api"
  },
  {
   "company": "HighTicket.io",
@@ -238,6 +231,13 @@
   "url": "https://himalayas.app/companies/rmg-talent/jobs/performance-marketer-mainstream-consumer-subscription-app?utm_source=api"
  },
  {
+  "company": "Nuitée",
+  "title": "Marketing Director, PR & Events",
+  "location": "148 стран, есть Кыргызстан",
+  "why": "шум: pr",
+  "url": "https://himalayas.app/companies/nuitee/jobs/marketing-director-pr-events?utm_source=api"
+ },
+ {
   "company": "Canonical",
   "title": "Product Marketing Lead",
   "location": "148 стран, есть Кыргызстан",
@@ -294,25 +294,11 @@
   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11704-social-media-content-creator-on-camera-talent-virtual-assistant?utm_source=api"
  },
  {
-  "company": "EcomSEO",
-  "title": "AI Social Media Manager (Remote, LATAM)",
-  "location": "",
-  "why": "шум: social media",
-  "url": "https://himalayas.app/companies/ecomseo/jobs/ai-social-media-manager-remote-latam?utm_source=api"
- },
- {
   "company": "OKX",
   "title": "Global Social Media Lead",
   "location": "148 стран, есть Кыргызстан",
   "why": "шум: social media",
   "url": "https://himalayas.app/companies/okx/jobs/global-social-media-lead?utm_source=api"
- },
- {
-  "company": "TensorPass",
-  "title": "Social Media and Creator Manager",
-  "location": "",
-  "why": "шум: social media",
-  "url": "https://himalayas.app/companies/tensorpass/jobs/social-media-and-creator-manager?utm_source=api"
  },
  {
   "company": "Bjak",
