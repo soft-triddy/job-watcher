@@ -28,13 +28,6 @@
   "url": "https://himalayas.app/companies/fuelerate/jobs/email-marketing-designer-cro-designer?utm_source=api"
  },
  {
-  "company": "micro1",
-  "title": "Communications & Design Expert",
-  "location": "",
-  "why": "роль: design",
-  "url": "https://himalayas.app/companies/micro1/jobs/communications-design-expert?utm_source=api"
- },
- {
   "company": "Bitrise",
   "title": "Growth Marketing Manager, Platform (Developer Tools)",
   "location": "",
@@ -147,6 +140,13 @@
   "url": "https://himalayas.app/companies/canonical/jobs/content-marketing-team-manager?utm_source=api"
  },
  {
+  "company": "Pikzels",
+  "title": "Head of Content",
+  "location": "",
+  "why": "шум: content",
+  "url": "https://himalayas.app/companies/pikzels/jobs/head-of-content?utm_source=api"
+ },
+ {
   "company": "Arkscale Ventures",
   "title": "Email Marketing Agency Founder (Remote): monthly allowance + profit share",
   "location": "",
@@ -159,6 +159,13 @@
   "location": "",
   "why": "шум: email",
   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-lead-generation-specialist-cold-email-6974388662?utm_source=api"
+ },
+ {
+  "company": "Scalify",
+  "title": "Cold Email & LinkedIn Manager (Georgia) | B2B Lead Generation",
+  "location": "",
+  "why": "шум: email",
+  "url": "https://himalayas.app/companies/scalify/jobs/cold-email-linkedin-manager-georgia-b2b-lead-generation?utm_source=api"
  },
  {
   "company": "SiTime",
@@ -292,6 +299,13 @@
   "location": "148 стран, есть Кыргызстан",
   "why": "шум: social media",
   "url": "https://himalayas.app/companies/okx/jobs/global-social-media-lead?utm_source=api"
+ },
+ {
+  "company": "Yestonite LTD",
+  "title": "Social Media Manager",
+  "location": "",
+  "why": "шум: social media",
+  "url": "https://himalayas.app/companies/yestonite-ltd/jobs/social-media-manager?utm_source=api"
  },
  {
   "company": "Bjak",
