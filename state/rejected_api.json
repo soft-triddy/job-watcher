@@ -112,13 +112,6 @@
   "url": "https://job-boards.greenhouse.io/wrike/jobs/4758576005"
  },
  {
-  "company": "Wrike",
-  "title": "Senior Director, Revenue Marketing",
-  "location": "US - Remote",
-  "why": "гео: us",
-  "url": "https://job-boards.greenhouse.io/wrike/jobs/4492980005"
- },
- {
   "company": "Higgsfield AI",
   "title": "Associate General Counsel, Growth",
   "location": "Remote, USA",
@@ -177,6 +170,13 @@
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
+  "location": "Lexington, KY",
+  "why": "роль: account executive",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5166073007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Account Executive III, Marketplace Sales",
   "location": "Detroit, MI",
   "why": "роль: account executive",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5290686007"
@@ -191,9 +191,9 @@
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
-  "location": "Lexington, KY",
+  "location": "North Bethesda, MD",
   "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5166073007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5075045007"
  },
  {
   "company": "Xometry",
@@ -204,17 +204,24 @@
  },
  {
   "company": "Xometry",
-  "title": "Account Executive III, Marketplace Sales",
-  "location": "North Bethesda, MD",
-  "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5075045007"
- },
- {
-  "company": "Xometry",
   "title": "Account Executive, Marketplace Sales",
   "location": "Buenos Aires, Argentina",
   "why": "роль: account executive",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5181499007"
+ },
+ {
+  "company": "Ajax Systems",
+  "title": "Business Development Manager - Berlin, Brandenburg, Saxony-Anhalt, Saxony",
+  "location": "Berlin",
+  "why": "роль: business development",
+  "url": "https://jobs.lever.co/ajax/3cfc9632-9571-4194-87c9-cfd8357a61c8"
+ },
+ {
+  "company": "Ajax Systems",
+  "title": "Business Development Manager in Spain (Fire Market)",
+  "location": "Madrid",
+  "why": "роль: business development",
+  "url": "https://jobs.lever.co/ajax/9e4c9499-241e-46c9-bbcb-b7304d1184ac"
  },
  {
   "company": "Viseven",
@@ -674,16 +681,16 @@
  {
   "company": "Xometry",
   "title": "Senior Product Manager, Account-Based Marketing & Targeted Messaging",
-  "location": "North Bethesda, MD",
+  "location": "Waltham, MA",
   "why": "роль: product manager",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5285905007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5292464007"
  },
  {
   "company": "Xometry",
   "title": "Senior Product Manager, Account-Based Marketing & Targeted Messaging",
-  "location": "Waltham, MA",
+  "location": "North Bethesda, MD",
   "why": "роль: product manager",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5292464007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5285905007"
  },
  {
   "company": "Viseven",
@@ -726,6 +733,13 @@
   "location": "Almaty, Kazakhstan",
   "why": "роль: recruiter",
   "url": "https://jobs.ashbyhq.com/higgsfieldai/fcbb60ca-864e-426e-b1e6-869d632a00b5"
+ },
+ {
+  "company": "Ajax Systems",
+  "title": "Technical Sales Specialist (Electrical Market)",
+  "location": "Toulouse",
+  "why": "роль: sales",
+  "url": "https://jobs.lever.co/ajax/798b7b15-6a6d-4cb1-89ad-b08794585356"
  },
  {
   "company": "C Teleport",
@@ -810,13 +824,6 @@
   "location": "remote",
   "why": "роль: talent acquisition",
   "url": "https://jobs.smartrecruiters.com/Mirantis/744000166506489"
- },
- {
-  "company": "Orion Innovation",
-  "title": "Talent Acquisition Leader",
-  "location": "Columbus, Ohio, United States",
-  "why": "роль: talent acquisition",
-  "url": "https://www.orioninc.com/careers/job/?gh_jid=4736439006"
  },
  {
   "company": "Starship Technologies",
@@ -961,16 +968,16 @@
  {
   "company": "Xometry",
   "title": "Senior Manager, Brand Marketing",
-  "location": "Waltham, MA",
+  "location": "North Bethesda, MD",
   "why": "шум: brand",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5227591007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5227514007"
  },
  {
   "company": "Xometry",
   "title": "Senior Manager, Brand Marketing",
-  "location": "North Bethesda, MD",
+  "location": "Waltham, MA",
   "why": "шум: brand",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5227514007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5227591007"
  },
  {
   "company": "inDrive",
@@ -1038,16 +1045,23 @@
  {
   "company": "Xometry",
   "title": "Director, External Communications",
+  "location": "North Bethesda, MD",
+  "why": "шум: communications",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280216007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Director, External Communications",
   "location": "Waltham, MA",
   "why": "шум: communications",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5280234007"
  },
  {
   "company": "Xometry",
-  "title": "Director, External Communications",
-  "location": "North Bethesda, MD",
+  "title": "Vice President, Communications ",
+  "location": "North Bethesda, MD ",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280216007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5278186007"
  },
  {
   "company": "Xometry",
@@ -1057,11 +1071,11 @@
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5278188007"
  },
  {
-  "company": "Xometry",
-  "title": "Vice President, Communications ",
-  "location": "North Bethesda, MD ",
+  "company": "inDrive",
+  "title": "Marketing & Communications Team Lead - inVision",
+  "location": "Kazakhstan",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5278186007"
+  "url": "https://indrive.pinpointhq.com/en/postings/28310598-a80b-4418-8ec8-d3db1d8c468c"
  },
  {
   "company": "Ahrefs",
@@ -1405,13 +1419,6 @@
   "location": "London, UK",
   "why": "шум: performance",
   "url": "https://jobs.ashbyhq.com/1password/0c43c4e2-a005-4389-909a-588a530a8a52"
- },
- {
-  "company": "AI Digital",
-  "title": "Performance Optimization Manager",
-  "location": "Remote job",
-  "why": "шум: performance",
-  "url": "https://aidigital.recruitee.com/o/performance-optimization-manager-3"
  },
  {
   "company": "AI Digital",
