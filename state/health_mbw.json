@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-30 14:50 UTC",
+ "updated": "2026-12-31 15:03 UTC",
  "label": "🎵 MBW Jobs",
  "total": 1,
  "broken": 0,
- "jobs_total": 31,
+ "jobs_total": 29,
  "marketing": 8,
  "sources": {
   "доска": {
-   "jobs": 31,
+   "jobs": 29,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "alerted": false
   }
  }
