@@ -78,7 +78,7 @@
  },
  {
   "company": "ManyChat",
-  "title": "B2B Marketing Director",
+  "title": "Head of B2B Marketing",
   "location": "New York, US",
   "why": "гео: us",
   "url": "https://jobs.ashbyhq.com/manychat/2e3cfe30-ddbd-473e-8c82-b118bf82a8f2"
@@ -170,13 +170,6 @@
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
-  "location": "Lexington, KY",
-  "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5166073007"
- },
- {
-  "company": "Xometry",
-  "title": "Account Executive III, Marketplace Sales",
   "location": "Detroit, MI",
   "why": "роль: account executive",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5290686007"
@@ -184,9 +177,9 @@
  {
   "company": "Xometry",
   "title": "Account Executive III, Marketplace Sales",
-  "location": "Waltham, MA",
+  "location": "Lexington, KY",
   "why": "роль: account executive",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290693007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5166073007"
  },
  {
   "company": "Xometry",
@@ -201,6 +194,13 @@
   "location": "Huntsville, AL",
   "why": "роль: account executive",
   "url": "https://job-boards.greenhouse.io/xometry/jobs/5290692007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Account Executive III, Marketplace Sales",
+  "location": "Waltham, MA",
+  "why": "роль: account executive",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5290693007"
  },
  {
   "company": "Xometry",
@@ -651,13 +651,6 @@
   "url": "https://apply.workable.com/j/F7929002EF"
  },
  {
-  "company": "ManyChat",
-  "title": "Senior Product Manager (Brands)",
-  "location": "New York, US",
-  "why": "роль: product manager",
-  "url": "https://jobs.ashbyhq.com/manychat/050436a4-9062-4d10-a42f-d754d3c3752f"
- },
- {
   "company": "Ruby Labs",
   "title": "Senior Growth Product Manager",
   "location": "Ukraine",
@@ -968,16 +961,16 @@
  {
   "company": "Xometry",
   "title": "Senior Manager, Brand Marketing",
-  "location": "North Bethesda, MD",
+  "location": "Waltham, MA",
   "why": "шум: brand",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5227514007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5227591007"
  },
  {
   "company": "Xometry",
   "title": "Senior Manager, Brand Marketing",
-  "location": "Waltham, MA",
+  "location": "North Bethesda, MD",
   "why": "шум: brand",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5227591007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5227514007"
  },
  {
   "company": "inDrive",
@@ -1045,16 +1038,16 @@
  {
   "company": "Xometry",
   "title": "Director, External Communications",
-  "location": "North Bethesda, MD",
+  "location": "Waltham, MA",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280216007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280234007"
  },
  {
   "company": "Xometry",
   "title": "Director, External Communications",
-  "location": "Waltham, MA",
+  "location": "North Bethesda, MD",
   "why": "шум: communications",
-  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280234007"
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5280216007"
  },
  {
   "company": "Xometry",
@@ -1244,6 +1237,27 @@
   "location": "Vilnius",
   "why": "шум: event",
   "url": "https://jobs.ashbyhq.com/hostinger/1c485ca2-d290-4292-b146-b8d2cac7c4fc"
+ },
+ {
+  "company": "Xometry",
+  "title": "Events Marketing Manager",
+  "location": "Waltham, MA",
+  "why": "шум: event",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5340028007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Events Marketing Manager",
+  "location": "North Bethesda, MD",
+  "why": "шум: event",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5340003007"
+ },
+ {
+  "company": "Xometry",
+  "title": "Events Marketing Manager",
+  "location": "Lexington, KY",
+  "why": "шум: event",
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5340031007"
  },
  {
   "company": "Wrike",
