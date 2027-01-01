@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-31 17:14 UTC",
+ "updated": "2027-01-01 17:27 UTC",
  "label": "🏔 Himalayas",
  "total": 10,
  "broken": 0,
- "jobs_total": 273,
- "marketing": 44,
+ "jobs_total": 272,
+ "marketing": 45,
  "sources": {
   "мир: «marketing»": {
-   "jobs": 80,
+   "jobs": 77,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "alerted": false
   },
   "мир: «growth»": {
-   "jobs": 21,
+   "jobs": 20,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "alerted": false
   },
   "мир: «demand»": {
@@ -27,15 +27,15 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "alerted": false
   },
   "мир: «seo»": {
-   "jobs": 15,
+   "jobs": 16,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "alerted": false
   },
   "мир: «crm»": {
@@ -43,7 +43,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "alerted": false
   },
   "KG: «marketing»": {
@@ -51,7 +51,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "alerted": false
   },
   "KG: «growth»": {
@@ -59,23 +59,23 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "alerted": false
   },
   "KG: «demand»": {
-   "jobs": 18,
+   "jobs": 20,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "alerted": false
   },
   "KG: «seo»": {
-   "jobs": 29,
+   "jobs": 30,
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "alerted": false
   },
   "KG: «crm»": {
@@ -83,7 +83,7 @@
    "err": "",
    "note": "",
    "bad_streak": 0,
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "alerted": false
   }
  }
